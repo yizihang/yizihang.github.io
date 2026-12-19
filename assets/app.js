@@ -22,13 +22,20 @@
     '崩坏：星穹铁道': { short: '星铁', en: 'HONKAI: STAR RAIL', color: '#9a8bff' },
     '绝区零': { short: '绝区零', en: 'ZENLESS ZONE ZERO', color: '#ccff4d' },
     '崩坏3': { short: '崩坏3', en: 'HONKAI IMPACT 3RD', color: '#ff6b7a' },
+    '崩坏学园2': { short: '崩坏2', en: 'HONKAI GAKUEN 2', color: '#ff9bb0' },
     '未定事件簿': { short: '未定', en: 'TEARS OF THEMIS', color: '#f2b8c6' },
+    '星布谷地': { short: '星布', en: 'PETIT PLANET', color: '#9be37d' },
+    '崩坏：因缘精灵': { short: '因缘精灵', en: 'HONKAI: NEXUS ANIMA', color: '#78e6d0' },
     '鸣潮': { short: '鸣潮', en: 'WUTHERING WAVES', color: '#42d6c8' },
     '战双帕弥什': { short: '战双', en: 'PUNISHING: GRAY RAVEN', color: '#ff8a5b' },
     '明日方舟': { short: '方舟', en: 'ARKNIGHTS', color: '#e8e4d8' },
+    '明日方舟：终末地': { short: '终末地', en: 'ARKNIGHTS: ENDFIELD', color: '#ffd84d' },
     '重返未来：1999': { short: '1999', en: 'REVERSE: 1999', color: '#c7a6ff' },
     '阴阳师': { short: '阴阳师', en: 'ONMYOJI', color: '#ffc857' },
     '幻塔': { short: '幻塔', en: 'TOWER OF FANTASY', color: '#6fe7ff' },
+    '异环': { short: '异环', en: 'NEVERNESS TO EVERNESS', color: '#ff7ab8' },
+    '无限暖暖': { short: '暖暖', en: 'INFINITY NIKKI', color: '#ff9ecf' },
+    '蓝色星原：旅谣': { short: '蓝原', en: 'AZUR PROMILIA', color: '#8fd3ff' },
     '行业': { short: 'ACG', en: 'INDUSTRY WATCH', color: '#ff6f59' }
   };
   const FALLBACK_GAME_META = { short: 'ACG', en: 'ANIME GAME NEWS', color: '#ccff4d' };
@@ -297,8 +304,7 @@
     state.suppressAnim = false;
   }
 
-  const IS_GITHUB_PAGES = /(^|\.)github\.io$/i.test(location.hostname);
-  const RAW_DATA_URL = 'https://raw.githubusercontent.com/yizihang/yizihang.github.io/main/data/news.json';
+  const CDN_FALLBACK_URL = 'https://cdn.jsdelivr.net/gh/yizihang/yizihang.github.io@main/data/news.json';
 
   async function fetchJson(url, timeoutMs = 10000, retries = 2) {
     let lastErr;
@@ -343,25 +349,6 @@
     return false;
   }
 
-  // GitHub Pages 的静态文件有约 10 分钟 CDN 缓存；在后台对比 raw 源，若更新则热替换
-  async function probeRawData() {
-    if (state.rawProbeInFlight || !IS_GITHUB_PAGES) return;
-    state.rawProbeInFlight = true;
-    try {
-      const data = await fetchJson(`${RAW_DATA_URL}?t=${Date.now()}`, 8000, 1);
-      if (data && data.meta && Array.isArray(data.items) && state.data &&
-          Number(data.meta.generatedTs) > Number(state.data.meta.generatedTs)) {
-        if (acceptIncoming(data, { silent: true, probe: true })) {
-          toast('已获取刚刚更新的资讯');
-        }
-      }
-    } catch (_) {
-      /* raw 源不可达时静默忽略，页面继续使用 Pages 上的数据 */
-    } finally {
-      state.rawProbeInFlight = false;
-    }
-  }
-
   async function loadData({ manual = false, silent = false } = {}) {
     if (state.loadInFlight) return;
     state.loadInFlight = true;
@@ -376,15 +363,14 @@
       try {
         data = await fetchJson(`data/news.json?t=${Date.now()}`, 9000, 2);
       } catch (localErr) {
-        // Pages 数据暂时取不到时，尝试从仓库 raw 源兜底
-        if (!state.data && IS_GITHUB_PAGES) {
-          data = await fetchJson(`${RAW_DATA_URL}?t=${Date.now()}`, 8000, 1);
+        // Pages 数据暂时取不到时，尝试从 jsDelivr 镜像兜底
+        if (!state.data) {
+          data = await fetchJson(`${CDN_FALLBACK_URL}?t=${Date.now()}`, 8000, 1);
         } else {
           throw localErr;
         }
       }
       acceptIncoming(data, { manual, silent });
-      if (IS_GITHUB_PAGES) probeRawData();
     } catch (err) {
       console.error('[ACG Radar] 数据加载失败：', err);
       state.loadError = (err && err.message) || '网络错误';

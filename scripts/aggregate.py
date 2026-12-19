@@ -33,7 +33,7 @@ UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
-MAX_ITEMS = 520
+MAX_ITEMS = 640
 KEEP_DAYS = 150
 
 # ---------------------------------------------------------------------------
@@ -57,8 +57,16 @@ SOURCES = [
         "kind": "official", "home": "https://www.bh3.com/news", "color": "#ff6b7a",
     },
     {
+        "id": "bh2", "name": "崩坏学园2官网", "company": "米哈游", "game": "崩坏学园2",
+        "kind": "official", "home": "https://www.benghuai.com/news/", "color": "#ff9bb0",
+    },
+    {
         "id": "tot", "name": "未定事件簿官网", "company": "米哈游", "game": "未定事件簿",
         "kind": "official", "home": "https://wd.mihoyo.com/m/information", "color": "#f2b8c6",
+    },
+    {
+        "id": "planet", "name": "星布谷地官网", "company": "米哈游", "game": "星布谷地",
+        "kind": "official", "home": "https://planet.mihoyo.com/news", "color": "#9be37d",
     },
     {
         "id": "wuwa", "name": "鸣潮官网", "company": "库洛游戏", "game": "鸣潮",
@@ -73,12 +81,21 @@ SOURCES = [
         "kind": "official", "home": "https://ak.hypergryph.com/news", "color": "#f4f1e8",
     },
     {
+        "id": "endfield", "name": "终末地官网", "company": "鹰角网络", "game": "明日方舟：终末地",
+        "kind": "official", "home": "https://endfield.hypergryph.com/news", "color": "#ffd84d",
+    },
+    {
         "id": "re1999", "name": "重返未来：1999官网", "company": "深蓝互动", "game": "重返未来：1999",
         "kind": "official", "home": "https://re1999.movergames.com/news.html", "color": "#c7a6ff",
     },
     {
         "id": "onmyoji", "name": "阴阳师官网", "company": "网易", "game": "阴阳师",
         "kind": "official", "home": "https://yys.163.com/news/", "color": "#ffc857",
+    },
+    
+    {
+        "id": "yh", "name": "异环官网", "company": "完美世界", "game": "异环",
+        "kind": "official", "home": "https://yh.wanmei.com/news/", "color": "#ff7ab8",
     },
     {
         "id": "yystv", "name": "游研社", "company": "行业媒体", "game": "行业",
@@ -92,22 +109,40 @@ SOURCES = [
         "id": "gcores", "name": "机核", "company": "行业媒体", "game": "行业",
         "kind": "media", "home": "https://www.gcores.com/", "color": "#ffb547",
     },
+    {
+        "id": "gamelook", "name": "GameLook", "company": "行业媒体", "game": "行业",
+        "kind": "media", "home": "http://www.gamelook.com.cn/", "color": "#ff7a59",
+    },
+    {
+        "id": "gematsu", "name": "Gematsu", "company": "行业媒体", "game": "行业",
+        "kind": "media", "home": "https://www.gematsu.com/", "color": "#f4cc4d",
+    },
+    {
+        "id": "automaton", "name": "AUTOMATON WEST", "company": "行业媒体", "game": "行业",
+        "kind": "media", "home": "https://automaton-media.com/en/", "color": "#8fd3ff",
+    },
+    {
+        "id": "4gamer", "name": "4Gamer", "company": "行业媒体", "game": "行业",
+        "kind": "media", "home": "https://www.4gamer.net/", "color": "#b6e34b",
+    },
 ]
 SOURCE_MAP = {s["id"]: s for s in SOURCES}
 
 ACG_KEYWORDS = re.compile(
-    r"原神|星穹|崩坏|绝区零|米哈游|米遊|鸣潮|鳴潮|库洛|庫洛|明日方舟|鹰角|鹰角网络|终末地|战双|戀與深空|恋与深空|无限暖暖|暖暖|叠纸|重返未来|1999|碧蓝航线|碧藍航線|少女前线|少前|阴阳师|陰陽師|幻塔|异环|異環|蓝色星原|二重螺旋|白荆|光与夜|二次元|抽卡|二游|Genshin|Honkai|Zenless|Wuthering|Arknights|Infinity Nikki|Love and Deepspace|Reverse:? 1999|anime game|gacha",
+    r"原神|星穹|崩坏|崩壊|因缘精灵|星布谷地|绝区零|米哈游|米遊|鸣潮|鳴潮|库洛|庫洛|明日方舟|鹰角|鷹角|终末地|終末地|战双|戦双|恋与深空|無限暖暖|无限暖暖|暖暖|叠纸|重返未来|1999|碧蓝航线|碧藍航線|蓝色星原|藍色星原|少女前线|少前|阴阳师|陰陽師|幻塔|异环|異環|二重螺旋|白荆|光与夜|乙女|二次元|抽卡|二游|"
+    r"Genshin|Honkai|Nexus Anima|Zenless|Wuthering|Punishing:? Gray Raven|Arknights|Endfield|Infinity Nikki|Love and Deepspace|Reverse:? 1999|Azur Promilia|Azur Lane|Girls'? Frontline|Blue Archive|NIKKE|Uma Musume|Fate/Grand Order|Granblue|Tower of Fantasy|Neverness to Everness|HoYoverse|miHoYo|Kuro Games|Hypergryph|Persona|Touhou|Konosuba|otome|visual novel|waifu|anime|anime-style|\banime\b|gacha|"
+    r"スターレイル|ゼンゼロ|ミホヨ|鳴潮|明方舟|アークナイツ|エンドフィールド|パニシング|インフィニティニキ|勝利の女神|ブルーアーカイブ|アズールレーン|学園アイドルマスター|ウマ娘|グランブル",
     re.I,
 )
 
 # ---------------------------------------------------------------------------
 # 基础工具
 # ---------------------------------------------------------------------------
-def http_get(url: str, headers: dict | None = None, timeout: int = 20, retries: int = 2) -> bytes:
+def http_get(url: str, headers: dict | None = None, timeout: int = 15, retries: int = 1) -> bytes:
     h = {
         "User-Agent": UA,
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.8,*/*;q=0.7",
-        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.6",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.6,ja;q=0.4",
         "Accept-Encoding": "identity",
     }
     if headers:
@@ -121,11 +156,34 @@ def http_get(url: str, headers: dict | None = None, timeout: int = 20, retries: 
         except Exception as exc:  # noqa: BLE001
             last_err = exc
             if attempt < retries:
-                time.sleep(1.2 * (attempt + 1))
+                time.sleep(1.0 * (attempt + 1))
     raise last_err  # type: ignore[misc]
 
 
-def http_text(url: str, headers: dict | None = None, timeout: int = 20, retries: int = 2) -> str:
+def http_post(url: str, data: bytes = b"", headers: dict | None = None, timeout: int = 15, retries: int = 1) -> bytes:
+    h = {
+        "User-Agent": UA,
+        "Accept": "application/json,text/plain,*/*",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.6",
+        "Accept-Encoding": "identity",
+        "X-Requested-With": "XMLHttpRequest",
+    }
+    if headers:
+        h.update(headers)
+    last_err: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, data=data, headers=h, method="POST")
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except Exception as exc:  # noqa: BLE001
+            last_err = exc
+            if attempt < retries:
+                time.sleep(1.0 * (attempt + 1))
+    raise last_err  # type: ignore[misc]
+
+
+def http_text(url: str, headers: dict | None = None, timeout: int = 15, retries: int = 1) -> str:
     raw = http_get(url, headers=headers, timeout=timeout, retries=retries)
     for enc in ("utf-8", "gb18030"):
         try:
@@ -135,8 +193,11 @@ def http_text(url: str, headers: dict | None = None, timeout: int = 20, retries:
     return raw.decode("utf-8", errors="ignore")
 
 
-def http_json(url: str, headers: dict | None = None, timeout: int = 20):
-    return json.loads(http_text(url, headers=headers, timeout=timeout).lstrip("\ufeff"))
+def http_json(url: str, headers: dict | None = None, timeout: int = 15, retries: int = 1):
+    return json.loads(http_text(url, headers=headers, timeout=timeout, retries=retries).lstrip("\ufeff"))
+
+def http_json_post(url: str, data: bytes = b"", headers: dict | None = None, timeout: int = 15, retries: int = 1):
+    return json.loads(http_post(url, data=data, headers=headers, timeout=timeout, retries=retries).decode("utf-8", errors="ignore").lstrip("\ufeff"))
 
 
 TAG_RE = re.compile(r"<[^>]+>")
@@ -522,6 +583,80 @@ def fetch_bh3():
     return items
 
 
+def fetch_bh2():
+    payload = http_json_post(
+        "https://www.benghuai.com/news/getNotice",
+        data=b"",
+        headers={"Referer": "https://www.benghuai.com/news/"},
+        timeout=18,
+    )
+    data = payload.get("data") or {}
+    if not isinstance(data, dict):
+        raise RuntimeError("崩坏学园2公告接口结构变化")
+    sections = [
+        ("new", "最新公告", "资讯"),
+        ("version", "版本信息", "版本"),
+        ("gach", "祈愿信息", "活动"),
+        ("event", "活动介绍", "活动"),
+    ]
+    items, seen = [], set()
+    for key, label, default_cat in sections:
+        for it in (data.get(key) or [])[:14]:
+            iid = str(it.get("id") or "")
+            title = clean(it.get("title"))
+            if not iid or not title or iid in seen:
+                continue
+            seen.add(iid)
+            items.append(
+                make_item(
+                    source_id="bh2",
+                    orig_id=iid,
+                    title=title,
+                    summary=f"《崩坏学园2》官方{label}｜{title}",
+                    url=f"https://www.benghuai.com/news/?para=1_{iid}",
+                    published=it.get("time"),
+                    category=classify(title, default=default_cat),
+                    extra_tags=[label],
+                )
+            )
+    if not items:
+        raise RuntimeError("崩坏学园2公告接口返回为空")
+    return items
+
+
+def fetch_planet():
+    chan_map = {1264: ("公告", 10), 1265: ("资讯", 10), 1263: ("活动", 8)}
+    items, seen = [], set()
+    for chan, (cat, limit) in chan_map.items():
+        rows = _fetch_content_v2(
+            "26702175a73c4f67", chan, "https://planet.mihoyo.com/news", limit=limit
+        )
+        for it in rows:
+            iid = str(it.get("iInfoId"))
+            if iid in seen:
+                continue
+            seen.add(iid)
+            title = clean(it.get("sTitle"))
+            if not title:
+                continue
+            summary = it.get("sIntro") or strip_html(it.get("sContent")) or f"《星布谷地》官方{cat}｜{title}"
+            items.append(
+                make_item(
+                    source_id="planet",
+                    orig_id=iid,
+                    title=title,
+                    summary=summary,
+                    url=f"https://planet.mihoyo.com/news/detail/{iid}",
+                    image=_content_image(it),
+                    published=it.get("dtStartTime") or it.get("dtCreateTime"),
+                    category=classify(title, default=cat),
+                )
+            )
+    if not items:
+        raise RuntimeError("星布谷地内容接口返回为空")
+    return items
+
+
 def fetch_tot():
     text = http_text("https://wd.mihoyo.com/m/information", headers={"Referer": "https://wd.mihoyo.com/"}, timeout=22)
     start = text.find("window.__NUXT__")
@@ -659,6 +794,51 @@ def fetch_arknights():
     return items
 
 
+def fetch_endfield():
+    text = http_text(
+        "https://endfield.hypergryph.com/news",
+        headers={"Referer": "https://endfield.hypergryph.com/"},
+        timeout=22,
+    )
+    decoded_chunks = []
+    for m in re.finditer(r'self\.__next_f\.push\(\[1,(".*?")\]\)</script>', text, re.S):
+        try:
+            decoded_chunks.append(json.loads(m.group(1)))
+        except Exception:  # noqa: BLE001
+            decoded_chunks.append(unescape_js(m.group(1))[1:-1])
+    blob = "\n".join(decoded_chunks) if decoded_chunks else unescape_js(text)
+    pattern = re.compile(
+        r'\{"cid":"(\d+)","tab":"([^"]+)","sticky":(?:true|false),"title":"(.*?)","author":"(.*?)",'
+        r'"displayTime":(\d+),"cover":"(.*?)","extraCover":"(.*?)","brief":"(.*?)"\}',
+        re.S,
+    )
+    tab_map = {"notices": "公告", "news": "资讯"}
+    items, seen = [], set()
+    for cid, tab, title, author, ts, cover, extra, brief in pattern.findall(blob):
+        if cid in seen:
+            continue
+        seen.add(cid)
+        title = unescape_js(title)
+        if not title:
+            continue
+        default_cat = tab_map.get(tab, "资讯")
+        items.append(
+            make_item(
+                source_id="endfield",
+                orig_id=cid,
+                title=title,
+                summary=unescape_js(brief) or f"《明日方舟：终末地》官方{default_cat}｜{title}",
+                url=f"https://endfield.hypergryph.com/news/{cid}",
+                image=cover or extra or "",
+                published=int(ts),
+                category=classify(title, default=default_cat),
+            )
+        )
+    if not items:
+        raise RuntimeError("终末地页面结构变化，未解析到资讯")
+    return items
+
+
 def fetch_re1999():
     text = http_text("https://re1999.movergames.com/news.html", timeout=22)
     pattern = re.compile(
@@ -758,6 +938,48 @@ def fetch_tof():
     return items[:24]
 
 
+def fetch_yh():
+    pattern = re.compile(
+        r'<a href="(/news/[^"]+)"><div class="listItem"><div><h2 class="title">(.*?)</h2>'
+        r'<div class="des">(.*?)</div></div><div><p class="date">(.*?)</p><p class="type">(.*?)</p>',
+        re.S,
+    )
+    items, seen = [], set()
+    for page in ("", "index1.html", "index2.html"):
+        url = "https://yh.wanmei.com/news/" + page
+        try:
+            text = http_text(url, headers={"Referer": "https://yh.wanmei.com/news/"}, timeout=18)
+        except Exception:  # noqa: BLE001
+            if items:
+                break
+            raise
+        for href, title, desc, date_s, typ in pattern.findall(text):
+            full_url = urllib.parse.urljoin("https://yh.wanmei.com/news/", href)
+            if full_url in seen:
+                continue
+            seen.add(full_url)
+            title = clean(strip_html(title))
+            if not title:
+                continue
+            typ = clean(strip_html(typ))
+            default_cat = "公告" if "公告" in typ else ("活动" if "活动" in typ else "资讯")
+            items.append(
+                make_item(
+                    source_id="yh",
+                    orig_id=re.sub(r"[^0-9A-Za-z]+", "-", href.rsplit("/", 1)[-1]) or str(abs(hash(full_url))),
+                    title=title,
+                    summary=strip_html(desc) or f"《异环》官方{typ or '资讯'}｜{title}",
+                    url=full_url,
+                    published=strip_html(date_s),
+                    category=classify(title, default=default_cat),
+                    extra_tags=[typ] if typ else None,
+                )
+            )
+    if not items:
+        raise RuntimeError("异环官网结构变化，未解析到资讯")
+    return items[:40]
+
+
 # ---------------------------------------------------------------------------
 # 行业媒体（RSS / Atom，按二次元相关关键词筛选）
 # ---------------------------------------------------------------------------
@@ -775,6 +997,23 @@ def _parse_rss(text: str):
                     "link": link,
                     "date": e.findtext("a:published", default="", namespaces=ns) or e.findtext("a:updated", default="", namespaces=ns),
                     "desc": e.findtext("a:summary", default="", namespaces=ns) or e.findtext("a:content", default="", namespaces=ns),
+                    "image": "",
+                }
+            )
+        return entries
+    # RSS 1.0 / RDF（4Gamer 等）
+    rss1 = "{http://purl.org/rss/1.0/}"
+    rss1_items = root.findall(f".//{rss1}item")
+    if rss1_items:
+        entries = []
+        for it in rss1_items:
+            desc = it.findtext(f"{rss1}description") or ""
+            entries.append(
+                {
+                    "title": it.findtext(f"{rss1}title") or "",
+                    "link": it.findtext(f"{rss1}link") or "",
+                    "date": it.findtext(f"{rss1}date") or "",
+                    "desc": desc,
                     "image": "",
                 }
             )
@@ -846,20 +1085,44 @@ def fetch_gcores():
     return _fetch_media("gcores", "https://www.gcores.com/rss")
 
 
+def fetch_gamelook():
+    return _fetch_media("gamelook", "http://www.gamelook.com.cn/feed", limit=14)
+
+
+def fetch_gematsu():
+    return _fetch_media("gematsu", "https://www.gematsu.com/feed", limit=12)
+
+
+def fetch_automaton():
+    return _fetch_media("automaton", "https://automaton-media.com/en/feed/", limit=12)
+
+
+def fetch_4gamer():
+    return _fetch_media("4gamer", "https://www.4gamer.net/rss/index.xml", limit=12)
+
+
 FETCHERS = {
     "genshin": fetch_genshin,
     "starrail": fetch_starrail,
     "zzz": fetch_zzz,
     "bh3": fetch_bh3,
+    "bh2": fetch_bh2,
     "tot": fetch_tot,
+    "planet": fetch_planet,
     "wuwa": fetch_wuwa,
     "pgr": fetch_pgr,
     "arknights": fetch_arknights,
+    "endfield": fetch_endfield,
     "re1999": fetch_re1999,
     "onmyoji": fetch_onmyoji,
+    "yh": fetch_yh,
     "yystv": fetch_yystv,
     "chuapp": fetch_chuapp,
     "gcores": fetch_gcores,
+    "gamelook": fetch_gamelook,
+    "gematsu": fetch_gematsu,
+    "automaton": fetch_automaton,
+    "4gamer": fetch_4gamer,
 }
 
 
@@ -1034,7 +1297,9 @@ def main():
     # 统计
     games = sorted({x["game"] for x in fresh if x.get("game") and x["game"] != "行业"})
     companies = []
-    for c in ["米哈游", "库洛游戏", "鹰角网络", "深蓝互动", "网易", "完美世界", "行业媒体"]:
+    company_order = ["米哈游", "库洛游戏", "鹰角网络", "深蓝互动", "网易", "完美世界", "行业媒体"]
+    company_order += sorted({x.get("company", "") for x in fresh} - set(company_order))
+    for c in company_order:
         n = sum(1 for x in fresh if x.get("company") == c)
         if n:
             companies.append({"name": c, "count": n})

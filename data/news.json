@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-19T14:11:25+08:00",
-  "generatedTs": 1797660685648,
+  "generatedAt": "2026-12-19T14:41:04+08:00",
+  "generatedTs": 1797662464587,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 211,
-  "todayCount": 4,
-  "officialCount": 198,
-  "mediaCount": 13,
+  "total": 309,
+  "todayCount": 9,
+  "officialCount": 274,
+  "mediaCount": 35,
   "headlineIds": [
    "starrail-1520",
    "genshin-22057",
@@ -18,9 +18,13 @@
   "games": [
    "原神",
    "崩坏3",
+   "崩坏学园2",
    "崩坏：星穹铁道",
+   "异环",
    "战双帕弥什",
    "明日方舟",
+   "明日方舟：终末地",
+   "星布谷地",
    "未定事件簿",
    "绝区零",
    "重返未来：1999",
@@ -30,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 95
+    "count": 152
    },
    {
     "name": "库洛游戏",
@@ -38,7 +42,7 @@
    },
    {
     "name": "鹰角网络",
-    "count": 28
+    "count": 38
    },
    {
     "name": "深蓝互动",
@@ -49,8 +53,12 @@
     "count": 15
    },
    {
+    "name": "完美世界",
+    "count": 9
+   },
+   {
     "name": "行业媒体",
-    "count": 13
+    "count": 35
    }
   ],
   "sources": [
@@ -67,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2030,
+    "tookMs": 644,
     "latestAt": "2026-12-16T12:00:00+08:00",
     "error": null
    },
@@ -84,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 961,
+    "tookMs": 425,
     "latestAt": "2026-12-19T13:00:00+08:00",
     "error": null
    },
@@ -101,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 6710,
+    "tookMs": 1544,
     "latestAt": "2026-12-15T12:30:00+08:00",
     "error": null
    },
@@ -118,8 +126,25 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 179147,
+    "tookMs": 669,
     "latestAt": "2026-12-15T18:00:00+08:00",
+    "error": null
+   },
+   {
+    "id": "bh2",
+    "name": "崩坏学园2官网",
+    "company": "米哈游",
+    "game": "崩坏学园2",
+    "kind": "official",
+    "home": "https://www.benghuai.com/news/",
+    "color": "#ff9bb0",
+    "count": 37,
+    "fetchedCount": 42,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 555,
+    "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
    {
@@ -135,8 +160,25 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 688,
+    "tookMs": 424,
     "latestAt": "2026-09-22T11:43:42+08:00",
+    "error": null
+   },
+   {
+    "id": "planet",
+    "name": "星布谷地官网",
+    "company": "米哈游",
+    "game": "星布谷地",
+    "kind": "official",
+    "home": "https://planet.mihoyo.com/news",
+    "color": "#9be37d",
+    "count": 20,
+    "fetchedCount": 21,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 1330,
+    "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
    {
@@ -152,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 5098,
+    "tookMs": 519,
     "latestAt": "2026-12-18T11:00:00+08:00",
     "error": null
    },
@@ -169,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1756,
+    "tookMs": 348,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -186,8 +228,25 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2688,
+    "tookMs": 451,
     "latestAt": "2026-12-17T16:00:00+08:00",
+    "error": null
+   },
+   {
+    "id": "endfield",
+    "name": "终末地官网",
+    "company": "鹰角网络",
+    "game": "明日方舟：终末地",
+    "kind": "official",
+    "home": "https://endfield.hypergryph.com/news",
+    "color": "#ffd84d",
+    "count": 10,
+    "fetchedCount": 10,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 360,
+    "latestAt": "2026-12-15T19:00:00+08:00",
     "error": null
    },
    {
@@ -203,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1283,
+    "tookMs": 3597,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -220,7 +279,24 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1098,
+    "tookMs": 379,
+    "latestAt": "2026-12-17T00:00:00+08:00",
+    "error": null
+   },
+   {
+    "id": "yh",
+    "name": "异环官网",
+    "company": "完美世界",
+    "game": "异环",
+    "kind": "official",
+    "home": "https://yh.wanmei.com/news/",
+    "color": "#ff7ab8",
+    "count": 9,
+    "fetchedCount": 9,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 770,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -237,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2316,
+    "tookMs": 279,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -254,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4616,
+    "tookMs": 3466,
     "latestAt": "2026-12-18T18:21:30+08:00",
     "error": null
    },
@@ -271,14 +347,102 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1661,
+    "tookMs": 274,
     "latestAt": "2026-12-18T19:13:08+08:00",
+    "error": null
+   },
+   {
+    "id": "gamelook",
+    "name": "GameLook",
+    "company": "行业媒体",
+    "game": "行业",
+    "kind": "media",
+    "home": "http://www.gamelook.com.cn/",
+    "color": "#ff7a59",
+    "count": 9,
+    "fetchedCount": 9,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 3318,
+    "latestAt": "2026-12-18T09:35:11+08:00",
+    "error": null
+   },
+   {
+    "id": "gematsu",
+    "name": "Gematsu",
+    "company": "行业媒体",
+    "game": "行业",
+    "kind": "media",
+    "home": "https://www.gematsu.com/",
+    "color": "#f4cc4d",
+    "count": 3,
+    "fetchedCount": 3,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 728,
+    "latestAt": "2026-12-18T13:50:43+08:00",
+    "error": null
+   },
+   {
+    "id": "automaton",
+    "name": "AUTOMATON WEST",
+    "company": "行业媒体",
+    "game": "行业",
+    "kind": "media",
+    "home": "https://automaton-media.com/en/",
+    "color": "#8fd3ff",
+    "count": 9,
+    "fetchedCount": 9,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 1161,
+    "latestAt": "2026-12-18T16:16:31+08:00",
+    "error": null
+   },
+   {
+    "id": "4gamer",
+    "name": "4Gamer",
+    "company": "行业媒体",
+    "game": "行业",
+    "kind": "media",
+    "home": "https://www.4gamer.net/",
+    "color": "#b6e34b",
+    "count": 1,
+    "fetchedCount": 1,
+    "ok": true,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 645,
+    "latestAt": "2026-12-19T14:41:04+08:00",
     "error": null
    }
   ],
   "notice": "本站为纯资讯聚合器：自动抓取各游戏官网、官方公告接口与行业媒体公开内容，仅做归类、去重与链接回原文，不调用生成式 AI，不改写原文，不代表官方立场。"
  },
  "items": [
+  {
+   "id": "4gamer-er-net-games-414-G041434-20261218043",
+   "title": "「ウマ娘 プリティーダービー」の「ライスシャワー キャストドール」，受注を12月29日18：00に開始。価格は15万9500円（税込・送料別）",
+   "summary": "ボーダレスは本日，育成シミュレーションゲーム「ウマ娘プリティーダービー」の「ライスシャワーキャストドール」について，受注を2026年12月29日18：00から開始すると発表した。価格は15万9500円（税込・送料別）。",
+   "url": "https://www.4gamer.net/games/414/G041434/20261218043/",
+   "sourceId": "4gamer",
+   "source": "4Gamer",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-19T14:41:04+08:00",
+   "publishedTs": 1797662464000,
+   "image": "",
+   "tags": [
+    "媒体"
+   ],
+   "score": 34.0,
+   "headline": false
+  },
   {
    "id": "starrail-1520",
    "title": "4.8版本「无名勋礼」更新",
@@ -363,6 +527,126 @@
    "headline": false
   },
   {
+   "id": "automaton-of-girls-fighting-off-alien-invaders",
+   "title": "Free yuri visual novel x turn-based RPG Summer Under the Aurora follows a group of girls fighting off alien invaders",
+   "summary": "According to the developers, the game will be fully free, without MTX or paid DLC.",
+   "url": "https://automaton-media.com/en/news/free-yuri-visual-novel-x-turn-based-rpg-summer-under-the-aurora-follows-a-group-of-girls-fighting-off-alien-invaders/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T16:16:31+08:00",
+   "publishedTs": 1797581791000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261218-76946header.jpg",
+   "tags": [
+    "新角色"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "automaton-cters-is-coming-to-pc-on-december-31",
+   "title": "Touhou Niku Danmaku, a 3D fighting game featuring ripped Touhou characters, is coming to PC on December 31",
+   "summary": "A free version will include online play with a limited roster.",
+   "url": "https://automaton-media.com/en/indie-games/touhou-niku-danmaku-a-3d-fighting-game-featuring-ripped-touhou-characters-is-coming-to-pc-on-december-31/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T15:56:03+08:00",
+   "publishedTs": 1797580563000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/cirno_1920x1080.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "automaton-coming-to-steam-and-switch-worldwide",
+   "title": "Dark retro-era Japan otome game The Closing Act of Detour: Birdcage of Butterfly Blossoms coming to Steam and Switch worldwide",
+   "summary": "The developers promise \"obsessive, twisted love.\"",
+   "url": "https://automaton-media.com/en/news/dark-retro-era-japan-otome-game-the-closing-act-of-detour-birdcage-of-butterfly-blossoms-coming-to-steam-and-switch-worldwide/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T15:54:01+08:00",
+   "publishedTs": 1797580441000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261218-76933-header.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "automaton-ime-manga-and-games-as-early-as-2027",
+   "title": "Japanese government to launch new agency supporting global expansion and piracy crackdowns for anime, manga and games as early as 2027",
+   "summary": "The Japanese government plans to launch a new consolidated organization for global expansion of its content industry as early as 2027.",
+   "url": "https://automaton-media.com/en/news/japanese-government-to-launch-new-agency-supporting-global-expansion-and-piracy-crackdowns-for-anime-manga-and-games-as-early-as-2027/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T15:46:06+08:00",
+   "publishedTs": 1797579966000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261218-76925-header.jpg",
+   "tags": [
+    "新角色"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "gematsu-s-and-digital-sales-top-four-million",
+   "title": "Persona 3 Reload shipments and digital sales top four million",
+   "summary": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide… Source",
+   "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
+   "sourceId": "gematsu",
+   "source": "Gematsu",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T13:50:43+08:00",
+   "publishedTs": 1797573043000,
+   "image": "",
+   "tags": [
+    "媒体"
+   ],
+   "score": 20.0,
+   "headline": false
+  },
+  {
+   "id": "gematsu-n-launches-february-28-2027-in-japan",
+   "title": "KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan",
+   "summary": "Free-to-play “trouble-life RPG” KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved … Source",
+   "url": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
+   "sourceId": "gematsu",
+   "source": "Gematsu",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T11:48:53+08:00",
+   "publishedTs": 1797565733000,
+   "image": "",
+   "tags": [
+    "媒体"
+   ],
+   "score": 20.0,
+   "headline": false
+  },
+  {
    "id": "wuwa-5976",
    "title": "《鸣潮》共鸣者战斗演示 | 安娜",
    "summary": "《鸣潮》共鸣者战斗演示 | 安娜",
@@ -381,6 +665,107 @@
     "新闻"
    ],
    "score": 60.0,
+   "headline": false
+  },
+  {
+   "id": "gematsu-touhou-niku-danmaku-announced-for-pc",
+   "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
+   "summary": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project … Source",
+   "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+   "sourceId": "gematsu",
+   "source": "Gematsu",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T09:43:45+08:00",
+   "publishedTs": 1797558225000,
+   "image": "",
+   "tags": [
+    "新角色"
+   ],
+   "score": 20.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608907",
+   "title": "腾讯、莉莉丝相继入股前《梦幻西游》主策划戴彦祺创业公司",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/近日，企工商信息显示广州肥啾科技有限公司发生工商变更，腾讯与 莉莉丝 成为新股东，分别持有6%和4%的股份。 深圳市世纪汇祥科技有限公司为腾讯的全资子公司 肥啾科技在今年五月创立，一经成立就受到了行业内大量关注，其创始人是前《梦幻西游》端游主策 戴彦祺 。…",
+   "url": "http://www.gamelook.com.cn/2026/12/608907/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T09:35:11+08:00",
+   "publishedTs": 1797557711000,
+   "image": "https://img.gamelook.com.cn/2026/12/MH1.jpg",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608896",
+   "title": "鹰角党委书记董骁:《明日方舟:终末地》如何科技赋能国风之美？",
+   "summary": "12月16日-20日，2026年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办。从17日开始，各分会坛也都开启了讲座分享环节。 在12月17日下午的“科技驱动游戏文化创新表达”分论坛上，鹰角网络科技有限公司党委书记董骁进行了名为《以匠心之技，琢国风之美——科技赋能国风美学的精细化表达》的分享。…",
+   "url": "http://www.gamelook.com.cn/2026/12/608896/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T09:32:13+08:00",
+   "publishedTs": 1797557533000,
+   "image": "https://img.gamelook.com.cn/2026/12/YJ1.jpg",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-609032",
+   "title": "潮起徐汇，游创未来：徐汇游戏产业高地建设携手会圆满举办",
+   "summary": "12月17日，2026年度中国游戏产业年会拉开帷幕，同日上午，徐汇游戏产业高地建设携手会在西岸国际会展中心举行。作为海派文化发源地、中西文化交汇地的徐汇，正把深厚的产业基础与开放的创新生态，化作游戏产业发展的沃土。当AI重塑游戏制作与体验、出海成为增长必答题，本次携手会围绕政策护航、技术变革与全球竞争三大维度展开深入研讨。…",
+   "url": "http://www.gamelook.com.cn/2026/12/609032/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-18T06:09:36+08:00",
+   "publishedTs": 1797545376000,
+   "image": "https://img.gamelook.com.cn/2026/12/xcy01.jpg",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104874",
+   "title": "冬雪无眠",
+   "summary": "《崩坏学园2》官方最新公告｜冬雪无眠",
+   "url": "https://www.benghuai.com/news/?para=1_20104874",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-18T00:00:00+08:00",
+   "publishedTs": 1797523200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -466,6 +851,231 @@
    "headline": false
   },
   {
+   "id": "automaton--again-coming-to-steam-on-january-26",
+   "title": "Cel-shaded anime style action roguelike Bless You Again coming to Steam on January 26, featuring magical girl dungeon crawling",
+   "summary": "It features elemental magic and 5 distinct characters",
+   "url": "https://automaton-media.com/en/news/bless-you-again-coming-to-steam-on-january-26/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T15:54:34+08:00",
+   "publishedTs": 1797494074000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76884-header.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "automaton-waifu-tactical-force-gets-steam-demo",
+   "title": "Anime multiplayer first-person shooter WTF – Waifu Tactical Force gets Steam demo",
+   "summary": "WTF – Waifu Tactical Force is set to release on January 28, 2028 for PC.",
+   "url": "https://automaton-media.com/en/news/anime-multiplayer-first-person-shooter-wtf-waifu-tactical-force-gets-steam-demo/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T14:14:21+08:00",
+   "publishedTs": 1797488061000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76867header.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "automaton-lationship-in-new-nintendo-interview",
+   "title": "Toby Fox and Touhou Project creator ZUN talk about their relationship in new Nintendo interview",
+   "summary": "Toby Fox was apparently so nervous about meeting ZUN for the first time that he barely remembers the encounter.",
+   "url": "https://automaton-media.com/en/news/toby-fox-and-touhou-project-creator-zun-talk-about-their-relationship-in-new-nintendo-interview/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T13:33:16+08:00",
+   "publishedTs": 1797485596000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261217-76855-header.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "automaton-irl-who-supposedly-died-14-years-ago",
+   "title": "Key visual novel Kousai Toshi coming to Steam on December 21. A cybercrime investigator reunites with a girl who supposedly died 14 years ago",
+   "summary": "This follows the Japan only launch in 2025.",
+   "url": "https://automaton-media.com/en/news/key-visual-novel-kousai-toshi-coming-to-steam-on-december-21-a-cybercrime-investigator-reunites-with-a-girl-who-supposedly-died-14-years-ago/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T11:47:20+08:00",
+   "publishedTs": 1797479240000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261216-485319-header.webp",
+   "tags": [
+    "新角色"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608817",
+   "title": "二麻这么猛的么？“虚拟主播”打麻将新游，闯入日本畅销榜TOP20",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/最近两年，随着新一轮二游大战进入白热化，各家厂商都逐渐端出了自己的杀手锏，从今年年末到明年年初，将有多款旗舰级二游产品上线。 除了这些已经亮相或即将亮相的产品之外，还有不少厂商手上依旧捏着二游手牌，而这其中，最特别的一款游戏或许就是腾讯的 《虚环》 。…",
+   "url": "http://www.gamelook.com.cn/2026/12/608817/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T09:36:47+08:00",
+   "publishedTs": 1797471407000,
+   "image": "https://img.gamelook.com.cn/2026/12/VT1.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608813",
+   "title": "蔡浩宇首款AI游戏《星之低语》停服，但米哈游的AI探索并未停下",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/12月15日，Steam上一则停服公告，把很多人记忆里的那个”太空里的女孩”送上了倒计时。 米哈游联合创始人蔡浩宇离开管理岗后创立的AI公司Anuttacon做的第一款游戏，《Whispers from the Star》，国内媒体叫它《星之低语》或《群星低语》…",
+   "url": "http://www.gamelook.com.cn/2026/12/608813/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T09:28:43+08:00",
+   "publishedTs": 1797470923000,
+   "image": "https://img.gamelook.com.cn/2026/12/mihyAIclose-1024x662.jpg",
+   "tags": [
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608856",
+   "title": "大作井喷的年末都在等新神，但C位怎么还是《原神》？",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/究竟什么样的落幕，才配得上提瓦特这一路的颠沛流离。 这个困扰全球旅行者超六年的问题，今天随着《原神》7.3版本上线，终于有了答案。另一个贯穿提瓦特冒险之旅的好奇，也得到解决——至冬之后故事将走向何处？ 作为全年最重磅的版本，玩家期待多年的神级角色至冬女皇正式入池。…",
+   "url": "http://www.gamelook.com.cn/2026/12/608856/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-17T08:12:26+08:00",
+   "publishedTs": 1797466346000,
+   "image": "https://img.gamelook.com.cn/2026/12/mhyy001.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104956",
+   "title": "IOS更新异常说明处理",
+   "summary": "《崩坏学园2》官方最新公告｜IOS更新异常说明处理",
+   "url": "https://www.benghuai.com/news/?para=1_20104956",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-17T00:00:00+08:00",
+   "publishedTs": 1797436800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 54.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104863",
+   "title": "莱茵的清算",
+   "summary": "《崩坏学园2》官方最新公告｜莱茵的清算",
+   "url": "https://www.benghuai.com/news/?para=1_20104863",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-17T00:00:00+08:00",
+   "publishedTs": 1797436800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104862",
+   "title": "少女的心愿",
+   "summary": "《崩坏学园2》官方最新公告｜少女的心愿",
+   "url": "https://www.benghuai.com/news/?para=1_20104862",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-17T00:00:00+08:00",
+   "publishedTs": 1797436800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104856",
+   "title": "幸腹飨宴连登",
+   "summary": "《崩坏学园2》官方最新公告｜幸腹飨宴连登",
+   "url": "https://www.benghuai.com/news/?para=1_20104856",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-17T00:00:00+08:00",
+   "publishedTs": 1797436800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-23024-1323211-html",
    "title": "《阴阳师》关于版本活动首领战外挂冲榜的处理公告",
    "summary": "《阴阳师》致力于营造公平、健康的游戏环境。为维护正常的游戏秩序及广大阴阳师大人的共同利益，寮办始终对使用外挂等违规行为保持零容忍态度，并持续开展监测和打击。",
@@ -485,6 +1095,47 @@
     "官方公告"
    ],
    "score": 54.0,
+   "headline": false
+  },
+  {
+   "id": "yh-265659-html",
+   "title": "《异环》延迟开服公告",
+   "summary": "《异环》官方公告｜《异环》延迟开服公告",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261217/265659.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-17T00:00:00+08:00",
+   "publishedTs": 1797436800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 54.0,
+   "headline": false
+  },
+  {
+   "id": "planet-168409",
+   "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+   "summary": "关于近期外挂违规行为的处理公示（12月16日更新）",
+   "url": "https://planet.mihoyo.com/news/detail/168409",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-16T19:00:00+08:00",
+   "publishedTs": 1797418800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 62.0,
    "headline": false
   },
   {
@@ -528,6 +1179,26 @@
    "headline": false
   },
   {
+   "id": "automaton-r-case-remake-among-other-guest-npcs",
+   "title": "Tekken’s Katsuhiro Harada and Touhou Project creator ZUN to appear in Portopia Serial Murder Case remake among other guest NPCs",
+   "summary": "The creators will appear as NPCs you can accidentally dial as \"wrong numbers\" during investigation.",
+   "url": "https://automaton-media.com/en/news/tekkens-katsuhiro-harada-and-touhou-project-creator-zun-to-appear-in-portopia-serial-murder-case-remake-among-other-guest-npcs/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-16T17:16:39+08:00",
+   "publishedTs": 1797412599000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261216-76801-header.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 28.0,
+   "headline": false
+  },
+  {
    "id": "genshin-22044",
    "title": "「详寻殊异之理」活动：差异校对挑战",
    "summary": "「详寻殊异之理」",
@@ -546,6 +1217,46 @@
     "活动公告"
    ],
    "score": 63.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608738",
+   "title": "二游《白银之城》开门红！日韩台畅销榜TOP10，PS主机日韩23国TOP10",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/今年的二游，真的有点玩不过来了。 前两年各家公司攒下来的旗舰级二游，在今年被一口气释放。年初鹰角《明日方舟：终末地》和完美世界《异环》前后脚上线，年末这一波相当密集：蛮啾《蓝色星原：旅谣》、乐元素《 白银之城 》排队公测，本周还有国产漫改游戏《异人之下》。…",
+   "url": "http://www.gamelook.com.cn/2026/12/608738/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-16T11:24:21+08:00",
+   "publishedTs": 1797391461000,
+   "image": "https://img.gamelook.com.cn/2026/12/byzc​1.jpg",
+   "tags": [
+    "媒体"
+   ],
+   "score": 21.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608775",
+   "title": "腾讯又多一个AI神器，《吐司》想让普通玩家”一句话造游戏”！",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/放眼全球，“一句话生成小游戏或应用”在今年下半年的确成了科技巨头集体下注的风口 海外市场上，Meta 在 9 月的 Meta Connect 大会上亮出了基于 Horizon Engine 的 Horizon Create和 Horizon Studio…",
+   "url": "http://www.gamelook.com.cn/2026/12/608775/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-16T11:21:38+08:00",
+   "publishedTs": 1797391298000,
+   "image": "https://img.gamelook.com.cn/2026/12/tst001.jpg",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 21.0,
    "headline": false
   },
   {
@@ -588,6 +1299,113 @@
     "千星奇域"
    ],
    "score": 63.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104858",
+   "title": "水晶商店&琳琅屋新增",
+   "summary": "《崩坏学园2》官方最新公告｜水晶商店&琳琅屋新增",
+   "url": "https://www.benghuai.com/news/?para=1_20104858",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-16T09:00:00+08:00",
+   "publishedTs": 1797382800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 43.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104857",
+   "title": "星河梦渡看板礼包",
+   "summary": "《崩坏学园2》官方最新公告｜星河梦渡看板礼包",
+   "url": "https://www.benghuai.com/news/?para=1_20104857",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-16T09:00:00+08:00",
+   "publishedTs": 1797382800000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 55.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104855",
+   "title": "吼姆的交易",
+   "summary": "《崩坏学园2》官方最新公告｜吼姆的交易",
+   "url": "https://www.benghuai.com/news/?para=1_20104855",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-16T09:00:00+08:00",
+   "publishedTs": 1797382800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 43.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104853",
+   "title": "V13.5版本崩坏屋更新内容一览",
+   "summary": "《崩坏学园2》官方最新公告｜V13.5版本崩坏屋更新内容一览",
+   "url": "https://www.benghuai.com/news/?para=1_20104853",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-16T09:00:00+08:00",
+   "publishedTs": 1797382800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 43.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104852",
+   "title": "V13.5【幸腹飨宴】版本更新内容",
+   "summary": "《崩坏学园2》官方最新公告｜V13.5【幸腹飨宴】版本更新内容",
+   "url": "https://www.benghuai.com/news/?para=1_20104852",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-16T09:00:00+08:00",
+   "publishedTs": 1797382800000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 77.0,
    "headline": false
   },
   {
@@ -635,6 +1453,27 @@
    "headline": true
   },
   {
+   "id": "bh2-20104937",
+   "title": "雪鹿巡歌",
+   "summary": "《崩坏学园2》官方最新公告｜雪鹿巡歌",
+   "url": "https://www.benghuai.com/news/?para=1_20104937",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-16T00:00:00+08:00",
+   "publishedTs": 1797350400000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 43.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_ccd038e540d64393-html-type-0",
    "title": "4.0「應門者」版本更新維護公告",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -673,6 +1512,69 @@
     "官方公告"
    ],
    "score": 47.0,
+   "headline": false
+  },
+  {
+   "id": "yh-265608-html",
+   "title": "《异环》1.6版本「绯愿的终幕曲」更新公告",
+   "summary": "《异环》计划将于12月17日06:00 – 11:00进行版本更新维护。本次更新维护完成后，将开启全新1.6版本「绯愿的终幕曲」。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261216/265608.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-16T00:00:00+08:00",
+   "publishedTs": 1797350400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 65.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-9322",
+   "title": "2027终末回响-镌宇留声 第二轮售票现已开启",
+   "summary": "【2027终末回响-镌宇留声】 第二轮售票现已开启更多详情",
+   "url": "https://endfield.hypergryph.com/news/9322",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-15T19:00:00+08:00",
+   "publishedTs": 1797332400000,
+   "image": "https://web.hycdn.cn/upload/image/20261214/7c6356581901a6bd6c2711a21481e39b.png",
+   "tags": [
+    "活动"
+   ],
+   "score": 63.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-7200",
+   "title": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
+   "summary": "亲爱的管理员：「绯红瑰宝」重构寻访1开放期间，6星干员【洛茜】获取概率提升！「赤獠申领」重构申领1开放期间，6星武器【狼之绯（单手剑）】获取概率提升！▼//开放时间2026/12/16 12:00（服",
+   "url": "https://endfield.hypergryph.com/news/7200",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-15T18:30:00+08:00",
+   "publishedTs": 1797330600000,
+   "image": "https://web.hycdn.cn/upload/image/20261212/99c55f1a468e645d0a686dffe32b762e.jpg",
+   "tags": [
+    "新角色"
+   ],
+   "score": 63.0,
    "headline": false
   },
   {
@@ -779,6 +1681,26 @@
    "headline": false
   },
   {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-608705",
+   "title": "二游大佬Cygames史诗级灾难：遭黑产猛攻，马娘等游戏急换云服务",
+   "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/可以说12月初的Cygames正处在一整年中最风光的时刻。Cy发行的8款大型手游中7款单月销售额突破了10亿日元的标准线，产品成功率高达88%。 公司高层志得意满，老板拍板表示还要再做7个游戏，想把二游生意做成流水线。…",
+   "url": "http://www.gamelook.com.cn/2026/12/608705/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-15T10:35:36+08:00",
+   "publishedTs": 1797302136000,
+   "image": "https://img.gamelook.com.cn/2026/12/CYNHN1.png",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 21.0,
+   "headline": false
+  },
+  {
    "id": "wuwa-5929",
    "title": "《鸣潮》4.0版本更新维护预告",
    "summary": "《鸣潮》4.0版本更新维护预告",
@@ -824,6 +1746,28 @@
    "headline": false
   },
   {
+   "id": "yh-265583-html",
+   "title": "《异环》1.6版本PC端预下载现已开启",
+   "summary": "《异环》1.6版本「绯愿的终幕曲」PC端预下载现已开启，鉴定师可提前下载部分资源，在版本更新维护结束后更快进入游戏。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261215/265583.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-15T00:00:00+08:00",
+   "publishedTs": 1797264000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "公告"
+   ],
+   "score": 55.0,
+   "headline": false
+  },
+  {
    "id": "chuapp-p-www-chuapp-com-article-291843-html",
    "title": "国内大厂齐聚东京，折叠屏还能怎么玩？",
    "summary": "近日，触乐受邀参加了苹果在东京举办的一场游戏展示，来自中国、日本和韩国的12家游戏开发团队带来了各自的作品，既有《Pokémon TCG Pocket》《怪物猎人：旅人》这样的知名IP衍生作品，也有《明日方舟：终末地》《鸣潮》《绝区零》等近年备受关注的国产游戏…",
@@ -861,6 +1805,29 @@
     "官方公告"
    ],
    "score": 55.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104851",
+   "title": "V13.5版本更新维护通知",
+   "summary": "《崩坏学园2》官方最新公告｜V13.5版本更新维护通知",
+   "url": "https://www.benghuai.com/news/?para=1_20104851",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-14T18:00:00+08:00",
+   "publishedTs": 1797242400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 77.0,
    "headline": false
   },
   {
@@ -1180,6 +2147,26 @@
    "headline": false
   },
   {
+   "id": "planet-168314",
+   "title": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
+   "summary": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
+   "url": "https://planet.mihoyo.com/news/detail/168314",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-11T18:00:00+08:00",
+   "publishedTs": 1796983200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
+   "tags": [
+    "活动"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "arknights-4912",
    "title": "[活动预告]SideStory「未许之地」复刻即将开启",
    "summary": "一、SideStory「未许之地」限时复刻开启活动时间：12月16日 04:00 - 12月30日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「未许之地」活动关卡，玩家可通过活动关卡",
@@ -1240,6 +2227,47 @@
     "官方公告"
    ],
    "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-3899",
+   "title": "感恩答谢 | 致管理员的谢礼",
+   "summary": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》近期在全球范围内获得了多项荣誉奖项：·【PlayStation® Partner Awards 2026 PARTNER AWAR",
+   "url": "https://endfield.hypergryph.com/news/3899",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-11T11:03:00+08:00",
+   "publishedTs": 1796958180000,
+   "image": "https://web.hycdn.cn/upload/image/20261211/4af26fbd8a3601d832a70f7c0573b72f.jpg",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20103562",
+   "title": "乌合之心",
+   "summary": "《崩坏学园2》官方最新公告｜乌合之心",
+   "url": "https://www.benghuai.com/news/?para=1_20103562",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-11T00:00:00+08:00",
+   "publishedTs": 1796918400000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 38.0,
    "headline": false
   },
   {
@@ -1305,6 +2333,48 @@
    "headline": false
   },
   {
+   "id": "planet-168254",
+   "title": "「沐雪季」旅行季卡 上线说明",
+   "summary": "「沐雪季」旅行季卡 上线说明",
+   "url": "https://planet.mihoyo.com/news/detail/168254",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-10T10:30:00+08:00",
+   "publishedTs": 1796869800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "planet-168259",
+   "title": "关于近期外挂违规行为的处理公示",
+   "summary": "亲爱的种星人： 为维护公平、健康的游戏环境，保障各位种星人的账号安全与游戏体验，自开服以来，我们持续监测并处理发布违规信息、使用外挂或脚本等第三方辅助工具、恶意利用游戏漏洞获取不正当收益等行为。具体规则请参阅 《公平运营声明》 。 安全提醒：请各位种星人妥善保护账号与个人信息，不要共享或外借账号，警惕扫码代练、非官方充值和虚假福利信息。…",
+   "url": "https://planet.mihoyo.com/news/detail/168259",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-09T19:04:11+08:00",
+   "publishedTs": 1796814251000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
    "id": "bh3-168247",
    "title": "天外幽影的独白丨全新主线更新，参与得水晶等奖励",
    "summary": "比暴风雨更可怕的，是水面下蛰伏的漩涡。比沉眠不醒更可怕的，是再也无法回到本应属于自己的梦里。",
@@ -1347,6 +2417,28 @@
    "headline": false
   },
   {
+   "id": "bh2-20104234",
+   "title": "关于游戏充值异常问题的修复说明",
+   "summary": "《崩坏学园2》官方版本信息｜关于游戏充值异常问题的修复说明",
+   "url": "https://www.benghuai.com/news/?para=1_20104234",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-09T10:00:00+08:00",
+   "publishedTs": 1796781600000,
+   "image": "",
+   "tags": [
+    "更新维护",
+    "官方公告",
+    "版本信息"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1322579-html",
    "title": "全新版本「枷岛之章·命局无归」正式开启！",
    "summary": "心界启扉，逆命刻世。全平台互通新区【刻世心界】现已开启！全新SSR阶式神 刻世命 （CV：小野友树 / 姜子翰） 今日降临平安京！",
@@ -1385,6 +2477,27 @@
     "版本PV"
    ],
    "score": 60.0,
+   "headline": false
+  },
+  {
+   "id": "yh-265463-html",
+   "title": "《异环》1.6版本前瞻特别节目 | 情报回顾",
+   "summary": "1.6版本前瞻特别节目现已结束，感谢各位鉴定师的收看。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261209/265463.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-09T00:00:00+08:00",
+   "publishedTs": 1796745600000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "公告"
+   ],
+   "score": 72.0,
    "headline": false
   },
   {
@@ -1509,6 +2622,48 @@
     "官方公告"
    ],
    "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104740",
+   "title": "阿撒托斯·混沌原核",
+   "summary": "《崩坏学园2》官方祈愿信息｜阿撒托斯·混沌原核",
+   "url": "https://www.benghuai.com/news/?para=1_20104740",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-07T00:00:00+08:00",
+   "publishedTs": 1796572800000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104819",
+   "title": "极乐都之上",
+   "summary": "《崩坏学园2》官方活动介绍｜极乐都之上",
+   "url": "https://www.benghuai.com/news/?para=1_20104819",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-07T00:00:00+08:00",
+   "publishedTs": 1796572800000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -1653,6 +2808,127 @@
    "headline": false
   },
   {
+   "id": "planet-165796",
+   "title": "《星布谷地》星海唤舟概率公示",
+   "summary": "《星布谷地》官方公告｜《星布谷地》星海唤舟概率公示",
+   "url": "https://planet.mihoyo.com/news/detail/165796",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "publishedTs": 1796346000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167437",
+   "title": "《星布谷地》发型染色概率公示",
+   "summary": "如何进行发型染色？ 可分别使用鲜花，或者魔发泡泡进行发型染色，使用鲜花可以为发型进行全染，使用魔发泡泡可以进行挑染，两者可染的色系相同。每次染发会随机获得发色，每种发色的随机概率均为16.6667%，若抽到重复发色会分别转换为「魔发思绪花签」和「魔发呓语花签」 什么是魔发泡泡？…",
+   "url": "https://planet.mihoyo.com/news/detail/167437",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "publishedTs": 1796346000000,
+   "image": "",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167614",
+   "title": "《星布谷地》公测PV | 欢迎你，种星人！",
+   "summary": "欢迎来到星布谷地！",
+   "url": "https://planet.mihoyo.com/news/detail/167614",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "publishedTs": 1796346000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167614/8ea44852662c5196ec7bf9703fded7da_5427379877566106191.jpg",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 68.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167631",
+   "title": "「致种星人的一封信」活动说明",
+   "summary": "「致种星人的一封信」活动说明",
+   "url": "https://planet.mihoyo.com/news/detail/167631",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-04T08:30:30+08:00",
+   "publishedTs": 1796344230000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167630",
+   "title": "《星布谷地》社区友好公约",
+   "summary": "《星布谷地》社区友好公约",
+   "url": "https://planet.mihoyo.com/news/detail/167630",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T08:30:20+08:00",
+   "publishedTs": 1796344220000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167629",
+   "title": "《星布谷地》防沉迷系统公告",
+   "summary": "《星布谷地》防沉迷系统公告",
+   "url": "https://planet.mihoyo.com/news/detail/167629",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T08:30:10+08:00",
+   "publishedTs": 1796344210000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1322557-html",
    "title": "一目连赛季新皮肤「不辞春」即将上线！可通过荣誉商店免费获取~",
    "summary": "樱色落于发梢 揽一席春光，静御风息。",
@@ -1689,6 +2965,26 @@
    "tags": [
     "更新维护",
     "官方公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167632",
+   "title": "《星布谷地》违规泄密问题等处理声明",
+   "summary": "《星布谷地》违规泄密问题等处理声明",
+   "url": "https://planet.mihoyo.com/news/detail/167632",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-03T20:00:00+08:00",
+   "publishedTs": 1796299200000,
+   "image": "",
+   "tags": [
+    "公告"
    ],
    "score": 42.0,
    "headline": false
@@ -1976,6 +3272,27 @@
    "headline": false
   },
   {
+   "id": "planet-167539",
+   "title": "预下载开启，10000份杏鲍菇大放送！",
+   "summary": "✨10000份真实杏鲍菇大放送！种星人前往官网活动页参与「杏鲍菇转转乐」活动，有机会获得真实杏鲍菇礼包！",
+   "url": "https://planet.mihoyo.com/news/detail/167539",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-01T12:30:00+08:00",
+   "publishedTs": 1796099400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167539/be3dcefbbf155f512f7dcbf85c63d006_2814337039184364384.jpg",
+   "tags": [
+    "活动福利",
+    "更新维护"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "genshin-22068",
    "title": "米游社原神区「每日签到」有奖活动开启",
    "summary": "「每日签到」有奖活动",
@@ -2188,6 +3505,27 @@
    "headline": false
   },
   {
+   "id": "bh2-20104739",
+   "title": "瓦雷弗尔",
+   "summary": "《崩坏学园2》官方祈愿信息｜瓦雷弗尔",
+   "url": "https://www.benghuai.com/news/?para=1_20104739",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-30T00:00:00+08:00",
+   "publishedTs": 1795968000000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_8bfdfc6152f12768-html-type-0",
    "title": "4.0版本製作組播報",
    "summary": "《重返未来：1999》官方活动（繁体中文站）",
@@ -2227,6 +3565,47 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104818",
+   "title": "揭秘狐妖汤",
+   "summary": "《崩坏学园2》官方活动介绍｜揭秘狐妖汤",
+   "url": "https://www.benghuai.com/news/?para=1_20104818",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-27T00:00:00+08:00",
+   "publishedTs": 1795708800000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-3890",
+   "title": "「穿越甚大蘑境与你相逢」版本创作征集活动进行中",
+   "summary": "管理员，《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本创作征集活动正在哔哩哔哩、抖音、小红书、微博、微信游戏圈、TapTap等多个社区平台进行中。按对应要求进行内容创作与分享，即可参与奖金瓜分、创作",
+   "url": "https://endfield.hypergryph.com/news/3890",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-26T13:00:00+08:00",
+   "publishedTs": 1795669200000,
+   "image": "https://web.hycdn.cn/upload/image/20261125/7750658a37b704ad947546709eb427fc.jpg",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -2271,6 +3650,50 @@
    "headline": false
   },
   {
+   "id": "endfield-5979",
+   "title": "「穿越甚大蘑境与你相逢」版本更新说明",
+   "summary": "终于……终于……一切的相逢在穿越“蘑境”之后。亲爱的管理员：欢迎来到全新版本「穿越甚大蘑境与你相逢」！▼//更新维护及补偿说明■ 更新维护时间2026/11/25 06:00 - 2026/11/25",
+   "url": "https://endfield.hypergryph.com/news/5979",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-25T09:00:00+08:00",
+   "publishedTs": 1795568400000,
+   "image": "https://web.hycdn.cn/upload/image/20261124/818bac8b584d3949f589963dba7b635b.jpg",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "yh-265226-html",
+   "title": "《异环》11月26日停服维护公告",
+   "summary": "为了给各位鉴定师带来更好的游戏体验，《异环》将于11月26日06:00 - 11:00进行停服维护。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261125/265226.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-25T00:00:00+08:00",
+   "publishedTs": 1795536000000,
+   "image": "",
+   "tags": [
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 60.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167436",
    "title": "协同补给丨协同者「薇塔」开放获取",
    "summary": "参与至多60次补给必定获得S级协同者「薇塔」。前60次补给中，每参与10次补给均可获得装备补给卡×2，总共可得装备补给卡×12！",
@@ -2311,6 +3734,48 @@
    "headline": false
   },
   {
+   "id": "endfield-7201",
+   "title": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
+   "summary": "亲爱的管理员：「致每一个飘游之愿」重构寻访1开放期间，6星干员【洁尔佩塔】获取概率提升！「飘行申领」重构申领1开放期间，6星武器【使命必达（施术单元）】获取概率提升！▼//开放时间「穿越甚大蘑境与你相",
+   "url": "https://endfield.hypergryph.com/news/7201",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-24T13:00:00+08:00",
+   "publishedTs": 1795496400000,
+   "image": "https://web.hycdn.cn/upload/image/20261123/b869cef4f3221001cb2d2f922a2c684b.jpg",
+   "tags": [
+    "新角色"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-6083",
+   "title": "「恣游申领」限时特卖说明",
+   "summary": "亲爱的管理员：「恣游申领」开放期间，6星武器【甜美交易（长柄武器）】获取概率提升！▼//「恣游申领」· 开放时间：「穿越甚大蘑境与你相逢」版本更新后开启，于3次「特许寻访」后结束（从「锻砧、行囊与蜜糖",
+   "url": "https://endfield.hypergryph.com/news/6083",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-24T12:30:00+08:00",
+   "publishedTs": 1795494600000,
+   "image": "https://web.hycdn.cn/upload/image/20261120/f0c44d447ed43eee3d065ee0db6e44f7.jpg",
+   "tags": [
+    "版本更新",
+    "新角色",
+    "官方公告"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167432",
    "title": "《崩坏3》9.2版本维护通知、新活动预告",
    "summary": "为了给舰长带来更好的游戏体验，《崩坏3》将在11月26日（周四）进行版本更新维护，维护完成后将更新为9.2版本——「天外孑行」。",
@@ -2331,6 +3796,28 @@
     "更新维护"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-8535",
+   "title": "「锻砧、行囊与蜜糖」特许寻访说明",
+   "summary": "亲爱的管理员：「锻砧、行囊与蜜糖」特许寻访开放期间，6星干员【小刻】获取概率提升！「漫野探奇」限时签到活动同步开放，累计签到可获得【漫野探奇寻访凭证】×5等奖励，还可在【集成配额交易】中进行【漫野探奇",
+   "url": "https://endfield.hypergryph.com/news/8535",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-24T12:00:00+08:00",
+   "publishedTs": 1795492800000,
+   "image": "https://web.hycdn.cn/upload/image/20261120/9adde3baf95bc9e82356706673ae2091.jpg",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -2394,6 +3881,174 @@
    "headline": false
   },
   {
+   "id": "endfield-9324",
+   "title": "「穿越甚大蘑境与你相逢」版本预下载与更新预告",
+   "summary": "亲爱的管理员：《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本预下载现已开启，管理员可提前下载PC端、移动端及PlayStation®5的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，我们",
+   "url": "https://endfield.hypergryph.com/news/9324",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-23T12:00:00+08:00",
+   "publishedTs": 1795406400000,
+   "image": "https://web.hycdn.cn/upload/image/20261120/c43775332a44d73a4b2fe51484291215.jpg",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护"
+   ],
+   "score": 68.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104767",
+   "title": "辉红疗愈",
+   "summary": "《崩坏学园2》官方活动介绍｜辉红疗愈",
+   "url": "https://www.benghuai.com/news/?para=1_20104767",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-23T00:00:00+08:00",
+   "publishedTs": 1795363200000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-1157",
+   "title": "「穿越甚大蘑境与你相逢」版本研发通讯",
+   "summary": "亲爱的管理员：这里是《明日方舟：终末地》项目组。用晦而明，万物将新。《明日方舟：终末地》新版本「穿越甚大蘑境与你相逢」将于2026年11月25日开启。通过本期研发通讯，我们将为管理员介绍即将在此版本中",
+   "url": "https://endfield.hypergryph.com/news/1157",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-22T10:30:00+08:00",
+   "publishedTs": 1795314600000,
+   "image": "https://web.hycdn.cn/upload/image/20261118/74ed11de2eef2c66113bc72a8bcd7311.jpg",
+   "tags": [
+    "版本更新"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104678",
+   "title": "体力折扣",
+   "summary": "《崩坏学园2》官方活动介绍｜体力折扣",
+   "url": "https://www.benghuai.com/news/?para=1_20104678",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-20T04:00:00+08:00",
+   "publishedTs": 1795118400000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104737",
+   "title": "燃星秘匣",
+   "summary": "《崩坏学园2》官方祈愿信息｜燃星秘匣",
+   "url": "https://www.benghuai.com/news/?para=1_20104737",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-20T00:00:00+08:00",
+   "publishedTs": 1795104000000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104736",
+   "title": "丧恸哀光",
+   "summary": "《崩坏学园2》官方祈愿信息｜丧恸哀光",
+   "url": "https://www.benghuai.com/news/?para=1_20104736",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-20T00:00:00+08:00",
+   "publishedTs": 1795104000000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104803",
+   "title": "杏·童话小坏蛋看板礼包",
+   "summary": "《崩坏学园2》官方活动介绍｜杏·童话小坏蛋看板礼包",
+   "url": "https://www.benghuai.com/news/?para=1_20104803",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-20T00:00:00+08:00",
+   "publishedTs": 1795104000000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104719",
+   "title": "因坦斯小黑屋",
+   "summary": "《崩坏学园2》官方活动介绍｜因坦斯小黑屋",
+   "url": "https://www.benghuai.com/news/?para=1_20104719",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-20T00:00:00+08:00",
+   "publishedTs": 1795104000000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "arknights-3029",
    "title": "《明日方舟》制作组通讯#71期",
    "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，SideStory「雪山降临1101」复刻即将开启，欢迎大家体验，同时也再次感谢大家对于SideStory「",
@@ -2411,6 +4066,26 @@
     "活动福利"
    ],
    "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "yh-265104-html",
+   "title": "《异环》TGA 2026提名答谢",
+   "summary": "《异环》有幸在【The Game Awards (TGA) 2026】中获得“年度最佳移动游戏”提名。我们深知，这份肯定离不开鉴定师长久以来的关注与支持。每一份陪伴都让我们倍感珍惜，在此由衷感谢大家一路同行。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261118/265104.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-18T00:00:00+08:00",
+   "publishedTs": 1794931200000,
+   "image": "",
+   "tags": [
+    "公告"
+   ],
+   "score": 32.0,
    "headline": false
   },
   {
@@ -2497,6 +4172,50 @@
     "官方公告"
    ],
    "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104718",
+   "title": "斯坦因秘境",
+   "summary": "《崩坏学园2》官方活动介绍｜斯坦因秘境",
+   "url": "https://www.benghuai.com/news/?para=1_20104718",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-13T00:00:00+08:00",
+   "publishedTs": 1794499200000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动介绍"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "yh-265045-html",
+   "title": "《异环》11月13日不停服更新公告",
+   "summary": "服务器预计于11月13日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261113/265045.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-13T00:00:00+08:00",
+   "publishedTs": 1794499200000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -2858,6 +4577,27 @@
    "headline": false
   },
   {
+   "id": "bh2-20104735",
+   "title": "妮娜&黛尔塔",
+   "summary": "《崩坏学园2》官方祈愿信息｜妮娜&黛尔塔",
+   "url": "https://www.benghuai.com/news/?para=1_20104735",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-09T00:00:00+08:00",
+   "publishedTs": 1794153600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "arknights-5197",
    "title": "[明日方舟]11月08日停机维护结束公告",
    "summary": "感谢您对《明日方舟》的关注与支持，11月08日16:00开启的停机维护现已完成，玩家可正常进行登录。本次停机维护给各位玩家带来的不便，我们深表歉意！还请各位玩家相互转告。维护补偿：合成玉*400、理智",
@@ -3030,6 +4770,29 @@
    "headline": false
   },
   {
+   "id": "yh-264931-html",
+   "title": "《异环》11月6日不停服更新公告",
+   "summary": "服务器预计于11月6日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。本次更新不会影响正常游戏进程，更新期间可能出现短暂闪断，届时重新登录游戏即可完成更新。由此给您带来的不便，项目组深感歉意！",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261106/264931.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-06T00:00:00+08:00",
+   "publishedTs": 1793894400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "zzz-167256",
    "title": "《绝区零》对iPhone Duo机型的适配说明",
    "summary": "《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。",
@@ -3128,6 +4891,29 @@
     "官方公告"
    ],
    "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "yh-264869-html",
+   "title": "《异环》1.5版本「致电，空想迷数」更新公告",
+   "summary": "《异环》计划将于11月5日06:00 – 11:00进行版本更新维护。本次更新维护完成后，将开启全新1.5版本「致电，空想迷数」。",
+   "url": "https://yh.wanmei.com/news/gamebroad/20261104/264869.html",
+   "sourceId": "yh",
+   "source": "异环官网",
+   "company": "完美世界",
+   "game": "异环",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-04T00:00:00+08:00",
+   "publishedTs": 1793721600000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -3403,6 +5189,26 @@
    "headline": false
   },
   {
+   "id": "planet-167133",
+   "title": "好星友就这么搭，三人成团必得阿奇宝上衣",
+   "summary": "穿搭相配，快乐翻倍！美妙就是有朋友在身旁的每一秒~",
+   "url": "https://planet.mihoyo.com/news/detail/167133",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-30T12:00:00+08:00",
+   "publishedTs": 1793332800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167133/b741fd1ed3baa8e000817ccdbc0f21f0_6842929360050126754.png",
+   "tags": [
+    "活动"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
    "id": "arknights-1440",
    "title": "[明日方舟]11月01日06:00版本更新停机维护公告",
    "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》新版本预下载现已开启，玩家可提前下载PC端的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，《明日方舟》计划将于2026年11月01日06:00",
@@ -3422,6 +5228,47 @@
     "官方公告"
    ],
    "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167134",
+   "title": "公测定档PV | 《星布谷地》12月4日全球上线！",
+   "summary": "有了约定相见的日子，期待将慢慢延绵成幸福； 等到相聚的时刻，欢笑会点亮所有等待的漫长。 从今天起，属于你的星球静待生长， 理想生活将从手心萌芽—— 在生活的无限可能里，仰望漫天繁星。 *当前游戏仍处于研发打磨阶段，不代表最终游戏品质。…",
+   "url": "https://planet.mihoyo.com/news/detail/167134",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-10-30T10:00:00+08:00",
+   "publishedTs": 1793325600000,
+   "image": "",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104679",
+   "title": "红之布里欧修",
+   "summary": "《崩坏学园2》官方祈愿信息｜红之布里欧修",
+   "url": "https://www.benghuai.com/news/?para=1_20104679",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-30T00:00:00+08:00",
+   "publishedTs": 1793289600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -3576,6 +5423,27 @@
    "headline": false
   },
   {
+   "id": "bh2-20104534",
+   "title": "镇罪化蝶",
+   "summary": "《崩坏学园2》官方祈愿信息｜镇罪化蝶",
+   "url": "https://www.benghuai.com/news/?para=1_20104534",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-19T00:00:00+08:00",
+   "publishedTs": 1792339200000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "wuwa-5650",
    "title": "《鸣潮》共鸣者战斗演示 | 锁暝",
    "summary": "《鸣潮》共鸣者战斗演示 | 锁暝",
@@ -3636,6 +5504,113 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104532",
+   "title": "梦想祈愿",
+   "summary": "《崩坏学园2》官方祈愿信息｜梦想祈愿",
+   "url": "https://www.benghuai.com/news/?para=1_20104532",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-15T00:00:00+08:00",
+   "publishedTs": 1791993600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104524",
+   "title": "V13.4版本崩坏屋更新内容一览",
+   "summary": "《崩坏学园2》官方版本信息｜V13.4版本崩坏屋更新内容一览",
+   "url": "https://www.benghuai.com/news/?para=1_20104524",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-10-14T09:00:00+08:00",
+   "publishedTs": 1791939600000,
+   "image": "",
+   "tags": [
+    "版本",
+    "版本信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104523",
+   "title": "V13.4【烈火新生】版本更新内容",
+   "summary": "《崩坏学园2》官方版本信息｜V13.4【烈火新生】版本更新内容",
+   "url": "https://www.benghuai.com/news/?para=1_20104523",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-10-14T09:00:00+08:00",
+   "publishedTs": 1791939600000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本信息"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104522",
+   "title": "V13.4版本更新维护通知",
+   "summary": "《崩坏学园2》官方版本信息｜V13.4版本更新维护通知",
+   "url": "https://www.benghuai.com/news/?para=1_20104522",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-10-12T18:00:00+08:00",
+   "publishedTs": 1791799200000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "版本信息"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104455",
+   "title": "尤姆·卡克斯的赐福",
+   "summary": "《崩坏学园2》官方祈愿信息｜尤姆·卡克斯的赐福",
+   "url": "https://www.benghuai.com/news/?para=1_20104455",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-12T00:00:00+08:00",
+   "publishedTs": 1791734400000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "祈愿信息"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4042,6 +6017,27 @@
    "headline": false
   },
   {
+   "id": "planet-166102",
+   "title": "「遇见好星友」测试资格传递活动开启（9月20日更新）",
+   "summary": "「遇见好星友」测试资格传递活动开启！",
+   "url": "https://planet.mihoyo.com/news/detail/166102",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-09-19T09:00:00+08:00",
+   "publishedTs": 1789779600000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "wuwa-5442",
    "title": "《鸣潮》动画短片 | 寻心",
    "summary": "《鸣潮》动画短片 | 寻心",
@@ -4252,6 +6248,66 @@
    "headline": false
   },
   {
+   "id": "planet-165895",
+   "title": "《星布谷地》App Store预订开启",
+   "summary": "亲爱的种星人，《星布谷地》App Store预订现已正式开启🎉",
+   "url": "https://planet.mihoyo.com/news/detail/165895",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-08-27T18:00:00+08:00",
+   "publishedTs": 1787824800000,
+   "image": "",
+   "tags": [
+    "活动"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165907",
+   "title": "创作征集活动开启！来成为种星创想家吧~",
+   "summary": "《星布谷地》全平台创作者征集活动开始啦，带着奇思妙想的创作灵感，一起点亮星球吧~",
+   "url": "https://planet.mihoyo.com/news/detail/165907",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-08-27T11:30:00+08:00",
+   "publishedTs": 1787801400000,
+   "image": "",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165906",
+   "title": "《星布谷地》全球预约里程碑奖励公开",
+   "summary": "亲爱的种星人，《星布谷地》全球预约里程碑活动现已开启！",
+   "url": "https://planet.mihoyo.com/news/detail/165906",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-08-27T10:15:00+08:00",
+   "publishedTs": 1787796900000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165906/9b50d490aee1a2bd5b7930997acce518_4782982577093384112.jpg",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
    "id": "starrail-1411",
    "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
    "summary": "跃迁记录统计上线官方小程序",
@@ -4270,6 +6326,47 @@
     "公告"
    ],
    "score": 52.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165894",
+   "title": "定制星海旅行计划，三人组队得测试资格！",
+   "summary": "星海旅行在即，快制定一个出行计划吧！",
+   "url": "https://planet.mihoyo.com/news/detail/165894",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-26T11:00:00+08:00",
+   "publishedTs": 1787713200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165894/274966f7f395289b36dcd88da0534b8b_1701191539401003626.jpg",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165893",
+   "title": "《星布谷地》连接PV：「连接测试」招募开启，公测定档2026冬季",
+   "summary": "你好呀，长行的旅客，这颗星球等你好久好久。",
+   "url": "https://planet.mihoyo.com/news/detail/165893",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-08-26T10:00:00+08:00",
+   "publishedTs": 1787709600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165893/c3c93935447c41981528f0341acc6886_6776309628685759224.jpg",
+   "tags": [
+    "版本PV",
+    "官方公告"
+   ],
+   "score": 60.0,
    "headline": false
   },
   {
@@ -4528,6 +6625,69 @@
    "headline": false
   },
   {
+   "id": "bh2-20104284",
+   "title": "V13.3版本已知问题列表（持续更新）",
+   "summary": "《崩坏学园2》官方版本信息｜V13.3版本已知问题列表（持续更新）",
+   "url": "https://www.benghuai.com/news/?para=1_20104284",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-12T12:00:00+08:00",
+   "publishedTs": 1786507200000,
+   "image": "",
+   "tags": [
+    "版本",
+    "版本信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104283",
+   "title": "V13.3版本崩坏屋更新内容一览",
+   "summary": "《崩坏学园2》官方版本信息｜V13.3版本崩坏屋更新内容一览",
+   "url": "https://www.benghuai.com/news/?para=1_20104283",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-12T09:00:00+08:00",
+   "publishedTs": 1786496400000,
+   "image": "",
+   "tags": [
+    "版本",
+    "版本信息"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104282",
+   "title": "V13.3【糖霜絮语】版本更新内容",
+   "summary": "《崩坏学园2》官方版本信息｜V13.3【糖霜絮语】版本更新内容",
+   "url": "https://www.benghuai.com/news/?para=1_20104282",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-12T09:00:00+08:00",
+   "publishedTs": 1786496400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本信息"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
    "id": "genshin-21849",
    "title": "游戏调研",
    "summary": "填写问卷领取原石奖励",
@@ -4565,6 +6725,29 @@
    "tags": [
     "版本更新",
     "官方公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104281",
+   "title": "V13.3版本更新维护通知",
+   "summary": "《崩坏学园2》官方版本信息｜V13.3版本更新维护通知",
+   "url": "https://www.benghuai.com/news/?para=1_20104281",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-10T18:00:00+08:00",
+   "publishedTs": 1786356000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告",
+    "版本信息"
    ],
    "score": 62.0,
    "headline": false
