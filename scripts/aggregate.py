@@ -102,10 +102,7 @@ SOURCES = [
         "id": "yystv", "name": "游研社", "company": "行业媒体", "game": "行业",
         "kind": "media", "home": "https://www.yystv.cn/", "color": "#ff5c7a",
     },
-    {
-        "id": "youxichaguan", "name": "游戏茶馆", "company": "行业媒体", "game": "行业",
-        "kind": "media", "home": "https://www.youxichaguan.com/", "color": "#f5a65b",
-    },
+    
     {
         "id": "gcores", "name": "机核", "company": "行业媒体", "game": "行业",
         "kind": "media", "home": "https://www.gcores.com/", "color": "#ffb547",
@@ -1077,8 +1074,7 @@ def fetch_yystv():
     return _fetch_media("yystv", "https://www.yystv.cn/rss/feed")
 
 
-def fetch_youxichaguan():
-    return _fetch_media("youxichaguan", "https://www.youxichaguan.com/feed", limit=10)
+
 
 
 def fetch_gcores():
@@ -1117,7 +1113,7 @@ FETCHERS = {
     "onmyoji": fetch_onmyoji,
     "yh": fetch_yh,
     "yystv": fetch_yystv,
-    "youxichaguan": fetch_youxichaguan,
+    
     "gcores": fetch_gcores,
     "gamelook": fetch_gamelook,
     "gematsu": fetch_gematsu,
