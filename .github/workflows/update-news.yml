@@ -2,10 +2,14 @@ name: 巡检并更新资讯数据
 
 on:
   schedule:
-    # GitHub Actions 的 cron 使用 UTC；1-56/5 表示每小时 01、06、11…56 分错峰执行。
-    # 目标是最迟 20 分钟内完成一次更新，通常 3~10 分钟内可见。
+    # GitHub 原生定时（UTC 错峰，每 5 分钟一次）作为兜底
     - cron: "1-56/5 * * * *"
   workflow_dispatch:
+    inputs:
+      cycle:
+        description: "内部自循环标记（保持每 5 分钟巡检）"
+        required: false
+        default: "0"
   push:
     branches: [main]
     paths:
@@ -14,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: acg-radar-update
@@ -34,6 +39,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: 保持 5 分钟巡检节奏
+        if: github.event_name == 'workflow_dispatch' && inputs.cycle == '1'
+        run: sleep 180
 
       - name: 运行纯聚合抓取脚本（无生成式 AI、只读取公开来源）
         run: python3 scripts/aggregate.py
@@ -57,4 +66,32 @@ jobs:
             sleep 5
           done
           echo "多次推送失败，放弃本次提交。" >&2
+          exit 1
+
+      - name: 预约下一轮巡检（每 5 分钟自动接力）
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          active=$(curl -fsS -H "Authorization: Bearer ${GH_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/update-news.yml/runs?per_page=30" \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); print(sum(1 for r in d.get('workflow_runs', []) if r.get('status') in ('in_progress','queued','pending')))" 2>/dev/null || echo 1)
+          case "${active}" in ''|*[!0-9]*) active=1 ;; esac
+          if [ "${active}" -gt 1 ]; then
+            echo "已有下一轮在队列中（active=${active}），无需重复预约。"
+            exit 0
+          fi
+          for attempt in 1 2 3; do
+            if curl -fsS -X POST -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/update-news.yml/dispatches" \
+              -d '{"ref":"main","inputs":{"cycle":"1"}}'; then
+              echo "已预约下一轮巡检。"
+              exit 0
+            fi
+            echo "预约失败（第 ${attempt} 次），5 秒后重试…"
+            sleep 5
+          done
+          echo "无法预约下一轮，请检查 Actions 权限。" >&2
           exit 1
