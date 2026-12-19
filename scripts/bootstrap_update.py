@@ -8,7 +8,7 @@ import time
 import urllib.request
 import zipfile
 
-ZIP_URL = "https://aka.doubaocdn.com/s/7R4V28NXm4"
+ZIP_URL = "https://aka.doubaocdn.com/s/ryztMh0RqH"
 FILES = [
     "index.html",
     "assets/app.js",
@@ -40,7 +40,7 @@ def main() -> int:
         print("nothing to commit")
         return 0
     subprocess.run(
-        ["git", "commit", "-m", "fix: 巡检脚本生成时间改为抓取完成时刻"],
+        ["git", "commit", "-m", "perf: 来源并发抓取加硬超时，慢源不再拖慢巡检"],
         check=True,
     )
     for attempt in range(1, 4):
