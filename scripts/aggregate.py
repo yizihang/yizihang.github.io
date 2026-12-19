@@ -562,7 +562,6 @@ def fetch_zzz():
 def fetch_bh3():
     rows = _fetch_content_v2(
         "b9d5f96cd69047eb", 693, "https://www.bh3.com/news", limit=24,
-        base="https://act-api-takumi-static.mihoyo.com/content_v2_user",
     )
     items = []
     for it in rows:
@@ -1159,6 +1158,7 @@ def score_item(it: dict) -> float:
 
 
 def main():
+    global NOW
     debug_ids = None
     if "--debug" in sys.argv:
         idx = sys.argv.index("--debug")
@@ -1303,6 +1303,8 @@ def main():
         n = sum(1 for x in fresh if x.get("company") == c)
         if n:
             companies.append({"name": c, "count": n})
+    # 所有来源抓取完成后再取时间，确保页面显示的「数据生成时间」不是任务开始时间
+    NOW = datetime.now(TZ)
     last_24h = NOW.timestamp() * 1000 - 86400 * 1000
     payload = {
         "meta": {
