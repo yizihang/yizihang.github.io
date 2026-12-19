@@ -10,13 +10,12 @@
 """
 from __future__ import annotations
 
+import concurrent.futures
 import html
 import json
 import os
-import queue
 import re
 import sys
-import threading
 import time
 import urllib.error
 import urllib.parse
@@ -102,7 +101,10 @@ SOURCES = [
         "id": "yystv", "name": "游研社", "company": "行业媒体", "game": "行业",
         "kind": "media", "home": "https://www.yystv.cn/", "color": "#ff5c7a",
     },
-    
+    {
+        "id": "chuapp", "name": "触乐", "company": "行业媒体", "game": "行业",
+        "kind": "media", "home": "https://www.chuapp.com/", "color": "#54b8ff",
+    },
     {
         "id": "gcores", "name": "机核", "company": "行业媒体", "game": "行业",
         "kind": "media", "home": "https://www.gcores.com/", "color": "#ffb547",
@@ -1074,7 +1076,8 @@ def fetch_yystv():
     return _fetch_media("yystv", "https://www.yystv.cn/rss/feed")
 
 
-
+def fetch_chuapp():
+    return _fetch_media("chuapp", "https://www.chuapp.com/feed")
 
 
 def fetch_gcores():
@@ -1113,7 +1116,7 @@ FETCHERS = {
     "onmyoji": fetch_onmyoji,
     "yh": fetch_yh,
     "yystv": fetch_yystv,
-    
+    "chuapp": fetch_chuapp,
     "gcores": fetch_gcores,
     "gamelook": fetch_gamelook,
     "gematsu": fetch_gematsu,
@@ -1190,33 +1193,12 @@ def main():
                 print(" -", r["publishedAt"][:16], f"[{r['category']}]", r["title"][:58], "|", r["url"][:70])
         return
 
-    # 所有来源并发抓取，并设置 22 秒总硬超时：慢源不拖累整轮巡检
-    q: queue.Queue = queue.Queue()
-
-    def worker(sid: str):
-        q.put(run_one(sid))
-
-    for s in SOURCES:
-        threading.Thread(target=worker, args=(s["id"],), daemon=True).start()
-
-    done = 0
-    deadline = time.time() + 22
-    while done < len(SOURCES) and time.time() < deadline:
-        remaining = max(0.05, min(0.5, deadline - time.time()))
-        try:
-            sid, rows, err, ms = q.get(timeout=remaining)
-        except queue.Empty:
-            continue
-        done += 1
-        results[sid] = rows
-        statuses[sid] = {"error": err, "ms": ms, "fetched": len(rows)}
-    for s in SOURCES:
-        if s["id"] not in statuses:
-            statuses[s["id"]] = {
-                "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过",
-                "ms": 22000,
-                "fetched": 0,
-            }
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        futures = {ex.submit(run_one, s["id"]): s["id"] for s in SOURCES}
+        for fut in concurrent.futures.as_completed(futures):
+            sid, rows, err, ms = fut.result()
+            results[sid] = rows
+            statuses[sid] = {"error": err, "ms": ms, "fetched": len(rows)}
 
     # 按来源组装（抓取失败时沿用 7 天内缓存，保证页面不空白）
     all_items = []
