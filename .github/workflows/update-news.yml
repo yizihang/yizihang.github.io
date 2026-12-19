@@ -2,9 +2,9 @@ name: 巡检并更新资讯数据
 
 on:
   schedule:
-    # GitHub Actions 的 cron 使用 UTC；*/5 即每 5 分钟调度一次。
+    # GitHub Actions 的 cron 使用 UTC；1-56/5 表示每小时 01、06、11…56 分错峰执行。
     # 目标是最迟 20 分钟内完成一次更新，通常 3~10 分钟内可见。
-    - cron: "*/5 * * * *"
+    - cron: "1-56/5 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
