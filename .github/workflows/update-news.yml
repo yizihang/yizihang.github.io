@@ -2,6 +2,8 @@ name: 巡检并更新资讯数据
 
 on:
   schedule:
+    # GitHub Actions 的 cron 使用 UTC；*/5 即每 5 分钟调度一次。
+    # 目标是最迟 20 分钟内完成一次更新，通常 3~10 分钟内可见。
     - cron: "*/5 * * * *"
   workflow_dispatch:
   push:
@@ -19,31 +21,40 @@ concurrency:
 
 jobs:
   update:
-    name: 抓取并提交 data/news.json
+    name: 抓取 → 归类 → 提交 data/news.json
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - name: 检出仓库
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 scripts/aggregate.py
+
+      - name: 运行纯聚合抓取脚本（无生成式 AI、只读取公开来源）
+        run: python3 scripts/aggregate.py
+
       - name: 提交数据变化
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json
           if git diff --cached --quiet; then
-            echo "无变化"
+            echo "数据没有变化，本次无需提交。"
             exit 0
           fi
           git commit -m "data: 自动巡检更新 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')（北京时间）"
           for attempt in 1 2 3; do
             if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              echo "已推送到 main。"
               exit 0
             fi
+            echo "第 ${attempt} 次推送失败，5 秒后重试…"
             sleep 5
           done
+          echo "多次推送失败，放弃本次提交。" >&2
           exit 1
