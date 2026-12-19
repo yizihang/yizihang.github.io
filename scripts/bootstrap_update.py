@@ -8,7 +8,7 @@ import time
 import urllib.request
 import zipfile
 
-ZIP_URL = "https://aka.doubaocdn.com/s/d7ThmrUhC2"
+ZIP_URL = "https://aka.doubaocdn.com/s/7R4V28NXm4"
 FILES = [
     "index.html",
     "assets/app.js",
@@ -40,12 +40,12 @@ def main() -> int:
         print("nothing to commit")
         return 0
     subprocess.run(
-        ["git", "commit", "-m", "feat: 扩展至 14 款游戏 / 21 个来源并优化跨域兜底"],
+        ["git", "commit", "-m", "fix: 巡检脚本生成时间改为抓取完成时刻"],
         check=True,
     )
     for attempt in range(1, 4):
         subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
-        pushed = subprocess.run(["git", "push", "origin", "main"])
+        pushed = subprocess.run(["git", "push", "origin", "HEAD:main"])
         if pushed.returncode == 0:
             print("pushed to main")
             return 0
