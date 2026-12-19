@@ -53,8 +53,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch origin main
-            # 直接以远端最新提交为基线，再把本次刚生成的数据覆盖到索引区，避免数据文件冲突
-            git reset --soft origin/main
+            # 以远端最新提交为基线（mixed 同时重置索引，工作区的新数据保留），
+            # 再只暂存刚生成的数据文件，避免覆盖别人同时提交的代码
+            git reset --mixed origin/main
             git add data/news.json
             if git diff --cached --quiet; then
               echo "数据没有变化，本次无需提交。"
