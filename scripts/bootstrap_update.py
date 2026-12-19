@@ -8,7 +8,7 @@ import time
 import urllib.request
 import zipfile
 
-ZIP_URL = "https://aka.doubaocdn.com/s/7R4V28NXm4"
+ZIP_URL = "https://aka.doubaocdn.com/s/kS9nb1dU1j"
 FILES = [
     "index.html",
     "assets/app.js",
@@ -34,17 +34,18 @@ def main() -> int:
         ["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"],
         check=True,
     )
-    subprocess.run(["git", "add", *FILES], check=True)
-    diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
-    if diff.returncode == 0:
-        print("nothing to commit")
-        return 0
-    subprocess.run(
-        ["git", "commit", "-m", "fix: 巡检脚本生成时间改为抓取完成时刻"],
-        check=True,
-    )
     for attempt in range(1, 4):
-        subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], check=False)
+        subprocess.run(["git", "fetch", "origin", "main"], check=True)
+        subprocess.run(["git", "reset", "--mixed", "origin/main"], check=True)
+        subprocess.run(["git", "add", *FILES], check=True)
+        diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
+        if diff.returncode == 0:
+            print("nothing to commit")
+            return 0
+        subprocess.run(
+            ["git", "commit", "-m", "chore: 恢复最终版本（20 来源 + 硬超时聚合脚本）"],
+            check=True,
+        )
         pushed = subprocess.run(["git", "push", "origin", "HEAD:main"])
         if pushed.returncode == 0:
             print("pushed to main")
