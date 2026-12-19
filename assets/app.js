@@ -300,16 +300,23 @@
   const IS_GITHUB_PAGES = /(^|\.)github\.io$/i.test(location.hostname);
   const RAW_DATA_URL = 'https://raw.githubusercontent.com/yizihang/yizihang.github.io/main/data/news.json';
 
-  async function fetchJson(url, timeoutMs = 10000) {
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
-    try {
-      const res = await fetch(url, { cache: 'no-store', signal: ctrl.signal });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res.json();
-    } finally {
-      clearTimeout(timer);
+  async function fetchJson(url, timeoutMs = 10000, retries = 2) {
+    let lastErr;
+    for (let attempt = 0; attempt <= retries; attempt += 1) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+      try {
+        const res = await fetch(url, { cache: 'no-store', signal: ctrl.signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return await res.json();
+      } catch (err) {
+        lastErr = err;
+        if (attempt < retries) await new Promise((resolve) => setTimeout(resolve, 450 * (attempt + 1)));
+      } finally {
+        clearTimeout(timer);
+      }
     }
+    throw lastErr;
   }
 
   // 将一份已校验的数据合并进页面状态；返回是否发生了更新
@@ -341,7 +348,7 @@
     if (state.rawProbeInFlight || !IS_GITHUB_PAGES) return;
     state.rawProbeInFlight = true;
     try {
-      const data = await fetchJson(`${RAW_DATA_URL}?t=${Date.now()}`, 8000);
+      const data = await fetchJson(`${RAW_DATA_URL}?t=${Date.now()}`, 8000, 1);
       if (data && data.meta && Array.isArray(data.items) && state.data &&
           Number(data.meta.generatedTs) > Number(state.data.meta.generatedTs)) {
         if (acceptIncoming(data, { silent: true, probe: true })) {
@@ -367,11 +374,11 @@
     try {
       let data;
       try {
-        data = await fetchJson(`data/news.json?t=${Date.now()}`);
+        data = await fetchJson(`data/news.json?t=${Date.now()}`, 9000, 2);
       } catch (localErr) {
         // Pages 数据暂时取不到时，尝试从仓库 raw 源兜底
         if (!state.data && IS_GITHUB_PAGES) {
-          data = await fetchJson(`${RAW_DATA_URL}?t=${Date.now()}`, 8000);
+          data = await fetchJson(`${RAW_DATA_URL}?t=${Date.now()}`, 8000, 1);
         } else {
           throw localErr;
         }
@@ -1080,8 +1087,8 @@
     });
 
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible' && state.data && !state.loadInFlight) {
-        if (Date.now() - state.lastAttemptAt > AUTO_CHECK_MS) checkForUpdates();
+      if (document.visibilityState === 'visible' && !state.loadInFlight) {
+        if (!state.data || Date.now() - state.lastAttemptAt > AUTO_CHECK_MS) checkForUpdates();
       }
     });
   }
