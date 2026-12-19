@@ -1,0 +1,37 @@
+name: 初始化站点文件
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 下载并解包站点
+        run: |
+          curl -fsSL --retry 4 --retry-delay 3 -o /tmp/site.tgz "https://aka.doubaocdn.com/s/mWRmtblUXl"
+          ls -l /tmp/site.tgz
+          echo "502796d80ea68157c29a7cab2d1a5efdec225489e477e3e06fca77d3179e17ca  /tmp/site.tgz" | sha256sum -c -
+          tar -xzf /tmp/site.tgz -C .
+          ls -la
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 生成首版实时数据
+        run: python3 scripts/aggregate.py
+      - name: 提交全部站点文件
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo "无变化"; exit 0; fi
+          git commit -m "feat: 初始化次元雷达站点与首版实时数据"
+          git push origin HEAD:main
