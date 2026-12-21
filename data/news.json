@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-21T15:06:27+08:00",
-  "generatedTs": 1797836787902,
+  "generatedAt": "2026-12-21T15:10:01+08:00",
+  "generatedTs": 1797837001160,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 290,
+  "total": 310,
   "todayCount": 16,
-  "officialCount": 259,
+  "officialCount": 279,
   "mediaCount": 31,
   "headlineIds": [
    "starrail-1521",
@@ -34,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 135
+    "count": 155
    },
    {
     "name": "库洛游戏",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1411,
+    "tookMs": 1795,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 816,
+    "tookMs": 1367,
     "latestAt": "2026-12-21T14:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3543,
+    "tookMs": 4925,
     "latestAt": "2026-12-21T12:30:00+08:00",
     "error": null
    },
@@ -121,14 +121,14 @@
     "kind": "official",
     "home": "https://www.bh3.com/news",
     "color": "#ff6b7a",
-    "count": 2,
-    "fetchedCount": 0,
+    "count": 22,
+    "fetchedCount": 24,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 2668,
     "latestAt": "2026-12-15T18:00:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "bh2",
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2172,
+    "tookMs": 1333,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 573,
+    "tookMs": 408,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3105,
+    "tookMs": 6577,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4871,
+    "tookMs": 4604,
     "latestAt": "2026-12-20T11:00:00+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1337,
+    "tookMs": 2146,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 580,
+    "tookMs": 1946,
     "latestAt": "2026-12-17T16:00:00+08:00",
     "error": null
    },
@@ -245,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 6447,
+    "tookMs": 14191,
     "latestAt": "2026-12-15T19:00:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1092,
+    "tookMs": 1114,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 589,
+    "tookMs": 1357,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3143,
+    "tookMs": 4315,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1365,
+    "tookMs": 2096,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1025,
+    "tookMs": 1274,
     "latestAt": "2026-12-21T09:10:00+08:00",
     "error": null
    },
@@ -347,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4694,
+    "tookMs": 5031,
     "latestAt": "2026-12-21T10:53:29+08:00",
     "error": null
    },
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 197,
+    "tookMs": 233,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 60,
+    "tookMs": 131,
     "latestAt": "2026-12-19T11:00:00+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 711,
-    "latestAt": "2026-12-21T15:06:05+08:00",
+    "tookMs": 1063,
+    "latestAt": "2026-12-21T15:09:46+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T15:06:05+08:00",
-   "publishedTs": 1797836765000,
+   "publishedAt": "2026-12-21T15:09:46+08:00",
+   "publishedTs": 1797836986000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T15:06:05+08:00",
-   "publishedTs": 1797836765000,
+   "publishedAt": "2026-12-21T15:09:46+08:00",
+   "publishedTs": 1797836986000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T15:06:05+08:00",
-   "publishedTs": 1797836765000,
+   "publishedAt": "2026-12-21T15:09:46+08:00",
+   "publishedTs": 1797836986000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T15:06:05+08:00",
-   "publishedTs": 1797836765000,
+   "publishedAt": "2026-12-21T15:09:46+08:00",
+   "publishedTs": 1797836986000,
    "image": "",
    "tags": [
     "媒体"
@@ -2654,6 +2654,26 @@
    "headline": false
   },
   {
+   "id": "bh3-168247",
+   "title": "天外幽影的独白丨全新主线更新，参与得水晶等奖励",
+   "summary": "比暴风雨更可怕的，是水面下蛰伏的漩涡。比沉眠不醒更可怕的，是再也无法回到本应属于自己的梦里。",
+   "url": "https://www.bh3.com/news/168247",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-09T18:00:00+08:00",
+   "publishedTs": 1796810400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/168247/bb583487ff49800d45a40b4edf26c655_5037039647644254657.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "arknights-5194",
    "title": "[明日方舟]12月09日16:00闪断更新公告",
    "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年12月09日16:00 ~ 16:10期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
@@ -3187,6 +3207,46 @@
    "headline": false
   },
   {
+   "id": "bh3-167603",
+   "title": "自寰天而下的长阶丨服装补给限时开启！",
+   "summary": "孑遗千星适用服装服装「挚翎瞰世」复刻登场！",
+   "url": "https://www.bh3.com/news/167603",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-02T18:00:00+08:00",
+   "publishedTs": 1796205600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/129678/44c8d89f21dbd80fbec55ec5b82b165d_8472580061973682577.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167572",
+   "title": "白丝绒小姐丨服装限时返场",
+   "summary": "「孑遗千星」适用服装「白丝绒小姐」上架服装商城，欢迎舰长前往选购！",
+   "url": "https://www.bh3.com/news/167572",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-02T18:00:00+08:00",
+   "publishedTs": 1796205600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167572/d63c8d9b7caec96e500983db97b18a42_3395588327161577645.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "zzz-167596",
    "title": "邦布们的说明书丨梦游布",
    "summary": "「旧日的尘翳，终将被星火驱散——」",
@@ -3394,6 +3454,26 @@
    "headline": false
   },
   {
+   "id": "bh3-167540",
+   "title": "11月30日外挂使用封禁名单",
+   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
+   "url": "https://www.bh3.com/news/167540",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:00:00+08:00",
+   "publishedTs": 1796036400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "zzz-167525",
    "title": "「点映返礼」活动说明",
    "summary": "活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。",
@@ -3585,6 +3665,47 @@
    "headline": false
   },
   {
+   "id": "bh3-167468",
+   "title": "「天外孑行」9.2版本更新公告",
+   "summary": "「和小薇再会的机会就在眼前，你一定不忍心就这样错过，对吧对吧？」欢迎来到9.2版本——「天外孑行」！",
+   "url": "https://www.bh3.com/news/167468",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-26T11:00:00+08:00",
+   "publishedTs": 1795662000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167468/6114f47f10261526159052600541c90b_7745217655768751164.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167461",
+   "title": "V9.2作战凭证开启",
+   "summary": "新一期作战凭证开启，战备物资将上架一客逍游角色卡/晋升印章及其推荐武器兑换。",
+   "url": "https://www.bh3.com/news/167461",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-25T18:00:00+08:00",
+   "publishedTs": 1795600800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167461/29911446e3cd95c040651dcc868d3dfe_702450252688270171.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "endfield-5979",
    "title": "「穿越甚大蘑境与你相逢」版本更新说明",
    "summary": "终于……终于……一切的相逢在穿越“蘑境”之后。亲爱的管理员：欢迎来到全新版本「穿越甚大蘑境与你相逢」！▼//更新维护及补偿说明■ 更新维护时间2026/11/25 06:00 - 2026/11/25",
@@ -3626,6 +3747,46 @@
     "公告"
    ],
    "score": 60.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167436",
+   "title": "协同补给丨协同者「薇塔」开放获取",
+   "summary": "参与至多60次补给必定获得S级协同者「薇塔」。前60次补给中，每参与10次补给均可获得装备补给卡×2，总共可得装备补给卡×12！",
+   "url": "https://www.bh3.com/news/167436",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-24T18:00:00+08:00",
+   "publishedTs": 1795514400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167436/24cb3f151d8a1f851b630c9b99bb8698_7087211811807783167.png",
+   "tags": [
+    "活动"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167433",
+   "title": "游羽欣临丨完成任务获取「孑遗千星」角色卡",
+   "summary": "活动期间，舰长完成活动面板5个任务中的任意4个，即可领取「孑遗千星」角色卡奖励！",
+   "url": "https://www.bh3.com/news/167433",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-24T18:00:00+08:00",
+   "publishedTs": 1795514400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167433/f988b51dfd70c823a97946d491fc74c6_3385475190543024781.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 56.0,
    "headline": false
   },
   {
@@ -3671,6 +3832,29 @@
    "headline": false
   },
   {
+   "id": "bh3-167432",
+   "title": "《崩坏3》9.2版本维护通知、新活动预告",
+   "summary": "为了给舰长带来更好的游戏体验，《崩坏3》将在11月26日（周四）进行版本更新维护，维护完成后将更新为9.2版本——「天外孑行」。",
+   "url": "https://www.bh3.com/news/167432",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-24T12:00:00+08:00",
+   "publishedTs": 1795492800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167432/989b0083390c0889226c2dbb5db494e7_7617298271993730695.png",
+   "tags": [
+    "版本更新",
+    "活动福利",
+    "版本PV",
+    "更新维护"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "endfield-8535",
    "title": "「锻砧、行囊与蜜糖」特许寻访说明",
    "summary": "亲爱的管理员：「锻砧、行囊与蜜糖」特许寻访开放期间，6星干员【小刻】获取概率提升！「漫野探奇」限时签到活动同步开放，累计签到可获得【漫野探奇寻访凭证】×5等奖励，还可在【集成配额交易】中进行【漫野探奇",
@@ -3690,6 +3874,66 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167425",
+   "title": "星愿祈礼 | 限时充值返晋升印章&商城特惠礼包上架",
+   "summary": "累计充值返武器直升券、咚！炽愿吉星/一客逍游晋升印章、根源棱镜、补给卡等奖励！此外，商城特惠礼包限时上架！",
+   "url": "https://www.bh3.com/news/167425",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-23T18:00:00+08:00",
+   "publishedTs": 1795428000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167425/02b2f254ac9f0d5dc0f1ae611bc0a0da_274852045425341930.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167423",
+   "title": "度星终端迭代丨神之键「覆羽终端」主题补给限时开启！",
+   "summary": "「度星终端迭代」主题补给限时开启，「孑遗千星」的推荐搭配：神之键「覆羽终端」与星空的谱乐师圣痕套装「威廉·赫歇尔」获取概率提升！",
+   "url": "https://www.bh3.com/news/167423",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-23T18:00:00+08:00",
+   "publishedTs": 1795428000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167423/917a54899888b7a1c725c5f71bb186e5_1380522511235187653.png",
+   "tags": [
+    "新角色"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167420",
+   "title": "旧日来客丨七日登录领圣痕自选箱、水晶等奖励",
+   "summary": "活动期间，累计登录7日即可领取「星空的谱乐师」圣痕自选箱、水晶等奖励！",
+   "url": "https://www.bh3.com/news/167420",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-23T12:00:00+08:00",
+   "publishedTs": 1795406400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167420/f69496819982a42101ca92eda5fc5cb5_3909037869242540707.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -3923,6 +4167,26 @@
    "headline": false
   },
   {
+   "id": "bh3-167366",
+   "title": "11月16日外挂使用封禁名单",
+   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
+   "url": "https://www.bh3.com/news/167366",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-16T19:00:00+08:00",
+   "publishedTs": 1794826800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "arknights-6230",
    "title": "[明日方舟]11月16日16:00闪断更新公告",
    "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年11月16日16:00 ~ 16:10期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
@@ -4117,6 +4381,26 @@
     "公告"
    ],
    "score": 52.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167307",
+   "title": "晚秋拾光丨参与活动获取3★圣痕等奖励",
+   "summary": "参与翻牌连线玩法，可获取3★圣痕「定格时光·翩影（上）」等奖励！",
+   "url": "https://www.bh3.com/news/167307",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-10T18:00:00+08:00",
+   "publishedTs": 1794304800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167307/2021511733b2da90da17764d7ef2de34_115007516781641374.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 48.0,
    "headline": false
   },
   {
@@ -4562,6 +4846,46 @@
    "headline": false
   },
   {
+   "id": "bh3-167237",
+   "title": "装备补给丨琉璃朱燧&泣之哲人",
+   "summary": "「浮生·渡尘之羽」的推荐搭配：神之键「琉璃朱燧」与泣之哲人圣痕套装「赫拉克利特」获取概率提升！",
+   "url": "https://www.bh3.com/news/167237",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-04T18:00:00+08:00",
+   "publishedTs": 1793786400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167237/146282187423954f5818943e8fc034b5_2838670176402869383.png",
+   "tags": [
+    "新角色"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167236",
+   "title": "装备补给丨濯海之蕊&谐谑奇锋",
+   "summary": "「死生之律者」的推荐搭配：神之键「濯海之蕊」与谐谑奇锋圣痕套装「阿里斯托芬」获取概率提升！",
+   "url": "https://www.bh3.com/news/167236",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-04T18:00:00+08:00",
+   "publishedTs": 1793786400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167236/5d9dd4d5d8f1c5801aea64badbff37b6_1289039620880392982.png",
+   "tags": [
+    "新角色"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_52a3543c1faadcc7-html-type-0",
    "title": "3.9「重燃！流金之海」版本更新維護公告",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -4606,6 +4930,66 @@
    "headline": false
   },
   {
+   "id": "bh3-167193",
+   "title": "跃升武装丨龙威燎天烈&游戏人生",
+   "summary": "前60次补给中，每参与10次补给均可获得装备补给卡×3，总共可得装备补给卡×18！",
+   "url": "https://www.bh3.com/news/167193",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-03T18:30:00+08:00",
+   "publishedTs": 1793701800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167193/984fad3595f78432a0248f14c0433797_169516928995107550.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167192",
+   "title": "跃升补给丨逆命魔龙·降临！",
+   "summary": "至多90次补给合计可获得「逆命魔龙·降临！晋升印章」×10，助力「逆命魔龙·降临！」直升SS阶！",
+   "url": "https://www.bh3.com/news/167192",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-03T18:30:00+08:00",
+   "publishedTs": 1793701800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167192/6e44b6644aa610abb66bea4267245290_5863552387475271732.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167182",
+   "title": "双核协战丨参与活动获取活动勋章、水晶等奖励！",
+   "summary": "「双核协战」活动开启，舰长通过累积特定积分或完成限时任务可获取吼力同心勋章、水晶、根源棱镜、爱因斯坦环磁机等奖励。",
+   "url": "https://www.bh3.com/news/167182",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-03T18:00:00+08:00",
+   "publishedTs": 1793700000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167182/e738dc9a871a310d6f81d9bfa5ff5549_5870361346559697014.png",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
    "id": "pgr-5687",
    "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
    "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
@@ -4645,6 +5029,26 @@
     "官方公告"
    ],
    "score": 70.0,
+   "headline": false
+  },
+  {
+   "id": "bh3-167181",
+   "title": "11月2日外挂使用封禁名单",
+   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
+   "url": "https://www.bh3.com/news/167181",
+   "sourceId": "bh3",
+   "source": "崩坏3官网",
+   "company": "米哈游",
+   "game": "崩坏3",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-02T19:00:00+08:00",
+   "publishedTs": 1793617200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
