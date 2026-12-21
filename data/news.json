@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-21T10:05:12+08:00",
-  "generatedTs": 1797818712048,
+  "generatedAt": "2026-12-21T10:09:08+08:00",
+  "generatedTs": 1797818948998,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 295,
+  "total": 303,
   "todayCount": 5,
-  "officialCount": 267,
+  "officialCount": 275,
   "mediaCount": 28,
   "headlineIds": [
    "starrail-1457",
@@ -42,7 +42,7 @@
    },
    {
     "name": "鹰角网络",
-    "count": 30
+    "count": 38
    },
    {
     "name": "深蓝互动",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1543,
+    "tookMs": 1656,
     "latestAt": "2026-12-16T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 946,
+    "tookMs": 1185,
     "latestAt": "2026-12-20T12:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3543,
+    "tookMs": 4146,
     "latestAt": "2026-12-15T12:30:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1508,
+    "tookMs": 2180,
     "latestAt": "2026-12-15T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1096,
+    "tookMs": 1427,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 515,
+    "tookMs": 226,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3183,
+    "tookMs": 4133,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2491,
+    "tookMs": 3023,
     "latestAt": "2026-12-19T18:00:00+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1500,
+    "tookMs": 1796,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2559,
+    "tookMs": 1364,
     "latestAt": "2026-12-17T16:00:00+08:00",
     "error": null
    },
@@ -240,14 +240,14 @@
     "kind": "official",
     "home": "https://endfield.hypergryph.com/news",
     "color": "#ffd84d",
-    "count": 2,
-    "fetchedCount": 0,
+    "count": 10,
+    "fetchedCount": 10,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 8012,
     "latestAt": "2026-12-15T19:00:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "re1999",
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 883,
+    "tookMs": 1392,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 258,
+    "tookMs": 377,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2916,
+    "tookMs": 3458,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1451,
+    "tookMs": 1774,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1200,
+    "tookMs": 1934,
     "latestAt": "2026-12-21T09:10:00+08:00",
     "error": null
    },
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 270,
+    "tookMs": 116,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 134,
+    "tookMs": 49,
     "latestAt": "2026-12-19T11:00:00+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 915,
-    "latestAt": "2026-12-21T10:04:50+08:00",
+    "tookMs": 1114,
+    "latestAt": "2026-12-21T10:08:46+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T10:04:50+08:00",
-   "publishedTs": 1797818690000,
+   "publishedAt": "2026-12-21T10:08:46+08:00",
+   "publishedTs": 1797818926000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T10:04:50+08:00",
-   "publishedTs": 1797818690000,
+   "publishedAt": "2026-12-21T10:08:46+08:00",
+   "publishedTs": 1797818926000,
    "image": "",
    "tags": [
     "媒体"
@@ -2196,6 +2196,26 @@
    "headline": false
   },
   {
+   "id": "endfield-3899",
+   "title": "感恩答谢 | 致管理员的谢礼",
+   "summary": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》近期在全球范围内获得了多项荣誉奖项：·【PlayStation® Partner Awards 2026 PARTNER AWAR",
+   "url": "https://endfield.hypergryph.com/news/3899",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-11T11:03:00+08:00",
+   "publishedTs": 1796958180000,
+   "image": "https://web.hycdn.cn/upload/image/20261211/4af26fbd8a3601d832a70f7c0573b72f.jpg",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20103562",
    "title": "乌合之心",
    "summary": "《崩坏学园2》官方最新公告｜乌合之心",
@@ -3454,6 +3474,26 @@
    "headline": false
   },
   {
+   "id": "endfield-3890",
+   "title": "「穿越甚大蘑境与你相逢」版本创作征集活动进行中",
+   "summary": "管理员，《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本创作征集活动正在哔哩哔哩、抖音、小红书、微博、微信游戏圈、TapTap等多个社区平台进行中。按对应要求进行内容创作与分享，即可参与奖金瓜分、创作",
+   "url": "https://endfield.hypergryph.com/news/3890",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-26T13:00:00+08:00",
+   "publishedTs": 1795669200000,
+   "image": "https://web.hycdn.cn/upload/image/20261125/7750658a37b704ad947546709eb427fc.jpg",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167468",
    "title": "「天外孑行」9.2版本更新公告",
    "summary": "「和小薇再会的机会就在眼前，你一定不忍心就这样错过，对吧对吧？」欢迎来到9.2版本——「天外孑行」！",
@@ -3492,6 +3532,28 @@
     "活动福利"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-5979",
+   "title": "「穿越甚大蘑境与你相逢」版本更新说明",
+   "summary": "终于……终于……一切的相逢在穿越“蘑境”之后。亲爱的管理员：欢迎来到全新版本「穿越甚大蘑境与你相逢」！▼//更新维护及补偿说明■ 更新维护时间2026/11/25 06:00 - 2026/11/25",
+   "url": "https://endfield.hypergryph.com/news/5979",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-25T09:00:00+08:00",
+   "publishedTs": 1795568400000,
+   "image": "https://web.hycdn.cn/upload/image/20261124/818bac8b584d3949f589963dba7b635b.jpg",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 80.0,
    "headline": false
   },
   {
@@ -3557,6 +3619,48 @@
    "headline": false
   },
   {
+   "id": "endfield-7201",
+   "title": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
+   "summary": "亲爱的管理员：「致每一个飘游之愿」重构寻访1开放期间，6星干员【洁尔佩塔】获取概率提升！「飘行申领」重构申领1开放期间，6星武器【使命必达（施术单元）】获取概率提升！▼//开放时间「穿越甚大蘑境与你相",
+   "url": "https://endfield.hypergryph.com/news/7201",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-24T13:00:00+08:00",
+   "publishedTs": 1795496400000,
+   "image": "https://web.hycdn.cn/upload/image/20261123/b869cef4f3221001cb2d2f922a2c684b.jpg",
+   "tags": [
+    "新角色"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-6083",
+   "title": "「恣游申领」限时特卖说明",
+   "summary": "亲爱的管理员：「恣游申领」开放期间，6星武器【甜美交易（长柄武器）】获取概率提升！▼//「恣游申领」· 开放时间：「穿越甚大蘑境与你相逢」版本更新后开启，于3次「特许寻访」后结束（从「锻砧、行囊与蜜糖",
+   "url": "https://endfield.hypergryph.com/news/6083",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-24T12:30:00+08:00",
+   "publishedTs": 1795494600000,
+   "image": "https://web.hycdn.cn/upload/image/20261120/f0c44d447ed43eee3d065ee0db6e44f7.jpg",
+   "tags": [
+    "版本更新",
+    "新角色",
+    "官方公告"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167432",
    "title": "《崩坏3》9.2版本维护通知、新活动预告",
    "summary": "为了给舰长带来更好的游戏体验，《崩坏3》将在11月26日（周四）进行版本更新维护，维护完成后将更新为9.2版本——「天外孑行」。",
@@ -3577,6 +3681,28 @@
     "更新维护"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-8535",
+   "title": "「锻砧、行囊与蜜糖」特许寻访说明",
+   "summary": "亲爱的管理员：「锻砧、行囊与蜜糖」特许寻访开放期间，6星干员【小刻】获取概率提升！「漫野探奇」限时签到活动同步开放，累计签到可获得【漫野探奇寻访凭证】×5等奖励，还可在【集成配额交易】中进行【漫野探奇",
+   "url": "https://endfield.hypergryph.com/news/8535",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-24T12:00:00+08:00",
+   "publishedTs": 1795492800000,
+   "image": "https://web.hycdn.cn/upload/image/20261120/9adde3baf95bc9e82356706673ae2091.jpg",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -3640,6 +3766,28 @@
    "headline": false
   },
   {
+   "id": "endfield-9324",
+   "title": "「穿越甚大蘑境与你相逢」版本预下载与更新预告",
+   "summary": "亲爱的管理员：《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本预下载现已开启，管理员可提前下载PC端、移动端及PlayStation®5的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，我们",
+   "url": "https://endfield.hypergryph.com/news/9324",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-23T12:00:00+08:00",
+   "publishedTs": 1795406400000,
+   "image": "https://web.hycdn.cn/upload/image/20261120/c43775332a44d73a4b2fe51484291215.jpg",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护"
+   ],
+   "score": 68.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104767",
    "title": "辉红疗愈",
    "summary": "《崩坏学园2》官方活动介绍｜辉红疗愈",
@@ -3658,6 +3806,26 @@
     "活动介绍"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "endfield-1157",
+   "title": "「穿越甚大蘑境与你相逢」版本研发通讯",
+   "summary": "亲爱的管理员：这里是《明日方舟：终末地》项目组。用晦而明，万物将新。《明日方舟：终末地》新版本「穿越甚大蘑境与你相逢」将于2026年11月25日开启。通过本期研发通讯，我们将为管理员介绍即将在此版本中",
+   "url": "https://endfield.hypergryph.com/news/1157",
+   "sourceId": "endfield",
+   "source": "终末地官网",
+   "company": "鹰角网络",
+   "game": "明日方舟：终末地",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-22T10:30:00+08:00",
+   "publishedTs": 1795314600000,
+   "image": "https://web.hycdn.cn/upload/image/20261118/74ed11de2eef2c66113bc72a8bcd7311.jpg",
+   "tags": [
+    "版本更新"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
