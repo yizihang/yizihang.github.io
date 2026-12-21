@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-21T20:40:56+08:00",
-  "generatedTs": 1797856856795,
+  "generatedAt": "2026-12-21T20:44:37+08:00",
+  "generatedTs": 1797857077173,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 250,
+  "total": 231,
   "todayCount": 23,
-  "officialCount": 214,
+  "officialCount": 195,
   "mediaCount": 36,
   "headlineIds": [
    "starrail-1521",
@@ -34,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 133
+    "count": 114
    },
    {
     "name": "库洛游戏",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1603,
+    "tookMs": 1820,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1094,
+    "tookMs": 885,
     "latestAt": "2026-12-21T14:00:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1730,
+    "tookMs": 1709,
     "latestAt": "2026-12-15T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1203,
+    "tookMs": 1264,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 618,
+    "tookMs": 373,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -172,14 +172,14 @@
     "kind": "official",
     "home": "https://planet.mihoyo.com/news",
     "color": "#9be37d",
-    "count": 20,
-    "fetchedCount": 21,
+    "count": 1,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 4171,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-16T19:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "wuwa",
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3664,
+    "tookMs": 2125,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2818,
+    "tookMs": 1838,
     "latestAt": "2026-12-21T17:00:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 984,
+    "tookMs": 1286,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 442,
+    "tookMs": 678,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3213,
+    "tookMs": 5293,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1186,
+    "tookMs": 2516,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1217,
+    "tookMs": 1588,
     "latestAt": "2026-12-21T17:22:14+08:00",
     "error": null
    },
@@ -347,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3379,
+    "tookMs": 5081,
     "latestAt": "2026-12-21T10:53:29+08:00",
     "error": null
    },
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 226,
+    "tookMs": 155,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 221,
+    "tookMs": 101,
     "latestAt": "2026-12-21T16:06:13+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 935,
-    "latestAt": "2026-12-21T20:40:34+08:00",
+    "tookMs": 1152,
+    "latestAt": "2026-12-21T20:44:15+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T20:40:34+08:00",
-   "publishedTs": 1797856834000,
+   "publishedAt": "2026-12-21T20:44:15+08:00",
+   "publishedTs": 1797857055000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T20:40:34+08:00",
-   "publishedTs": 1797856834000,
+   "publishedAt": "2026-12-21T20:44:15+08:00",
+   "publishedTs": 1797857055000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T20:40:34+08:00",
-   "publishedTs": 1797856834000,
+   "publishedAt": "2026-12-21T20:44:15+08:00",
+   "publishedTs": 1797857055000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T20:40:34+08:00",
-   "publishedTs": 1797856834000,
+   "publishedAt": "2026-12-21T20:44:15+08:00",
+   "publishedTs": 1797857055000,
    "image": "",
    "tags": [
     "媒体"
@@ -497,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-21T20:40:34+08:00",
-   "publishedTs": 1797856834000,
+   "publishedAt": "2026-12-21T20:44:15+08:00",
+   "publishedTs": 1797857055000,
    "image": "",
    "tags": [
     "媒体"
@@ -2549,26 +2549,6 @@
    "headline": false
   },
   {
-   "id": "planet-168314",
-   "title": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
-   "summary": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
-   "url": "https://planet.mihoyo.com/news/detail/168314",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-11T18:00:00+08:00",
-   "publishedTs": 1796983200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
-   "tags": [
-    "活动"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "arknights-4912",
    "title": "[活动预告]SideStory「未许之地」复刻即将开启",
    "summary": "一、SideStory「未许之地」限时复刻开启活动时间：12月16日 04:00 - 12月30日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「未许之地」活动关卡，玩家可通过活动关卡",
@@ -2654,26 +2634,6 @@
    "headline": false
   },
   {
-   "id": "planet-168254",
-   "title": "「沐雪季」旅行季卡 上线说明",
-   "summary": "「沐雪季」旅行季卡 上线说明",
-   "url": "https://planet.mihoyo.com/news/detail/168254",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-10T10:30:00+08:00",
-   "publishedTs": 1796869800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 62.0,
-   "headline": false
-  },
-  {
    "id": "onmyoji-22592-1323231-html",
    "title": "「赴灵征战」活动即将开启，限时获得大量契灵！",
    "summary": "契灵之境妖力涌动，全新试炼来袭，来与强力伙伴结契吧！",
@@ -2711,28 +2671,6 @@
     "资讯"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "planet-168259",
-   "title": "关于近期外挂违规行为的处理公示",
-   "summary": "亲爱的种星人： 为维护公平、健康的游戏环境，保障各位种星人的账号安全与游戏体验，自开服以来，我们持续监测并处理发布违规信息、使用外挂或脚本等第三方辅助工具、恶意利用游戏漏洞获取不正当收益等行为。具体规则请参阅 《公平运营声明》 。 安全提醒：请各位种星人妥善保护账号与个人信息，不要共享或外借账号，警惕扫码代练、非官方充值和虚假福利信息。…",
-   "url": "https://planet.mihoyo.com/news/detail/168259",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-09T19:04:11+08:00",
-   "publishedTs": 1796814251000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 42.0,
    "headline": false
   },
   {
@@ -3027,147 +2965,6 @@
    "headline": false
   },
   {
-   "id": "planet-165796",
-   "title": "《星布谷地》星海唤舟概率公示",
-   "summary": "《星布谷地》官方公告｜《星布谷地》星海唤舟概率公示",
-   "url": "https://planet.mihoyo.com/news/detail/165796",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T09:00:00+08:00",
-   "publishedTs": 1796346000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167437",
-   "title": "《星布谷地》发型染色概率公示",
-   "summary": "如何进行发型染色？ 可分别使用鲜花，或者魔发泡泡进行发型染色，使用鲜花可以为发型进行全染，使用魔发泡泡可以进行挑染，两者可染的色系相同。每次染发会随机获得发色，每种发色的随机概率均为16.6667%，若抽到重复发色会分别转换为「魔发思绪花签」和「魔发呓语花签」 什么是魔发泡泡？…",
-   "url": "https://planet.mihoyo.com/news/detail/167437",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T09:00:00+08:00",
-   "publishedTs": 1796346000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167614",
-   "title": "《星布谷地》公测PV | 欢迎你，种星人！",
-   "summary": "欢迎来到星布谷地！",
-   "url": "https://planet.mihoyo.com/news/detail/167614",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "角色",
-   "publishedAt": "2026-12-04T09:00:00+08:00",
-   "publishedTs": 1796346000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167614/8ea44852662c5196ec7bf9703fded7da_5427379877566106191.jpg",
-   "tags": [
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167631",
-   "title": "「致种星人的一封信」活动说明",
-   "summary": "「致种星人的一封信」活动说明",
-   "url": "https://planet.mihoyo.com/news/detail/167631",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-04T08:30:30+08:00",
-   "publishedTs": 1796344230000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167630",
-   "title": "《星布谷地》社区友好公约",
-   "summary": "《星布谷地》社区友好公约",
-   "url": "https://planet.mihoyo.com/news/detail/167630",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T08:30:20+08:00",
-   "publishedTs": 1796344220000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
-   "tags": [
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167629",
-   "title": "《星布谷地》防沉迷系统公告",
-   "summary": "《星布谷地》防沉迷系统公告",
-   "url": "https://planet.mihoyo.com/news/detail/167629",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T08:30:10+08:00",
-   "publishedTs": 1796344210000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167632",
-   "title": "《星布谷地》违规泄密问题等处理声明",
-   "summary": "《星布谷地》违规泄密问题等处理声明",
-   "url": "https://planet.mihoyo.com/news/detail/167632",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-03T20:00:00+08:00",
-   "publishedTs": 1796299200000,
-   "image": "",
-   "tags": [
-    "公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
    "id": "bh3-167603",
    "title": "自寰天而下的长阶丨服装补给限时开启！",
    "summary": "孑遗千星适用服装服装「挚翎瞰世」复刻登场！",
@@ -3225,27 +3022,6 @@
     "活动福利"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167539",
-   "title": "预下载开启，10000份杏鲍菇大放送！",
-   "summary": "✨10000份真实杏鲍菇大放送！种星人前往官网活动页参与「杏鲍菇转转乐」活动，有机会获得真实杏鲍菇礼包！",
-   "url": "https://planet.mihoyo.com/news/detail/167539",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-01T12:30:00+08:00",
-   "publishedTs": 1796099400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167539/be3dcefbbf155f512f7dcbf85c63d006_2814337039184364384.jpg",
-   "tags": [
-    "活动福利",
-    "更新维护"
-   ],
-   "score": 58.0,
    "headline": false
   },
   {
@@ -4551,26 +4327,6 @@
    "headline": false
   },
   {
-   "id": "planet-167133",
-   "title": "好星友就这么搭，三人成团必得阿奇宝上衣",
-   "summary": "穿搭相配，快乐翻倍！美妙就是有朋友在身旁的每一秒~",
-   "url": "https://planet.mihoyo.com/news/detail/167133",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-10-30T12:00:00+08:00",
-   "publishedTs": 1793332800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167133/b741fd1ed3baa8e000817ccdbc0f21f0_6842929360050126754.png",
-   "tags": [
-    "活动"
-   ],
-   "score": 48.0,
-   "headline": false
-  },
-  {
    "id": "arknights-1440",
    "title": "[明日方舟]11月01日06:00版本更新停机维护公告",
    "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》新版本预下载现已开启，玩家可提前下载PC端的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，《明日方舟》计划将于2026年11月01日06:00",
@@ -4590,26 +4346,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167134",
-   "title": "公测定档PV | 《星布谷地》12月4日全球上线！",
-   "summary": "有了约定相见的日子，期待将慢慢延绵成幸福； 等到相聚的时刻，欢笑会点亮所有等待的漫长。 从今天起，属于你的星球静待生长， 理想生活将从手心萌芽—— 在生活的无限可能里，仰望漫天繁星。 *当前游戏仍处于研发打磨阶段，不代表最终游戏品质。…",
-   "url": "https://planet.mihoyo.com/news/detail/167134",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "角色",
-   "publishedAt": "2026-10-30T10:00:00+08:00",
-   "publishedTs": 1793325600000,
-   "image": "",
-   "tags": [
-    "版本PV"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -5143,27 +4879,6 @@
    "headline": false
   },
   {
-   "id": "planet-166102",
-   "title": "「遇见好星友」测试资格传递活动开启（9月20日更新）",
-   "summary": "「遇见好星友」测试资格传递活动开启！",
-   "url": "https://planet.mihoyo.com/news/detail/166102",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-09-19T09:00:00+08:00",
-   "publishedTs": 1789779600000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 52.0,
-   "headline": false
-  },
-  {
    "id": "re1999--page-new_29d0a3a43168ccd1-html-type-0",
    "title": "9/16 Airwallex(國際信用卡)儲值異常說明(已修復)",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -5266,66 +4981,6 @@
    "headline": false
   },
   {
-   "id": "planet-165895",
-   "title": "《星布谷地》App Store预订开启",
-   "summary": "亲爱的种星人，《星布谷地》App Store预订现已正式开启🎉",
-   "url": "https://planet.mihoyo.com/news/detail/165895",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-08-27T18:00:00+08:00",
-   "publishedTs": 1787824800000,
-   "image": "",
-   "tags": [
-    "活动"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165907",
-   "title": "创作征集活动开启！来成为种星创想家吧~",
-   "summary": "《星布谷地》全平台创作者征集活动开始啦，带着奇思妙想的创作灵感，一起点亮星球吧~",
-   "url": "https://planet.mihoyo.com/news/detail/165907",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-08-27T11:30:00+08:00",
-   "publishedTs": 1787801400000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165906",
-   "title": "《星布谷地》全球预约里程碑奖励公开",
-   "summary": "亲爱的种星人，《星布谷地》全球预约里程碑活动现已开启！",
-   "url": "https://planet.mihoyo.com/news/detail/165906",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-08-27T10:15:00+08:00",
-   "publishedTs": 1787796900000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165906/9b50d490aee1a2bd5b7930997acce518_4782982577093384112.jpg",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 36.0,
-   "headline": false
-  },
-  {
    "id": "starrail-1411",
    "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
    "summary": "跃迁记录统计上线官方小程序",
@@ -5344,47 +4999,6 @@
     "公告"
    ],
    "score": 52.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165894",
-   "title": "定制星海旅行计划，三人组队得测试资格！",
-   "summary": "星海旅行在即，快制定一个出行计划吧！",
-   "url": "https://planet.mihoyo.com/news/detail/165894",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-08-26T11:00:00+08:00",
-   "publishedTs": 1787713200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165894/274966f7f395289b36dcd88da0534b8b_1701191539401003626.jpg",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 52.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165893",
-   "title": "《星布谷地》连接PV：「连接测试」招募开启，公测定档2026冬季",
-   "summary": "你好呀，长行的旅客，这颗星球等你好久好久。",
-   "url": "https://planet.mihoyo.com/news/detail/165893",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-08-26T10:00:00+08:00",
-   "publishedTs": 1787709600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165893/c3c93935447c41981528f0341acc6886_6776309628685759224.jpg",
-   "tags": [
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 60.0,
    "headline": false
   },
   {
