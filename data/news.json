@@ -2,18 +2,18 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-22T17:39:39+08:00",
-  "generatedTs": 1797932379832,
+  "generatedAt": "2026-12-22T17:43:16+08:00",
+  "generatedTs": 1797932596389,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 311,
-  "todayCount": 16,
-  "officialCount": 275,
+  "total": 312,
+  "todayCount": 17,
+  "officialCount": 276,
   "mediaCount": 36,
   "headlineIds": [
    "starrail-1433",
    "starrail-1521",
-   "genshin-22057"
+   "wuwa-6073"
   ],
   "games": [
    "原神",
@@ -38,7 +38,7 @@
    },
    {
     "name": "库洛游戏",
-    "count": 49
+    "count": 50
    },
    {
     "name": "鹰角网络",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1543,
+    "tookMs": 2048,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1517,
+    "tookMs": 1251,
     "latestAt": "2026-12-22T14:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4297,
+    "tookMs": 5264,
     "latestAt": "2026-12-21T12:30:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1855,
+    "tookMs": 1858,
     "latestAt": "2026-12-15T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1224,
+    "tookMs": 1259,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 182,
+    "tookMs": 394,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4314,
+    "tookMs": 4837,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -189,13 +189,13 @@
     "kind": "official",
     "home": "https://mc.kurogames.com/main/news",
     "color": "#42d6c8",
-    "count": 41,
-    "fetchedCount": 205,
+    "count": 42,
+    "fetchedCount": 206,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3120,
-    "latestAt": "2026-12-22T10:00:00+08:00",
+    "tookMs": 3255,
+    "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
    {
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1896,
+    "tookMs": 2033,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2422,
+    "tookMs": 2539,
     "latestAt": "2026-12-22T17:00:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1338,
+    "tookMs": 1239,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 484,
+    "tookMs": 493,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3955,
+    "tookMs": 3726,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2027,
+    "tookMs": 1988,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1403,
+    "tookMs": 1507,
     "latestAt": "2026-12-22T16:00:17+08:00",
     "error": null
    },
@@ -347,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 5608,
+    "tookMs": 7681,
     "latestAt": "2026-12-22T10:26:24+08:00",
     "error": null
    },
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 186,
+    "tookMs": 191,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 299,
+    "tookMs": 266,
     "latestAt": "2026-12-22T17:23:58+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1295,
-    "latestAt": "2026-12-22T17:39:17+08:00",
+    "tookMs": 1154,
+    "latestAt": "2026-12-22T17:42:54+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T17:39:17+08:00",
-   "publishedTs": 1797932357000,
+   "publishedAt": "2026-12-22T17:42:54+08:00",
+   "publishedTs": 1797932574000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T17:39:17+08:00",
-   "publishedTs": 1797932357000,
+   "publishedAt": "2026-12-22T17:42:54+08:00",
+   "publishedTs": 1797932574000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T17:39:17+08:00",
-   "publishedTs": 1797932357000,
+   "publishedAt": "2026-12-22T17:42:54+08:00",
+   "publishedTs": 1797932574000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T17:39:17+08:00",
-   "publishedTs": 1797932357000,
+   "publishedAt": "2026-12-22T17:42:54+08:00",
+   "publishedTs": 1797932574000,
    "image": "",
    "tags": [
     "媒体"
@@ -497,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T17:39:17+08:00",
-   "publishedTs": 1797932357000,
+   "publishedAt": "2026-12-22T17:42:54+08:00",
+   "publishedTs": 1797932574000,
    "image": "",
    "tags": [
     "媒体"
@@ -517,8 +517,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T17:39:17+08:00",
-   "publishedTs": 1797932357000,
+   "publishedAt": "2026-12-22T17:42:54+08:00",
+   "publishedTs": 1797932574000,
    "image": "",
    "tags": [
     "媒体"
@@ -565,6 +565,27 @@
    ],
    "score": 64.0,
    "headline": false
+  },
+  {
+   "id": "wuwa-6073",
+   "title": "《鸣潮》4.0版本「归于暮乡的旧痂」全平台活动开启！",
+   "summary": "《鸣潮》4.0版本「归于暮乡的旧痂」全平台活动开启！",
+   "url": "https://mc.kurogames.com/main/news/detail/6073",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-22T16:59:09+08:00",
+   "publishedTs": 1797929949000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动"
+   ],
+   "score": 86.0,
+   "headline": true
   },
   {
    "id": "gcores-https-www-gcores-com-articles-223842",
@@ -1963,7 +1984,7 @@
     "游戏公告"
    ],
    "score": 85.0,
-   "headline": true
+   "headline": false
   },
   {
    "id": "bh2-20104937",
