@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-23T03:01:31+08:00",
-  "generatedTs": 1797966091451,
+  "generatedAt": "2026-12-23T03:05:08+08:00",
+  "generatedTs": 1797966308310,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 283,
+  "total": 314,
   "todayCount": 23,
-  "officialCount": 242,
+  "officialCount": 273,
   "mediaCount": 41,
   "headlineIds": [
    "starrail-1521",
@@ -34,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 115
+    "count": 155
    },
    {
     "name": "库洛游戏",
@@ -42,7 +42,7 @@
    },
    {
     "name": "鹰角网络",
-    "count": 39
+    "count": 30
    },
    {
     "name": "深蓝互动",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1904,
+    "tookMs": 2109,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -87,14 +87,14 @@
     "kind": "official",
     "home": "https://sr.mihoyo.com/news",
     "color": "#8c7dff",
-    "count": 7,
-    "fetchedCount": 0,
+    "count": 24,
+    "fetchedCount": 28,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 1135,
     "latestAt": "2026-12-22T14:00:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "zzz",
@@ -104,14 +104,14 @@
     "kind": "official",
     "home": "https://zzz.mihoyo.com/main/news",
     "color": "#d7ff3f",
-    "count": 3,
-    "fetchedCount": 0,
+    "count": 26,
+    "fetchedCount": 40,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 5182,
     "latestAt": "2026-12-21T12:30:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "bh3",
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1566,
+    "tookMs": 2162,
     "latestAt": "2026-12-15T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1194,
+    "tookMs": 1374,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 394,
+    "tookMs": 306,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3265,
+    "tookMs": 4486,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2916,
+    "tookMs": 4462,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1261,
+    "tookMs": 2281,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1643,
+    "tookMs": 2845,
     "latestAt": "2026-12-22T17:00:00+08:00",
     "error": null
    },
@@ -240,14 +240,14 @@
     "kind": "official",
     "home": "https://endfield.hypergryph.com/news",
     "color": "#ffd84d",
-    "count": 10,
-    "fetchedCount": 10,
+    "count": 1,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 2051,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-22T12:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "re1999",
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1058,
+    "tookMs": 1382,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 387,
+    "tookMs": 512,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3190,
+    "tookMs": 4955,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1769,
+    "tookMs": 2096,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1206,
+    "tookMs": 1669,
     "latestAt": "2026-12-22T16:00:17+08:00",
     "error": null
    },
@@ -343,13 +343,13 @@
     "home": "http://www.gamelook.com.cn/",
     "color": "#ff7a59",
     "count": 14,
-    "fetchedCount": 14,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 20778,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-22T10:26:24+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "gematsu",
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 247,
+    "tookMs": 168,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 328,
+    "tookMs": 294,
     "latestAt": "2026-12-22T17:23:58+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1090,
-    "latestAt": "2026-12-23T03:01:09+08:00",
+    "tookMs": 1249,
+    "latestAt": "2026-12-23T03:04:46+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -497,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -517,8 +517,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -537,8 +537,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -557,8 +557,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -577,8 +577,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -597,8 +597,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -617,8 +617,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T03:01:09+08:00",
-   "publishedTs": 1797966069000,
+   "publishedAt": "2026-12-23T03:04:46+08:00",
+   "publishedTs": 1797966286000,
    "image": "",
    "tags": [
     "媒体"
@@ -2193,46 +2193,6 @@
    "headline": false
   },
   {
-   "id": "endfield-9322",
-   "title": "2027终末回响-镌宇留声 第二轮售票现已开启",
-   "summary": "【2027终末回响-镌宇留声】 第二轮售票现已开启更多详情",
-   "url": "https://endfield.hypergryph.com/news/9322",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-15T19:00:00+08:00",
-   "publishedTs": 1797332400000,
-   "image": "https://web.hycdn.cn/upload/image/20261214/7c6356581901a6bd6c2711a21481e39b.png",
-   "tags": [
-    "活动"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-7200",
-   "title": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
-   "summary": "亲爱的管理员：「绯红瑰宝」重构寻访1开放期间，6星干员【洛茜】获取概率提升！「赤獠申领」重构申领1开放期间，6星武器【狼之绯（单手剑）】获取概率提升！▼//开放时间2026/12/16 12:00（服",
-   "url": "https://endfield.hypergryph.com/news/7200",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-15T18:30:00+08:00",
-   "publishedTs": 1797330600000,
-   "image": "https://web.hycdn.cn/upload/image/20261212/99c55f1a468e645d0a686dffe32b762e.jpg",
-   "tags": [
-    "新角色"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "pgr-5943",
    "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
    "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
@@ -2292,6 +2252,26 @@
     "活动福利"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-168357",
+   "title": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台",
+   "summary": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168357",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-15T12:30:00+08:00",
+   "publishedTs": 1797309000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168357/53fc01d91e4ba505783435313866fbaa_5881610358336285379.png",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -2699,6 +2679,27 @@
    "headline": false
   },
   {
+   "id": "zzz-168330",
+   "title": "「心意不可思议！」活动说明",
+   "summary": "查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168330",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-14T12:00:00+08:00",
+   "publishedTs": 1797220800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168330/ffc059654de1356e6e756c230c516d3b_8030477752001820361.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1323233-html",
    "title": "「寻龙逐英」斗技赛年S2赛季12月21日开启",
    "summary": "赛季新启，群英荟萃。「寻龙逐英」斗技赛年S2赛季即将开启，赛程信息及活动情报奉上！",
@@ -2716,6 +2717,48 @@
     "活动福利"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1444",
+   "title": "4.8版本「来自胶卷的旅客」专题展示页现已上线",
+   "summary": "资讯｜4.8版本「来自胶卷的旅客」专题展示页现已上线",
+   "url": "https://sr.mihoyo.com/news/1444",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-11T20:20:00+08:00",
+   "publishedTs": 1796991600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/07/3c188b2c8f30aefdf75b91ff3f3c3280_6104966484427027332.png",
+   "tags": [
+    "版本",
+    "资讯"
+   ],
+   "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1437",
+   "title": "4.8版本商店上新",
+   "summary": "资讯｜4.8版本商店上新",
+   "url": "https://sr.mihoyo.com/news/1437",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-11T19:50:00+08:00",
+   "publishedTs": 1796989800000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/3472221c60187d981e39ed71cc377ad6_5646818548735719464_transformed.png",
+   "tags": [
+    "活动",
+    "资讯"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -2761,23 +2804,24 @@
    "headline": false
   },
   {
-   "id": "endfield-3899",
-   "title": "感恩答谢 | 致管理员的谢礼",
-   "summary": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》近期在全球范围内获得了多项荣誉奖项：·【PlayStation® Partner Awards 2026 PARTNER AWAR",
-   "url": "https://endfield.hypergryph.com/news/3899",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
+   "id": "zzz-168305",
+   "title": "「先遣赏金-区域巡防」活动说明",
+   "summary": "「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168305",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
    "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-11T11:03:00+08:00",
-   "publishedTs": 1796958180000,
-   "image": "https://web.hycdn.cn/upload/image/20261211/4af26fbd8a3601d832a70f7c0573b72f.jpg",
+   "category": "资讯",
+   "publishedAt": "2026-12-11T12:00:00+08:00",
+   "publishedTs": 1796961600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168305/b537f721243efbffa15052a6953eed41_242174167607088626.png",
    "tags": [
-    "公告"
+    "活动福利",
+    "官方公告"
    ],
-   "score": 50.0,
+   "score": 46.0,
    "headline": false
   },
   {
@@ -2819,6 +2863,28 @@
     "新角色"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1454",
+   "title": "「异器盈界」活动：隧洞遗器限时双倍掉落",
+   "summary": "「异器盈界」活动说明",
+   "url": "https://sr.mihoyo.com/news/1454",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-10T12:00:00+08:00",
+   "publishedTs": 1796875200000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/07/29/ade8c2018dc0fcf8970c3426f6c6c000_3558622131838548698_transformed.png",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "公告"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -3092,6 +3158,27 @@
    "headline": false
   },
   {
+   "id": "zzz-167673",
+   "title": "「畅所欲言茶话会!」活动说明",
+   "summary": "完成活动委托，即可获得活动专属名片[茶话会主理人]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167673",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-07T12:00:00+08:00",
+   "publishedTs": 1796616000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167673/5b2efa847580ddf9cb6ed2ebf5a31ca8_2790975628610742855.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104740",
    "title": "阿撒托斯·混沌原核",
    "summary": "《崩坏学园2》官方祈愿信息｜阿撒托斯·混沌原核",
@@ -3134,6 +3221,26 @@
    "headline": false
   },
   {
+   "id": "zzz-167665",
+   "title": "Fairy独家情报丨「带来太阳的人」",
+   "summary": "「我无法为人们驱散所有的黑暗，但至少…我还可以告诉那些身陷黑暗之中的人们…该向何处前行。」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167665",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-06T12:00:00+08:00",
+   "publishedTs": 1796529600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167665/74a14900b942d8b8a267a5524aa1e7c9_7961551114492243327.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_139686273e625389-html-type-0",
    "title": "4.0「應門者」版本活動一覽",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -3172,6 +3279,46 @@
     "游戏公告"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167639",
+   "title": "《绝区零》3.4版本角色头像",
+   "summary": "挽昼&知更鸟&卡芙卡的头像现已公开，欢迎绳匠们使用~",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167639",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-04T12:30:00+08:00",
+   "publishedTs": 1796358600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167639/be5cd579e774f6b6af224d379da0f96a_7031431261245945786.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167637",
+   "title": "3.4版本「迷宫诡域」玩法更新介绍（下篇）",
+   "summary": "本篇将带来的是3.4版本「迷宫诡域」新系统「解算拓金」与限时玩法「迷宫诡域：拍卖大亨」相关的介绍，让我们一起了解一下吧！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167637",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-04T12:00:00+08:00",
+   "publishedTs": 1796356800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167637/5ba89a7211b282930a1b96ddec6ea223_6195079128070406826.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -3316,6 +3463,46 @@
    "headline": false
   },
   {
+   "id": "zzz-167626",
+   "title": "3.4版本「迷宫诡域」玩法更新介绍（上篇）",
+   "summary": "本篇将带来的是3.4版本「迷宫诡域」赛季更新以及战斗玩法相关的更新介绍，让我们一起了解一下吧！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167626",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-03T18:30:00+08:00",
+   "publishedTs": 1796293800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167626/9b9843e5373b407c5bb64658f39704ca_3079813864695775263.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167622",
+   "title": "生日快乐仪玄丨师门同庆",
+   "summary": "「在这个良辰吉日，我们齐聚于此，是为了——」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167622",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-03T12:15:00+08:00",
+   "publishedTs": 1796271300000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167622/4e63941b5518cdd43867f5e3cd9814d1_7323206551300201470.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167603",
    "title": "自寰天而下的长阶丨服装补给限时开启！",
    "summary": "孑遗千星适用服装服装「挚翎瞰世」复刻登场！",
@@ -3356,6 +3543,46 @@
    "headline": false
   },
   {
+   "id": "zzz-167596",
+   "title": "邦布们的说明书丨梦游布",
+   "summary": "「旧日的尘翳，终将被星火驱散——」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167596",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-02T12:30:00+08:00",
+   "publishedTs": 1796185800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167596/011b52f51751397bd113db55b9577156_6202093637877222677.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167578",
+   "title": "邦布们的说明书丨「帕姆」",
+   "summary": "「今天这片区域，由『帕姆』承包清扫帕！」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167578",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-02T12:00:00+08:00",
+   "publishedTs": 1796184000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167578/f9902a7d2a53ab42e03900848783fd3f_7090642047639554768.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "arknights-8560",
    "title": "「星星不愿入睡」创作征集活动开启",
    "summary": "「星星不愿入睡」创作征集进行中《明日方舟》「星星不愿入睡」创作征集活动现已在多平台进行中。各位博士可在哔哩哔哩、抖音、微博、小红书、快手、微信游戏圈、QQ频道等平台按活动要求进行内容创作，即可参与创作",
@@ -3371,6 +3598,27 @@
    "image": "",
    "tags": [
     "活动福利"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167568",
+   "title": "3.4版本「长日终尽」更新公告",
+   "summary": "亲爱的绳匠：以下是3.4版本——「长日终尽」的更新与补偿内容。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167568",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-02T07:00:00+08:00",
+   "publishedTs": 1796166000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167568/8847567fd80ec0f3b497fbb5fc72c958_7595000746661485116.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
    ],
    "score": 50.0,
    "headline": false
@@ -3418,6 +3666,68 @@
    "headline": false
   },
   {
+   "id": "zzz-167543",
+   "title": "「戏梦不知归处」活动说明",
+   "summary": "完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167543",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:30:00+08:00",
+   "publishedTs": 1796038200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167543/3f1c902a29bcd1faa70b27e079184c15_8084795523427164858.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167542",
+   "title": "新剧情：主线第三季第五章 「长日终尽」",
+   "summary": "绳匠完成相应的前置剧情后，即可解锁主线第三季第五章 「长日终尽」。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167542",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:10:00+08:00",
+   "publishedTs": 1796037000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167542/e468d088e01d2e746e6c64a350b5d6f1_7835979686548566197.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167541",
+   "title": "3.4版本「商城」上新说明",
+   "summary": "3.4版本更新后，「商城」好物上新！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167541",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:00:00+08:00",
+   "publishedTs": 1796036400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167541/0927a99b229c50ffefac855c898e4e77_1696153563489014180.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167540",
    "title": "11月30日外挂使用封禁名单",
    "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
@@ -3432,6 +3742,27 @@
    "publishedTs": 1796036400000,
    "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
    "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167525",
+   "title": "「点映返礼」活动说明",
+   "summary": "活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167525",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T14:00:00+08:00",
+   "publishedTs": 1796018400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167525/2f3de27b49ec4f1e49e6369ae621bc47_4651053506162411515.png",
+   "tags": [
+    "活动福利",
     "官方公告"
    ],
    "score": 50.0,
@@ -3457,6 +3788,50 @@
     "官方公告"
    ],
    "score": 72.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167524",
+   "title": "3.4版本限时频段",
+   "summary": "亲爱的绳匠：本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167524",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T12:10:00+08:00",
+   "publishedTs": 1796011800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167524/e1df1e107d8b71cc00d4f83d4f7b0ef0_5122991084645187670.png",
+   "tags": [
+    "版本更新",
+    "新角色",
+    "活动福利"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167523",
+   "title": "3.4版本「长日终尽」预下载开启&更新通知",
+   "summary": "3.4版本预下载现已开启，绳匠可按照如下指引提前下载部分资源，在版本更新维护结束后更快进入游戏。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167523",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T12:00:00+08:00",
+   "publishedTs": 1796011200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/165990/dddd48692c89b663ba9f3178655c0d70_7287725531874370638.png",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -3544,26 +3919,6 @@
    "headline": false
   },
   {
-   "id": "endfield-3890",
-   "title": "「穿越甚大蘑境与你相逢」版本创作征集活动进行中",
-   "summary": "管理员，《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本创作征集活动正在哔哩哔哩、抖音、小红书、微博、微信游戏圈、TapTap等多个社区平台进行中。按对应要求进行内容创作与分享，即可参与奖金瓜分、创作",
-   "url": "https://endfield.hypergryph.com/news/3890",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-26T13:00:00+08:00",
-   "publishedTs": 1795669200000,
-   "image": "https://web.hycdn.cn/upload/image/20261125/7750658a37b704ad947546709eb427fc.jpg",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "bh3-167468",
    "title": "「天外孑行」9.2版本更新公告",
    "summary": "「和小薇再会的机会就在眼前，你一定不忍心就这样错过，对吧对吧？」欢迎来到9.2版本——「天外孑行」！",
@@ -3602,28 +3957,6 @@
     "活动福利"
    ],
    "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-5979",
-   "title": "「穿越甚大蘑境与你相逢」版本更新说明",
-   "summary": "终于……终于……一切的相逢在穿越“蘑境”之后。亲爱的管理员：欢迎来到全新版本「穿越甚大蘑境与你相逢」！▼//更新维护及补偿说明■ 更新维护时间2026/11/25 06:00 - 2026/11/25",
-   "url": "https://endfield.hypergryph.com/news/5979",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-25T09:00:00+08:00",
-   "publishedTs": 1795568400000,
-   "image": "https://web.hycdn.cn/upload/image/20261124/818bac8b584d3949f589963dba7b635b.jpg",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 80.0,
    "headline": false
   },
   {
@@ -3689,48 +4022,6 @@
    "headline": false
   },
   {
-   "id": "endfield-7201",
-   "title": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
-   "summary": "亲爱的管理员：「致每一个飘游之愿」重构寻访1开放期间，6星干员【洁尔佩塔】获取概率提升！「飘行申领」重构申领1开放期间，6星武器【使命必达（施术单元）】获取概率提升！▼//开放时间「穿越甚大蘑境与你相",
-   "url": "https://endfield.hypergryph.com/news/7201",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-24T13:00:00+08:00",
-   "publishedTs": 1795496400000,
-   "image": "https://web.hycdn.cn/upload/image/20261123/b869cef4f3221001cb2d2f922a2c684b.jpg",
-   "tags": [
-    "新角色"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-6083",
-   "title": "「恣游申领」限时特卖说明",
-   "summary": "亲爱的管理员：「恣游申领」开放期间，6星武器【甜美交易（长柄武器）】获取概率提升！▼//「恣游申领」· 开放时间：「穿越甚大蘑境与你相逢」版本更新后开启，于3次「特许寻访」后结束（从「锻砧、行囊与蜜糖",
-   "url": "https://endfield.hypergryph.com/news/6083",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-24T12:30:00+08:00",
-   "publishedTs": 1795494600000,
-   "image": "https://web.hycdn.cn/upload/image/20261120/f0c44d447ed43eee3d065ee0db6e44f7.jpg",
-   "tags": [
-    "版本更新",
-    "新角色",
-    "官方公告"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "bh3-167432",
    "title": "《崩坏3》9.2版本维护通知、新活动预告",
    "summary": "为了给舰长带来更好的游戏体验，《崩坏3》将在11月26日（周四）进行版本更新维护，维护完成后将更新为9.2版本——「天外孑行」。",
@@ -3751,28 +4042,6 @@
     "更新维护"
    ],
    "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-8535",
-   "title": "「锻砧、行囊与蜜糖」特许寻访说明",
-   "summary": "亲爱的管理员：「锻砧、行囊与蜜糖」特许寻访开放期间，6星干员【小刻】获取概率提升！「漫野探奇」限时签到活动同步开放，累计签到可获得【漫野探奇寻访凭证】×5等奖励，还可在【集成配额交易】中进行【漫野探奇",
-   "url": "https://endfield.hypergryph.com/news/8535",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-24T12:00:00+08:00",
-   "publishedTs": 1795492800000,
-   "image": "https://web.hycdn.cn/upload/image/20261120/9adde3baf95bc9e82356706673ae2091.jpg",
-   "tags": [
-    "新角色",
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -3854,26 +4123,6 @@
     "活动介绍"
    ],
    "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-1157",
-   "title": "「穿越甚大蘑境与你相逢」版本研发通讯",
-   "summary": "亲爱的管理员：这里是《明日方舟：终末地》项目组。用晦而明，万物将新。《明日方舟：终末地》新版本「穿越甚大蘑境与你相逢」将于2026年11月25日开启。通过本期研发通讯，我们将为管理员介绍即将在此版本中",
-   "url": "https://endfield.hypergryph.com/news/1157",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-22T10:30:00+08:00",
-   "publishedTs": 1795314600000,
-   "image": "https://web.hycdn.cn/upload/image/20261118/74ed11de2eef2c66113bc72a8bcd7311.jpg",
-   "tags": [
-    "版本更新"
-   ],
-   "score": 36.0,
    "headline": false
   },
   {
@@ -4086,6 +4335,28 @@
    "headline": false
   },
   {
+   "id": "zzz-167335",
+   "title": "「修复吧！漂流画集」活动说明",
+   "summary": "• 完成活动拼图，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167335",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-13T12:00:00+08:00",
+   "publishedTs": 1794542400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167335/fdaa735d6c4e71f566c46424f3c424b3_4983685937397617521.png",
+   "tags": [
+    "活动福利",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104718",
    "title": "斯坦因秘境",
    "summary": "《崩坏学园2》官方活动介绍｜斯坦因秘境",
@@ -4172,6 +4443,73 @@
    "headline": false
   },
   {
+   "id": "starrail-1474",
+   "title": "4.7版本「此刻，将群星付之一笑」版本更新说明",
+   "summary": "4.7版本更新说明",
+   "url": "https://sr.mihoyo.com/news/1474",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-11T07:00:00+08:00",
+   "publishedTs": 1794351600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/06/f85d331abd025aebd7b4ed31c98c99cc_7308201105107744989_transformed.png",
+   "tags": [
+    "版本更新",
+    "官方公告",
+    "公告"
+   ],
+   "score": 70.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1488",
+   "title": "4.7版本游戏优化及已知问题说明",
+   "summary": "4.7版本游戏优化及已知问题说明",
+   "url": "https://sr.mihoyo.com/news/1488",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-11T07:00:00+08:00",
+   "publishedTs": 1794351600000,
+   "image": "",
+   "tags": [
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1480",
+   "title": "Fate[UBW] 联动跃迁说明",
+   "summary": "Fate[UBW] 联动跃迁说明",
+   "url": "https://sr.mihoyo.com/news/1480",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-11T07:00:00+08:00",
+   "publishedTs": 1794351600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "官方公告",
+    "公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167307",
    "title": "晚秋拾光丨参与活动获取3★圣痕等奖励",
    "summary": "参与翻牌连线玩法，可获取3★圣痕「定格时光·翩影（上）」等奖励！",
@@ -4189,6 +4527,66 @@
     "活动福利"
    ],
    "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1414",
+   "title": "「星际和平盛典：成名之路」：击败强敌，获取命运的足迹等奖励！",
+   "summary": "资讯｜「星际和平盛典：成名之路」：击败强敌，获取命运的足迹等奖励！",
+   "url": "https://sr.mihoyo.com/news/1414",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-10T15:00:00+08:00",
+   "publishedTs": 1794294000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/ff6da5ef2f3674b6d11122de8f7de8c6_5686754085996116420_transformed.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1402",
+   "title": "「剧场版绒绒号：欢闹厨房」：经营甜品店、完成漫画稿，获取自塑尘脂等奖励！",
+   "summary": "资讯｜「剧场版绒绒号：欢闹厨房」：经营甜品店、完成漫画稿，获取自塑尘脂等奖励！",
+   "url": "https://sr.mihoyo.com/news/1402",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-10T14:00:00+08:00",
+   "publishedTs": 1794290400000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/04/d1cf1bf2da3ae931d864a747478df380_1167732980826006673_transformed.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167302",
+   "title": "3.3版本「商城」上新说明",
+   "summary": "3.3版本下期更新后，「商城」好物上新！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167302",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-10T12:00:00+08:00",
+   "publishedTs": 1794283200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167302/7a9cf9ed365543b95638ab51f9a94021_40331313022942919.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4232,6 +4630,111 @@
     "新闻"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167289",
+   "title": "「跛脚乌鸦奇踪记」活动说明",
+   "summary": "完成活动委托，即可获得[调律校音器]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167289",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T14:15:00+08:00",
+   "publishedTs": 1794204900000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167289/6010cecfa4b28c9403260fdf30bab60b_1742252227947351921.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167288",
+   "title": "3.3版本限时频段（下期）",
+   "summary": "本期代理人与音擎调频活动时间为：2026/11/11 12:00 ~ 2026/12/01 14:59",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167288",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T14:00:00+08:00",
+   "publishedTs": 1794204000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167288/195daa7d683becc7c2909d5ea1bfc07c_497511759272039382.png",
+   "tags": [
+    "新角色",
+    "活动福利"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1451",
+   "title": "「奇库寻遗」：参与活动获取+15五星遗器！",
+   "summary": "「奇库寻遗」活动说明",
+   "url": "https://sr.mihoyo.com/news/1451",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-09T13:30:00+08:00",
+   "publishedTs": 1794202200000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/19/4187fe27da68f2046316bc1b73897d2a_2469687126022181837_transformed.png",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "公告"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1450",
+   "title": "4.7版本新增关卡",
+   "summary": "4.7版本新增关卡",
+   "url": "https://sr.mihoyo.com/news/1450",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T13:15:00+08:00",
+   "publishedTs": 1794201300000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/19/1d3aa4889b1967c798bad5927c567330_2142890192192143555_transformed.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1449",
+   "title": "「此刻，将群星付之一笑」任务说明",
+   "summary": "「此刻，将群星付之一笑」任务说明",
+   "url": "https://sr.mihoyo.com/news/1449",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T13:00:00+08:00",
+   "publishedTs": 1794200400000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/83db354074b6a174d3f94fbeeb576dea_6951685534900300281_transformed.png",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4426,6 +4929,26 @@
     "公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167256",
+   "title": "《绝区零》对iPhone Duo机型的适配说明",
+   "summary": "《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167256",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-05T14:00:00+08:00",
+   "publishedTs": 1793858400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167256/ff9c715499aaa9553c4b71b51a235214_1937368197607004807.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4698,6 +5221,26 @@
    "headline": false
   },
   {
+   "id": "starrail-1405",
+   "title": "「货币战争•入画奇航」全新赛季来袭！",
+   "summary": "资讯｜「货币战争•入画奇航」全新赛季来袭！",
+   "url": "https://sr.mihoyo.com/news/1405",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-01T12:00:00+08:00",
+   "publishedTs": 1793505600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/7aafdbd21209db4795f1cc2cad3a8bda_949543041806737323_transformed.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
    "id": "genshin-21892",
    "title": "「砺行修远」：勤修馈赠",
    "summary": "活动公告｜「砺行修远」：勤修馈赠",
@@ -4715,6 +5258,71 @@
     "活动福利",
     "官方公告",
     "活动公告"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1455",
+   "title": "4.7版本商店上新",
+   "summary": "4.7版本商店上新",
+   "url": "https://sr.mihoyo.com/news/1455",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-30T20:55:00+08:00",
+   "publishedTs": 1793364900000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/acfd32460f794d28cf1843f4edd3bb7f_5235677613383238943_transformed.png",
+   "tags": [
+    "活动",
+    "公告"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1404",
+   "title": "「寰宇美学•幻乐秀场」时装抽取活动说明",
+   "summary": "资讯｜「寰宇美学•幻乐秀场」时装抽取活动说明",
+   "url": "https://sr.mihoyo.com/news/1404",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-30T20:45:00+08:00",
+   "publishedTs": 1793364300000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/2abc6f4f0d5b003e263fcb08ebde8be6_744314597013731494_transformed.png",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "资讯"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1411",
+   "title": "「开场好礼先抱走」活动说明",
+   "summary": "资讯｜「开场好礼先抱走」活动说明",
+   "url": "https://sr.mihoyo.com/news/1411",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-30T20:20:00+08:00",
+   "publishedTs": 1793362800000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/19/fc9d63d891483f97b3ce5dee9d20cb41_3277616851482479994_transformed.png",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "资讯"
    ],
    "score": 48.0,
    "headline": false
@@ -5795,6 +6403,27 @@
    "headline": false
   },
   {
+   "id": "starrail-1411",
+   "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
+   "summary": "跃迁记录统计上线官方小程序",
+   "url": "https://sr.mihoyo.com/news/1411",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-26T14:00:00+08:00",
+   "publishedTs": 1787724000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/08/20/088dcfabd029fa258bd4254b30a48dac_2248210473671325903_transformed.png",
+   "tags": [
+    "新角色",
+    "公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "planet-165894",
    "title": "定制星海旅行计划，三人组队得测试资格！",
    "summary": "星海旅行在即，快制定一个出行计划吧！",
@@ -5874,6 +6503,28 @@
     "活动"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1337",
+   "title": "「差分宇宙•乐园漫记」更新说明 V4.5",
+   "summary": "资讯｜「差分宇宙•乐园漫记」更新说明 V4.5",
+   "url": "https://sr.mihoyo.com/news/1337",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-20T12:00:00+08:00",
+   "publishedTs": 1787198400000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/08/19/8b096587f2b59b274365a61cb104d064_9222276681922984624_transformed.jpg",
+   "tags": [
+    "版本更新",
+    "官方公告",
+    "资讯"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
