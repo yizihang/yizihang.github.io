@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-22T16:22:46+08:00",
-  "generatedTs": 1797927766647,
+  "generatedAt": "2026-12-22T16:26:26+08:00",
+  "generatedTs": 1797927986670,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 294,
+  "total": 231,
   "todayCount": 17,
-  "officialCount": 257,
+  "officialCount": 194,
   "mediaCount": 37,
   "headlineIds": [
    "starrail-1433",
@@ -34,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 139
+    "count": 76
    },
    {
     "name": "库洛游戏",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3278,
+    "tookMs": 1930,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -104,14 +104,14 @@
     "kind": "official",
     "home": "https://zzz.mihoyo.com/main/news",
     "color": "#d7ff3f",
-    "count": 26,
-    "fetchedCount": 40,
+    "count": 3,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 3163,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-21T12:30:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "bh3",
@@ -121,14 +121,14 @@
     "kind": "official",
     "home": "https://www.bh3.com/news",
     "color": "#ff6b7a",
-    "count": 22,
-    "fetchedCount": 24,
+    "count": 1,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 1549,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-15T18:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "bh2",
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1171,
+    "tookMs": 1434,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 503,
+    "tookMs": 308,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -172,14 +172,14 @@
     "kind": "official",
     "home": "https://planet.mihoyo.com/news",
     "color": "#9be37d",
-    "count": 20,
-    "fetchedCount": 21,
+    "count": 1,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 2920,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-16T19:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "wuwa",
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3433,
+    "tookMs": 3418,
     "latestAt": "2026-12-22T10:00:00+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1692,
+    "tookMs": 2407,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1431,
+    "tookMs": 1842,
     "latestAt": "2026-12-21T17:00:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1051,
+    "tookMs": 1182,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 410,
+    "tookMs": 427,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4236,
+    "tookMs": 4601,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1799,
+    "tookMs": 2181,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1403,
+    "tookMs": 1726,
     "latestAt": "2026-12-22T16:00:17+08:00",
     "error": null
    },
@@ -343,13 +343,13 @@
     "home": "http://www.gamelook.com.cn/",
     "color": "#ff7a59",
     "count": 14,
-    "fetchedCount": 14,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 6229,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-22T10:26:24+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "gematsu",
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 269,
+    "tookMs": 134,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 136,
+    "tookMs": 83,
     "latestAt": "2026-12-21T16:06:13+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 931,
-    "latestAt": "2026-12-22T16:22:24+08:00",
+    "tookMs": 1252,
+    "latestAt": "2026-12-22T16:26:04+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T16:22:24+08:00",
-   "publishedTs": 1797927744000,
+   "publishedAt": "2026-12-22T16:26:04+08:00",
+   "publishedTs": 1797927964000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T16:22:24+08:00",
-   "publishedTs": 1797927744000,
+   "publishedAt": "2026-12-22T16:26:04+08:00",
+   "publishedTs": 1797927964000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T16:22:24+08:00",
-   "publishedTs": 1797927744000,
+   "publishedAt": "2026-12-22T16:26:04+08:00",
+   "publishedTs": 1797927964000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T16:22:24+08:00",
-   "publishedTs": 1797927744000,
+   "publishedAt": "2026-12-22T16:26:04+08:00",
+   "publishedTs": 1797927964000,
    "image": "",
    "tags": [
     "媒体"
@@ -497,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T16:22:24+08:00",
-   "publishedTs": 1797927744000,
+   "publishedAt": "2026-12-22T16:26:04+08:00",
+   "publishedTs": 1797927964000,
    "image": "",
    "tags": [
     "媒体"
@@ -517,8 +517,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-22T16:22:24+08:00",
-   "publishedTs": 1797927744000,
+   "publishedAt": "2026-12-22T16:26:04+08:00",
+   "publishedTs": 1797927964000,
    "image": "",
    "tags": [
     "媒体"
@@ -652,7 +652,7 @@
     "活动福利",
     "行业观察"
    ],
-   "score": 42.0,
+   "score": 36.0,
    "headline": false
   },
   {
@@ -2174,26 +2174,6 @@
    "headline": false
   },
   {
-   "id": "zzz-168357",
-   "title": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台",
-   "summary": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/168357",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-15T12:30:00+08:00",
-   "publishedTs": 1797309000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168357/53fc01d91e4ba505783435313866fbaa_5881610358336285379.png",
-   "tags": [
-    "版本PV"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5867",
    "title": "关于《鸣潮》iOS、Mac平台的最低支持系统版本的调整公告",
    "summary": "亲爱的漂泊",
@@ -2297,26 +2277,6 @@
     "版本更新",
     "更新维护",
     "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-168355",
-   "title": "12月14日外挂使用封禁名单",
-   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
-   "url": "https://www.bh3.com/news/168355",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-14T19:00:00+08:00",
-   "publishedTs": 1797246000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
-   "tags": [
-    "官方公告"
    ],
    "score": 50.0,
    "headline": false
@@ -2598,27 +2558,6 @@
    "headline": false
   },
   {
-   "id": "zzz-168330",
-   "title": "「心意不可思议！」活动说明",
-   "summary": "查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/168330",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-14T12:00:00+08:00",
-   "publishedTs": 1797220800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168330/ffc059654de1356e6e756c230c516d3b_8030477752001820361.png",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
    "id": "onmyoji-22592-1323233-html",
    "title": "「寻龙逐英」斗技赛年S2赛季12月21日开启",
    "summary": "赛季新启，群英荟萃。「寻龙逐英」斗技赛年S2赛季即将开启，赛程信息及活动情报奉上！",
@@ -2636,26 +2575,6 @@
     "活动福利"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-168314",
-   "title": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
-   "summary": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
-   "url": "https://planet.mihoyo.com/news/detail/168314",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-11T18:00:00+08:00",
-   "publishedTs": 1796983200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
-   "tags": [
-    "活动"
-   ],
-   "score": 58.0,
    "headline": false
   },
   {
@@ -2678,27 +2597,6 @@
     "官方公告"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-168305",
-   "title": "「先遣赏金-区域巡防」活动说明",
-   "summary": "「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！",
-   "url": "https://zzz.mihoyo.com/main/news/detail/168305",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-11T12:00:00+08:00",
-   "publishedTs": 1796961600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168305/b537f721243efbffa15052a6953eed41_242174167607088626.png",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 46.0,
    "headline": false
   },
   {
@@ -2743,26 +2641,6 @@
    "headline": false
   },
   {
-   "id": "planet-168254",
-   "title": "「沐雪季」旅行季卡 上线说明",
-   "summary": "「沐雪季」旅行季卡 上线说明",
-   "url": "https://planet.mihoyo.com/news/detail/168254",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-10T10:30:00+08:00",
-   "publishedTs": 1796869800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 62.0,
-   "headline": false
-  },
-  {
    "id": "onmyoji-22592-1323231-html",
    "title": "「赴灵征战」活动即将开启，限时获得大量契灵！",
    "summary": "契灵之境妖力涌动，全新试炼来袭，来与强力伙伴结契吧！",
@@ -2800,48 +2678,6 @@
     "资讯"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "planet-168259",
-   "title": "关于近期外挂违规行为的处理公示",
-   "summary": "亲爱的种星人： 为维护公平、健康的游戏环境，保障各位种星人的账号安全与游戏体验，自开服以来，我们持续监测并处理发布违规信息、使用外挂或脚本等第三方辅助工具、恶意利用游戏漏洞获取不正当收益等行为。具体规则请参阅 《公平运营声明》 。 安全提醒：请各位种星人妥善保护账号与个人信息，不要共享或外借账号，警惕扫码代练、非官方充值和虚假福利信息。…",
-   "url": "https://planet.mihoyo.com/news/detail/168259",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-09T19:04:11+08:00",
-   "publishedTs": 1796814251000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-168247",
-   "title": "天外幽影的独白丨全新主线更新，参与得水晶等奖励",
-   "summary": "比暴风雨更可怕的，是水面下蛰伏的漩涡。比沉眠不醒更可怕的，是再也无法回到本应属于自己的梦里。",
-   "url": "https://www.bh3.com/news/168247",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-09T18:00:00+08:00",
-   "publishedTs": 1796810400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/168247/bb583487ff49800d45a40b4edf26c655_5037039647644254657.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 46.0,
    "headline": false
   },
   {
@@ -3013,27 +2849,6 @@
    "headline": false
   },
   {
-   "id": "zzz-167673",
-   "title": "「畅所欲言茶话会!」活动说明",
-   "summary": "完成活动委托，即可获得活动专属名片[茶话会主理人]、[菲林]和各类养成材料奖励。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167673",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-07T12:00:00+08:00",
-   "publishedTs": 1796616000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167673/5b2efa847580ddf9cb6ed2ebf5a31ca8_2790975628610742855.png",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
    "id": "bh2-20104740",
    "title": "阿撒托斯·混沌原核",
    "summary": "《崩坏学园2》官方祈愿信息｜阿撒托斯·混沌原核",
@@ -3096,26 +2911,6 @@
    "headline": false
   },
   {
-   "id": "zzz-167665",
-   "title": "Fairy独家情报丨「带来太阳的人」",
-   "summary": "「我无法为人们驱散所有的黑暗，但至少…我还可以告诉那些身陷黑暗之中的人们…该向何处前行。」",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167665",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-06T12:00:00+08:00",
-   "publishedTs": 1796529600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167665/74a14900b942d8b8a267a5524aa1e7c9_7961551114492243327.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
    "id": "re1999--page-new_139686273e625389-html-type-0",
    "title": "4.0「應門者」版本活動一覽",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -3157,307 +2952,6 @@
    "headline": false
   },
   {
-   "id": "zzz-167639",
-   "title": "《绝区零》3.4版本角色头像",
-   "summary": "挽昼&知更鸟&卡芙卡的头像现已公开，欢迎绳匠们使用~",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167639",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-04T12:30:00+08:00",
-   "publishedTs": 1796358600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167639/be5cd579e774f6b6af224d379da0f96a_7031431261245945786.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167637",
-   "title": "3.4版本「迷宫诡域」玩法更新介绍（下篇）",
-   "summary": "本篇将带来的是3.4版本「迷宫诡域」新系统「解算拓金」与限时玩法「迷宫诡域：拍卖大亨」相关的介绍，让我们一起了解一下吧！",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167637",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-04T12:00:00+08:00",
-   "publishedTs": 1796356800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167637/5ba89a7211b282930a1b96ddec6ea223_6195079128070406826.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165796",
-   "title": "《星布谷地》星海唤舟概率公示",
-   "summary": "《星布谷地》官方公告｜《星布谷地》星海唤舟概率公示",
-   "url": "https://planet.mihoyo.com/news/detail/165796",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T09:00:00+08:00",
-   "publishedTs": 1796346000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167437",
-   "title": "《星布谷地》发型染色概率公示",
-   "summary": "如何进行发型染色？ 可分别使用鲜花，或者魔发泡泡进行发型染色，使用鲜花可以为发型进行全染，使用魔发泡泡可以进行挑染，两者可染的色系相同。每次染发会随机获得发色，每种发色的随机概率均为16.6667%，若抽到重复发色会分别转换为「魔发思绪花签」和「魔发呓语花签」 什么是魔发泡泡？…",
-   "url": "https://planet.mihoyo.com/news/detail/167437",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T09:00:00+08:00",
-   "publishedTs": 1796346000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167614",
-   "title": "《星布谷地》公测PV | 欢迎你，种星人！",
-   "summary": "欢迎来到星布谷地！",
-   "url": "https://planet.mihoyo.com/news/detail/167614",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "角色",
-   "publishedAt": "2026-12-04T09:00:00+08:00",
-   "publishedTs": 1796346000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167614/8ea44852662c5196ec7bf9703fded7da_5427379877566106191.jpg",
-   "tags": [
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167631",
-   "title": "「致种星人的一封信」活动说明",
-   "summary": "「致种星人的一封信」活动说明",
-   "url": "https://planet.mihoyo.com/news/detail/167631",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-04T08:30:30+08:00",
-   "publishedTs": 1796344230000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167630",
-   "title": "《星布谷地》社区友好公约",
-   "summary": "《星布谷地》社区友好公约",
-   "url": "https://planet.mihoyo.com/news/detail/167630",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T08:30:20+08:00",
-   "publishedTs": 1796344220000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
-   "tags": [
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167629",
-   "title": "《星布谷地》防沉迷系统公告",
-   "summary": "《星布谷地》防沉迷系统公告",
-   "url": "https://planet.mihoyo.com/news/detail/167629",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-04T08:30:10+08:00",
-   "publishedTs": 1796344210000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167632",
-   "title": "《星布谷地》违规泄密问题等处理声明",
-   "summary": "《星布谷地》违规泄密问题等处理声明",
-   "url": "https://planet.mihoyo.com/news/detail/167632",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-03T20:00:00+08:00",
-   "publishedTs": 1796299200000,
-   "image": "",
-   "tags": [
-    "公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167626",
-   "title": "3.4版本「迷宫诡域」玩法更新介绍（上篇）",
-   "summary": "本篇将带来的是3.4版本「迷宫诡域」赛季更新以及战斗玩法相关的更新介绍，让我们一起了解一下吧！",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167626",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-03T18:30:00+08:00",
-   "publishedTs": 1796293800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167626/9b9843e5373b407c5bb64658f39704ca_3079813864695775263.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167622",
-   "title": "生日快乐仪玄丨师门同庆",
-   "summary": "「在这个良辰吉日，我们齐聚于此，是为了——」",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167622",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-03T12:15:00+08:00",
-   "publishedTs": 1796271300000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167622/4e63941b5518cdd43867f5e3cd9814d1_7323206551300201470.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167603",
-   "title": "自寰天而下的长阶丨服装补给限时开启！",
-   "summary": "孑遗千星适用服装服装「挚翎瞰世」复刻登场！",
-   "url": "https://www.bh3.com/news/167603",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-02T18:00:00+08:00",
-   "publishedTs": 1796205600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/129678/44c8d89f21dbd80fbec55ec5b82b165d_8472580061973682577.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167572",
-   "title": "白丝绒小姐丨服装限时返场",
-   "summary": "「孑遗千星」适用服装「白丝绒小姐」上架服装商城，欢迎舰长前往选购！",
-   "url": "https://www.bh3.com/news/167572",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-02T18:00:00+08:00",
-   "publishedTs": 1796205600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167572/d63c8d9b7caec96e500983db97b18a42_3395588327161577645.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167596",
-   "title": "邦布们的说明书丨梦游布",
-   "summary": "「旧日的尘翳，终将被星火驱散——」",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167596",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-02T12:30:00+08:00",
-   "publishedTs": 1796185800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167596/011b52f51751397bd113db55b9577156_6202093637877222677.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167578",
-   "title": "邦布们的说明书丨「帕姆」",
-   "summary": "「今天这片区域，由『帕姆』承包清扫帕！」",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167578",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-02T12:00:00+08:00",
-   "publishedTs": 1796184000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167578/f9902a7d2a53ab42e03900848783fd3f_7090642047639554768.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 46.0,
-   "headline": false
-  },
-  {
    "id": "arknights-8560",
    "title": "「星星不愿入睡」创作征集活动开启",
    "summary": "「星星不愿入睡」创作征集进行中《明日方舟》「星星不愿入睡」创作征集活动现已在多平台进行中。各位博士可在哔哩哔哩、抖音、微博、小红书、快手、微信游戏圈、QQ频道等平台按活动要求进行内容创作，即可参与创作",
@@ -3475,48 +2969,6 @@
     "活动福利"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167568",
-   "title": "3.4版本「长日终尽」更新公告",
-   "summary": "亲爱的绳匠：以下是3.4版本——「长日终尽」的更新与补偿内容。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167568",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-02T07:00:00+08:00",
-   "publishedTs": 1796166000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167568/8847567fd80ec0f3b497fbb5fc72c958_7595000746661485116.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167539",
-   "title": "预下载开启，10000份杏鲍菇大放送！",
-   "summary": "✨10000份真实杏鲍菇大放送！种星人前往官网活动页参与「杏鲍菇转转乐」活动，有机会获得真实杏鲍菇礼包！",
-   "url": "https://planet.mihoyo.com/news/detail/167539",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-01T12:30:00+08:00",
-   "publishedTs": 1796099400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167539/be3dcefbbf155f512f7dcbf85c63d006_2814337039184364384.jpg",
-   "tags": [
-    "活动福利",
-    "更新维护"
-   ],
-   "score": 58.0,
    "headline": false
   },
   {
@@ -3541,109 +2993,6 @@
    "headline": false
   },
   {
-   "id": "zzz-167543",
-   "title": "「戏梦不知归处」活动说明",
-   "summary": "完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167543",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T19:30:00+08:00",
-   "publishedTs": 1796038200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167543/3f1c902a29bcd1faa70b27e079184c15_8084795523427164858.png",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167542",
-   "title": "新剧情：主线第三季第五章 「长日终尽」",
-   "summary": "绳匠完成相应的前置剧情后，即可解锁主线第三季第五章 「长日终尽」。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167542",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T19:10:00+08:00",
-   "publishedTs": 1796037000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167542/e468d088e01d2e746e6c64a350b5d6f1_7835979686548566197.png",
-   "tags": [
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167541",
-   "title": "3.4版本「商城」上新说明",
-   "summary": "3.4版本更新后，「商城」好物上新！",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167541",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T19:00:00+08:00",
-   "publishedTs": 1796036400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167541/0927a99b229c50ffefac855c898e4e77_1696153563489014180.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167540",
-   "title": "11月30日外挂使用封禁名单",
-   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
-   "url": "https://www.bh3.com/news/167540",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T19:00:00+08:00",
-   "publishedTs": 1796036400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167525",
-   "title": "「点映返礼」活动说明",
-   "summary": "活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167525",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T14:00:00+08:00",
-   "publishedTs": 1796018400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167525/2f3de27b49ec4f1e49e6369ae621bc47_4651053506162411515.png",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
    "id": "arknights-6239",
    "title": "[明日方舟]12月02日06:00版本更新停机维护公告",
    "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》新版本预下载现已开启，玩家可提前下载PC端的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，《明日方舟》计划将于2026年12月02日06:00",
@@ -3663,50 +3012,6 @@
     "官方公告"
    ],
    "score": 72.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167524",
-   "title": "3.4版本限时频段",
-   "summary": "亲爱的绳匠：本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167524",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T12:10:00+08:00",
-   "publishedTs": 1796011800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167524/e1df1e107d8b71cc00d4f83d4f7b0ef0_5122991084645187670.png",
-   "tags": [
-    "版本更新",
-    "新角色",
-    "活动福利"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167523",
-   "title": "3.4版本「长日终尽」预下载开启&更新通知",
-   "summary": "3.4版本预下载现已开启，绳匠可按照如下指引提前下载部分资源，在版本更新维护结束后更快进入游戏。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167523",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-30T12:00:00+08:00",
-   "publishedTs": 1796011200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/165990/dddd48692c89b663ba9f3178655c0d70_7287725531874370638.png",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -3794,47 +3099,6 @@
    "headline": false
   },
   {
-   "id": "bh3-167468",
-   "title": "「天外孑行」9.2版本更新公告",
-   "summary": "「和小薇再会的机会就在眼前，你一定不忍心就这样错过，对吧对吧？」欢迎来到9.2版本——「天外孑行」！",
-   "url": "https://www.bh3.com/news/167468",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-26T11:00:00+08:00",
-   "publishedTs": 1795662000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167468/6114f47f10261526159052600541c90b_7745217655768751164.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167461",
-   "title": "V9.2作战凭证开启",
-   "summary": "新一期作战凭证开启，战备物资将上架一客逍游角色卡/晋升印章及其推荐武器兑换。",
-   "url": "https://www.bh3.com/news/167461",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-25T18:00:00+08:00",
-   "publishedTs": 1795600800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167461/29911446e3cd95c040651dcc868d3dfe_702450252688270171.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "yh-265226-html",
    "title": "《异环》11月26日停服维护公告",
    "summary": "为了给各位鉴定师带来更好的游戏体验，《异环》将于11月26日06:00 - 11:00进行停服维护。",
@@ -3854,129 +3118,6 @@
     "公告"
    ],
    "score": 60.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167436",
-   "title": "协同补给丨协同者「薇塔」开放获取",
-   "summary": "参与至多60次补给必定获得S级协同者「薇塔」。前60次补给中，每参与10次补给均可获得装备补给卡×2，总共可得装备补给卡×12！",
-   "url": "https://www.bh3.com/news/167436",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-24T18:00:00+08:00",
-   "publishedTs": 1795514400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167436/24cb3f151d8a1f851b630c9b99bb8698_7087211811807783167.png",
-   "tags": [
-    "活动"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167433",
-   "title": "游羽欣临丨完成任务获取「孑遗千星」角色卡",
-   "summary": "活动期间，舰长完成活动面板5个任务中的任意4个，即可领取「孑遗千星」角色卡奖励！",
-   "url": "https://www.bh3.com/news/167433",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "角色",
-   "publishedAt": "2026-11-24T18:00:00+08:00",
-   "publishedTs": 1795514400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167433/f988b51dfd70c823a97946d491fc74c6_3385475190543024781.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 56.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167432",
-   "title": "《崩坏3》9.2版本维护通知、新活动预告",
-   "summary": "为了给舰长带来更好的游戏体验，《崩坏3》将在11月26日（周四）进行版本更新维护，维护完成后将更新为9.2版本——「天外孑行」。",
-   "url": "https://www.bh3.com/news/167432",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-24T12:00:00+08:00",
-   "publishedTs": 1795492800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167432/989b0083390c0889226c2dbb5db494e7_7617298271993730695.png",
-   "tags": [
-    "版本更新",
-    "活动福利",
-    "版本PV",
-    "更新维护"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167425",
-   "title": "星愿祈礼 | 限时充值返晋升印章&商城特惠礼包上架",
-   "summary": "累计充值返武器直升券、咚！炽愿吉星/一客逍游晋升印章、根源棱镜、补给卡等奖励！此外，商城特惠礼包限时上架！",
-   "url": "https://www.bh3.com/news/167425",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-23T18:00:00+08:00",
-   "publishedTs": 1795428000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167425/02b2f254ac9f0d5dc0f1ae611bc0a0da_274852045425341930.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167423",
-   "title": "度星终端迭代丨神之键「覆羽终端」主题补给限时开启！",
-   "summary": "「度星终端迭代」主题补给限时开启，「孑遗千星」的推荐搭配：神之键「覆羽终端」与星空的谱乐师圣痕套装「威廉·赫歇尔」获取概率提升！",
-   "url": "https://www.bh3.com/news/167423",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-23T18:00:00+08:00",
-   "publishedTs": 1795428000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167423/917a54899888b7a1c725c5f71bb186e5_1380522511235187653.png",
-   "tags": [
-    "新角色"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167420",
-   "title": "旧日来客丨七日登录领圣痕自选箱、水晶等奖励",
-   "summary": "活动期间，累计登录7日即可领取「星空的谱乐师」圣痕自选箱、水晶等奖励！",
-   "url": "https://www.bh3.com/news/167420",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-23T12:00:00+08:00",
-   "publishedTs": 1795406400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167420/f69496819982a42101ca92eda5fc5cb5_3909037869242540707.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 46.0,
    "headline": false
   },
   {
@@ -4168,26 +3309,6 @@
    "headline": false
   },
   {
-   "id": "bh3-167366",
-   "title": "11月16日外挂使用封禁名单",
-   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
-   "url": "https://www.bh3.com/news/167366",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-16T19:00:00+08:00",
-   "publishedTs": 1794826800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "arknights-6230",
    "title": "[明日方舟]11月16日16:00闪断更新公告",
    "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年11月16日16:00 ~ 16:10期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
@@ -4207,28 +3328,6 @@
     "官方公告"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167335",
-   "title": "「修复吧！漂流画集」活动说明",
-   "summary": "• 完成活动拼图，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167335",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-13T12:00:00+08:00",
-   "publishedTs": 1794542400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167335/fdaa735d6c4e71f566c46424f3c424b3_4983685937397617521.png",
-   "tags": [
-    "活动福利",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 40.0,
    "headline": false
   },
   {
@@ -4318,46 +3417,6 @@
    "headline": false
   },
   {
-   "id": "bh3-167307",
-   "title": "晚秋拾光丨参与活动获取3★圣痕等奖励",
-   "summary": "参与翻牌连线玩法，可获取3★圣痕「定格时光·翩影（上）」等奖励！",
-   "url": "https://www.bh3.com/news/167307",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-10T18:00:00+08:00",
-   "publishedTs": 1794304800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167307/2021511733b2da90da17764d7ef2de34_115007516781641374.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 48.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167302",
-   "title": "3.3版本「商城」上新说明",
-   "summary": "3.3版本下期更新后，「商城」好物上新！",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167302",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-10T12:00:00+08:00",
-   "publishedTs": 1794283200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167302/7a9cf9ed365543b95638ab51f9a94021_40331313022942919.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5755",
    "title": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
    "summary": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
@@ -4398,48 +3457,6 @@
     "新闻"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167289",
-   "title": "「跛脚乌鸦奇踪记」活动说明",
-   "summary": "完成活动委托，即可获得[调律校音器]、[菲林]和各类养成材料奖励。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167289",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-09T14:15:00+08:00",
-   "publishedTs": 1794204900000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167289/6010cecfa4b28c9403260fdf30bab60b_1742252227947351921.png",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "zzz-167288",
-   "title": "3.3版本限时频段（下期）",
-   "summary": "本期代理人与音擎调频活动时间为：2026/11/11 12:00 ~ 2026/12/01 14:59",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167288",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-09T14:00:00+08:00",
-   "publishedTs": 1794204000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167288/195daa7d683becc7c2909d5ea1bfc07c_497511759272039382.png",
-   "tags": [
-    "新角色",
-    "活动福利"
-   ],
-   "score": 40.0,
    "headline": false
   },
   {
@@ -4637,26 +3654,6 @@
    "headline": false
   },
   {
-   "id": "zzz-167256",
-   "title": "《绝区零》对iPhone Duo机型的适配说明",
-   "summary": "《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。",
-   "url": "https://zzz.mihoyo.com/main/news/detail/167256",
-   "sourceId": "zzz",
-   "source": "绝区零官网",
-   "company": "米哈游",
-   "game": "绝区零",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-05T14:00:00+08:00",
-   "publishedTs": 1793858400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167256/ff9c715499aaa9553c4b71b51a235214_1937368197607004807.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "re1999--page-new_98b2ee830881ef1a-html-type-0",
    "title": "2026/11/5 已知問題說明(已修復)",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -4674,46 +3671,6 @@
     "官方公告"
    ],
    "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167237",
-   "title": "装备补给丨琉璃朱燧&泣之哲人",
-   "summary": "「浮生·渡尘之羽」的推荐搭配：神之键「琉璃朱燧」与泣之哲人圣痕套装「赫拉克利特」获取概率提升！",
-   "url": "https://www.bh3.com/news/167237",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-04T18:00:00+08:00",
-   "publishedTs": 1793786400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167237/146282187423954f5818943e8fc034b5_2838670176402869383.png",
-   "tags": [
-    "新角色"
-   ],
-   "score": 36.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167236",
-   "title": "装备补给丨濯海之蕊&谐谑奇锋",
-   "summary": "「死生之律者」的推荐搭配：神之键「濯海之蕊」与谐谑奇锋圣痕套装「阿里斯托芬」获取概率提升！",
-   "url": "https://www.bh3.com/news/167236",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-04T18:00:00+08:00",
-   "publishedTs": 1793786400000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167236/5d9dd4d5d8f1c5801aea64badbff37b6_1289039620880392982.png",
-   "tags": [
-    "新角色"
-   ],
-   "score": 36.0,
    "headline": false
   },
   {
@@ -4761,66 +3718,6 @@
    "headline": false
   },
   {
-   "id": "bh3-167193",
-   "title": "跃升武装丨龙威燎天烈&游戏人生",
-   "summary": "前60次补给中，每参与10次补给均可获得装备补给卡×3，总共可得装备补给卡×18！",
-   "url": "https://www.bh3.com/news/167193",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-03T18:30:00+08:00",
-   "publishedTs": 1793701800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167193/984fad3595f78432a0248f14c0433797_169516928995107550.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 36.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167192",
-   "title": "跃升补给丨逆命魔龙·降临！",
-   "summary": "至多90次补给合计可获得「逆命魔龙·降临！晋升印章」×10，助力「逆命魔龙·降临！」直升SS阶！",
-   "url": "https://www.bh3.com/news/167192",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-03T18:30:00+08:00",
-   "publishedTs": 1793701800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167192/6e44b6644aa610abb66bea4267245290_5863552387475271732.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 36.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167182",
-   "title": "双核协战丨参与活动获取活动勋章、水晶等奖励！",
-   "summary": "「双核协战」活动开启，舰长通过累积特定积分或完成限时任务可获取吼力同心勋章、水晶、根源棱镜、爱因斯坦环磁机等奖励。",
-   "url": "https://www.bh3.com/news/167182",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-03T18:00:00+08:00",
-   "publishedTs": 1793700000000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/167182/e738dc9a871a310d6f81d9bfa5ff5549_5870361346559697014.png",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 48.0,
-   "headline": false
-  },
-  {
    "id": "pgr-5687",
    "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
    "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
@@ -4860,26 +3757,6 @@
     "官方公告"
    ],
    "score": 70.0,
-   "headline": false
-  },
-  {
-   "id": "bh3-167181",
-   "title": "11月2日外挂使用封禁名单",
-   "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
-   "url": "https://www.bh3.com/news/167181",
-   "sourceId": "bh3",
-   "source": "崩坏3官网",
-   "company": "米哈游",
-   "game": "崩坏3",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-02T19:00:00+08:00",
-   "publishedTs": 1793617200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 40.0,
    "headline": false
   },
   {
@@ -4948,26 +3825,6 @@
    "headline": false
   },
   {
-   "id": "planet-167133",
-   "title": "好星友就这么搭，三人成团必得阿奇宝上衣",
-   "summary": "穿搭相配，快乐翻倍！美妙就是有朋友在身旁的每一秒~",
-   "url": "https://planet.mihoyo.com/news/detail/167133",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-10-30T12:00:00+08:00",
-   "publishedTs": 1793332800000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167133/b741fd1ed3baa8e000817ccdbc0f21f0_6842929360050126754.png",
-   "tags": [
-    "活动"
-   ],
-   "score": 48.0,
-   "headline": false
-  },
-  {
    "id": "arknights-1440",
    "title": "[明日方舟]11月01日06:00版本更新停机维护公告",
    "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》新版本预下载现已开启，玩家可提前下载PC端的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，《明日方舟》计划将于2026年11月01日06:00",
@@ -4987,26 +3844,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "planet-167134",
-   "title": "公测定档PV | 《星布谷地》12月4日全球上线！",
-   "summary": "有了约定相见的日子，期待将慢慢延绵成幸福； 等到相聚的时刻，欢笑会点亮所有等待的漫长。 从今天起，属于你的星球静待生长， 理想生活将从手心萌芽—— 在生活的无限可能里，仰望漫天繁星。 *当前游戏仍处于研发打磨阶段，不代表最终游戏品质。…",
-   "url": "https://planet.mihoyo.com/news/detail/167134",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "角色",
-   "publishedAt": "2026-10-30T10:00:00+08:00",
-   "publishedTs": 1793325600000,
-   "image": "",
-   "tags": [
-    "版本PV"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -5776,27 +4613,6 @@
    "headline": false
   },
   {
-   "id": "planet-166102",
-   "title": "「遇见好星友」测试资格传递活动开启（9月20日更新）",
-   "summary": "「遇见好星友」测试资格传递活动开启！",
-   "url": "https://planet.mihoyo.com/news/detail/166102",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-09-19T09:00:00+08:00",
-   "publishedTs": 1789779600000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 52.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5442",
    "title": "《鸣潮》动画短片 | 寻心",
    "summary": "《鸣潮》动画短片 | 寻心",
@@ -5960,107 +4776,6 @@
     "新闻"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165895",
-   "title": "《星布谷地》App Store预订开启",
-   "summary": "亲爱的种星人，《星布谷地》App Store预订现已正式开启🎉",
-   "url": "https://planet.mihoyo.com/news/detail/165895",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-08-27T18:00:00+08:00",
-   "publishedTs": 1787824800000,
-   "image": "",
-   "tags": [
-    "活动"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165907",
-   "title": "创作征集活动开启！来成为种星创想家吧~",
-   "summary": "《星布谷地》全平台创作者征集活动开始啦，带着奇思妙想的创作灵感，一起点亮星球吧~",
-   "url": "https://planet.mihoyo.com/news/detail/165907",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-08-27T11:30:00+08:00",
-   "publishedTs": 1787801400000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165906",
-   "title": "《星布谷地》全球预约里程碑奖励公开",
-   "summary": "亲爱的种星人，《星布谷地》全球预约里程碑活动现已开启！",
-   "url": "https://planet.mihoyo.com/news/detail/165906",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-08-27T10:15:00+08:00",
-   "publishedTs": 1787796900000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165906/9b50d490aee1a2bd5b7930997acce518_4782982577093384112.jpg",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 36.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165894",
-   "title": "定制星海旅行计划，三人组队得测试资格！",
-   "summary": "星海旅行在即，快制定一个出行计划吧！",
-   "url": "https://planet.mihoyo.com/news/detail/165894",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-08-26T11:00:00+08:00",
-   "publishedTs": 1787713200000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165894/274966f7f395289b36dcd88da0534b8b_1701191539401003626.jpg",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 52.0,
-   "headline": false
-  },
-  {
-   "id": "planet-165893",
-   "title": "《星布谷地》连接PV：「连接测试」招募开启，公测定档2026冬季",
-   "summary": "你好呀，长行的旅客，这颗星球等你好久好久。",
-   "url": "https://planet.mihoyo.com/news/detail/165893",
-   "sourceId": "planet",
-   "source": "星布谷地官网",
-   "company": "米哈游",
-   "game": "星布谷地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-08-26T10:00:00+08:00",
-   "publishedTs": 1787709600000,
-   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165893/c3c93935447c41981528f0341acc6886_6776309628685759224.jpg",
-   "tags": [
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 60.0,
    "headline": false
   },
   {
