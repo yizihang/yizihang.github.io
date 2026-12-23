@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-23T13:07:49+08:00",
-  "generatedTs": 1798002469100,
+  "generatedAt": "2026-12-23T13:11:26+08:00",
+  "generatedTs": 1798002686608,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 245,
-  "todayCount": 22,
+  "total": 246,
+  "todayCount": 23,
   "officialCount": 210,
-  "mediaCount": 35,
+  "mediaCount": 36,
   "headlineIds": [
    "starrail-1499",
    "starrail-1525",
@@ -57,7 +57,7 @@
    },
    {
     "name": "行业媒体",
-    "count": 35
+    "count": 36
    }
   ],
   "sources": [
@@ -74,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2081,
+    "tookMs": 1770,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -91,7 +91,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1276,
+    "tookMs": 937,
     "latestAt": "2026-12-23T13:00:00+08:00",
     "error": null
    },
@@ -142,7 +142,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1340,
+    "tookMs": 1352,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 260,
+    "tookMs": 450,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -193,7 +193,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4329,
+    "tookMs": 2553,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -210,7 +210,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1426,
+    "tookMs": 1619,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -227,7 +227,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1621,
+    "tookMs": 2797,
     "latestAt": "2026-12-22T17:00:00+08:00",
     "error": null
    },
@@ -244,7 +244,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2270,
+    "tookMs": 2180,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -261,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1302,
+    "tookMs": 1231,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 656,
+    "tookMs": 511,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -295,7 +295,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4368,
+    "tookMs": 4349,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -312,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1864,
+    "tookMs": 1698,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -329,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1560,
+    "tookMs": 1450,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -346,7 +346,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4124,
+    "tookMs": 5856,
     "latestAt": "2026-12-23T09:40:29+08:00",
     "error": null
    },
@@ -363,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": true,
-    "tookMs": 157,
+    "tookMs": 239,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -375,13 +375,13 @@
     "kind": "media",
     "home": "https://automaton-media.com/en/",
     "color": "#8fd3ff",
-    "count": 9,
-    "fetchedCount": 9,
+    "count": 10,
+    "fetchedCount": 10,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 84,
-    "latestAt": "2026-12-22T17:23:58+08:00",
+    "tookMs": 271,
+    "latestAt": "2026-12-23T13:10:08+08:00",
     "error": null
    },
    {
@@ -397,8 +397,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1172,
-    "latestAt": "2026-12-23T13:07:27+08:00",
+    "tookMs": 1056,
+    "latestAt": "2026-12-23T13:11:04+08:00",
     "error": null
    }
   ],
@@ -416,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +476,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +496,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -516,8 +516,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -536,8 +536,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -556,8 +556,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -576,8 +576,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
@@ -596,13 +596,33 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T13:07:27+08:00",
-   "publishedTs": 1798002447000,
+   "publishedAt": "2026-12-23T13:11:04+08:00",
+   "publishedTs": 1798002664000,
    "image": "",
    "tags": [
     "媒体"
    ],
    "score": 34.0,
+   "headline": false
+  },
+  {
+   "id": "automaton--matching-touhou-project-creator-zun",
+   "title": "Toby Fox says Undertale’s Undyne the Undying battle is the only time he’s succeeded in matching Touhou Project creator ZUN’s music-gameplay harmony",
+   "summary": "Nintendo recently published another installment of their joint interview with game designers ZUN and Toby Fox.",
+   "url": "https://automaton-media.com/en/news/toby-fox-says-undertales-undyne-the-undying-battle-is-the-only-time-hes-succeeded-in-matching-touhou-project-creator-zun/",
+   "sourceId": "automaton",
+   "source": "AUTOMATON WEST",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "角色",
+   "publishedAt": "2026-12-23T13:10:08+08:00",
+   "publishedTs": 1798002608000,
+   "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261222-77198-header.jpg",
+   "tags": [
+    "角色"
+   ],
+   "score": 56.0,
    "headline": false
   },
   {
