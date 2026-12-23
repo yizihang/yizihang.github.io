@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-23T10:58:13+08:00",
-  "generatedTs": 1797994693789,
+  "generatedAt": "2026-12-23T11:01:37+08:00",
+  "generatedTs": 1797994897491,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 293,
-  "todayCount": 21,
-  "officialCount": 257,
+  "total": 306,
+  "todayCount": 20,
+  "officialCount": 270,
   "mediaCount": 36,
   "headlineIds": [
    "starrail-1499",
@@ -21,6 +21,7 @@
    "崩坏学园2",
    "崩坏：星穹铁道",
    "异环",
+   "战双帕弥什",
    "明日方舟",
    "明日方舟：终末地",
    "星布谷地",
@@ -33,11 +34,11 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 138
+    "count": 143
    },
    {
     "name": "库洛游戏",
-    "count": 42
+    "count": 50
    },
    {
     "name": "鹰角网络",
@@ -74,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1785,
+    "tookMs": 1517,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -86,14 +87,14 @@
     "kind": "official",
     "home": "https://sr.mihoyo.com/news",
     "color": "#8c7dff",
-    "count": 7,
-    "fetchedCount": 0,
+    "count": 12,
+    "fetchedCount": 16,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 920,
     "latestAt": "2026-12-23T07:00:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "zzz",
@@ -108,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 5220,
+    "tookMs": 3780,
     "latestAt": "2026-12-21T12:30:00+08:00",
     "error": null
    },
@@ -125,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1845,
+    "tookMs": 3005,
     "latestAt": "2026-12-15T18:00:00+08:00",
     "error": null
    },
@@ -142,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1355,
+    "tookMs": 1295,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 290,
+    "tookMs": 566,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -176,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3599,
+    "tookMs": 4666,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -193,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3681,
+    "tookMs": 2648,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -205,14 +206,14 @@
     "kind": "official",
     "home": "https://pns.kurogames.com/news",
     "color": "#ff8a5b",
-    "count": 0,
-    "fetchedCount": 0,
-    "ok": false,
+    "count": 8,
+    "fetchedCount": 181,
+    "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 22000,
-    "latestAt": "",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "tookMs": 1654,
+    "latestAt": "2026-12-15T18:09:40+08:00",
+    "error": null
    },
    {
     "id": "arknights",
@@ -227,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4121,
+    "tookMs": 6936,
     "latestAt": "2026-12-22T17:00:00+08:00",
     "error": null
    },
@@ -244,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2439,
+    "tookMs": 2660,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -261,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1296,
+    "tookMs": 887,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 805,
+    "tookMs": 624,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -295,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 5125,
+    "tookMs": 3368,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -312,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2062,
+    "tookMs": 1574,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -329,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1542,
+    "tookMs": 1214,
     "latestAt": "2026-12-22T16:00:17+08:00",
     "error": null
    },
@@ -346,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 10377,
+    "tookMs": 4762,
     "latestAt": "2026-12-23T09:40:29+08:00",
     "error": null
    },
@@ -363,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": true,
-    "tookMs": 189,
+    "tookMs": 245,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -380,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 278,
+    "tookMs": 89,
     "latestAt": "2026-12-22T17:23:58+08:00",
     "error": null
    },
@@ -397,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1162,
-    "latestAt": "2026-12-23T10:57:51+08:00",
+    "tookMs": 791,
+    "latestAt": "2026-12-23T11:01:30+08:00",
     "error": null
    }
   ],
@@ -416,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -516,8 +517,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -536,8 +537,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -556,8 +557,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -576,8 +577,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -596,8 +597,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -616,8 +617,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T10:57:51+08:00",
-   "publishedTs": 1797994671000,
+   "publishedAt": "2026-12-23T11:01:30+08:00",
+   "publishedTs": 1797994890000,
    "image": "",
    "tags": [
     "媒体"
@@ -833,7 +834,7 @@
    "tags": [
     "媒体"
    ],
-   "score": 36.0,
+   "score": 28.0,
    "headline": false
   },
   {
@@ -1251,7 +1252,7 @@
     "版本PV",
     "新闻"
    ],
-   "score": 60.0,
+   "score": 53.0,
    "headline": false
   },
   {
@@ -1808,7 +1809,7 @@
     "版本",
     "游戏公告"
    ],
-   "score": 73.0,
+   "score": 68.0,
    "headline": false
   },
   {
@@ -2127,6 +2128,48 @@
     "新角色"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "pgr-5943",
+   "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
+   "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
+   "url": "https://pns.kurogames.com/news/5943",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-15T18:09:40+08:00",
+   "publishedTs": 1797329380000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/izdcermuvou283vl96-1797329441504.png",
+   "tags": [
+    "版本更新",
+    "版本PV"
+   ],
+   "score": 68.0,
+   "headline": false
+  },
+  {
+   "id": "pgr-5939",
+   "title": "《愿你生于明日》版本更新公告",
+   "summary": "《愿你生于明日》版本更新公告",
+   "url": "https://pns.kurogames.com/news/5939",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-15T18:07:54+08:00",
+   "publishedTs": 1797329274000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/o1tnn1keha1cti25ju-1797320632310.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 80.0,
    "headline": false
   },
   {
@@ -2612,6 +2655,48 @@
     "活动福利"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1444",
+   "title": "4.8版本「来自胶卷的旅客」专题展示页现已上线",
+   "summary": "资讯｜4.8版本「来自胶卷的旅客」专题展示页现已上线",
+   "url": "https://sr.mihoyo.com/news/1444",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-11T20:20:00+08:00",
+   "publishedTs": 1796991600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/07/3c188b2c8f30aefdf75b91ff3f3c3280_6104966484427027332.png",
+   "tags": [
+    "版本",
+    "资讯"
+   ],
+   "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1437",
+   "title": "4.8版本商店上新",
+   "summary": "资讯｜4.8版本商店上新",
+   "url": "https://sr.mihoyo.com/news/1437",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-11T19:50:00+08:00",
+   "publishedTs": 1796989800000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/3472221c60187d981e39ed71cc377ad6_5646818548735719464_transformed.png",
+   "tags": [
+    "活动",
+    "资讯"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -4420,6 +4505,29 @@
    "headline": false
   },
   {
+   "id": "starrail-1480",
+   "title": "Fate[UBW] 联动跃迁说明",
+   "summary": "Fate[UBW] 联动跃迁说明",
+   "url": "https://sr.mihoyo.com/news/1480",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-11T07:00:00+08:00",
+   "publishedTs": 1794351600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "官方公告",
+    "公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167307",
    "title": "晚秋拾光丨参与活动获取3★圣痕等奖励",
    "summary": "参与翻牌连线玩法，可获取3★圣痕「定格时光·翩影（上）」等奖励！",
@@ -4923,6 +5031,48 @@
    "headline": false
   },
   {
+   "id": "pgr-5687",
+   "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
+   "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
+   "url": "https://pns.kurogames.com/news/5687",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-03T17:27:52+08:00",
+   "publishedTs": 1793698072000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/eolsyxqhsws8l8vi1w-1793698130000.png",
+   "tags": [
+    "版本更新",
+    "版本PV"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "pgr-5682",
+   "title": "《流光抛诸寰宇》版本更新公告",
+   "summary": "《流光抛诸寰宇》版本更新公告",
+   "url": "https://pns.kurogames.com/news/5682",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-03T17:26:05+08:00",
+   "publishedTs": 1793697965000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/4xjjmc9ni473i18wpq-1793689414144.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 70.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167181",
    "title": "11月2日外挂使用封禁名单",
    "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
@@ -4983,6 +5133,26 @@
     "活动公告"
    ],
    "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1405",
+   "title": "「货币战争•入画奇航」全新赛季来袭！",
+   "summary": "资讯｜「货币战争•入画奇航」全新赛季来袭！",
+   "url": "https://sr.mihoyo.com/news/1405",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-01T12:00:00+08:00",
+   "publishedTs": 1793505600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/7aafdbd21209db4795f1cc2cad3a8bda_949543041806737323_transformed.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
    "headline": false
   },
   {
@@ -5708,6 +5878,27 @@
    "headline": false
   },
   {
+   "id": "pgr-5479",
+   "title": "《战双帕弥什》新版本「远信回响」PV公开",
+   "summary": "《战双帕弥什》新版本「远信回响」PV公开",
+   "url": "https://pns.kurogames.com/news/5479",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-24T09:41:40+08:00",
+   "publishedTs": 1790214100000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790179200000/qzj6jdw7jggryl37fw-1790214202411.png",
+   "tags": [
+    "版本更新",
+    "版本PV"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "wuwa-5477",
    "title": "《鸣潮》3.7版本更新维护预告",
    "summary": "《鸣潮》3.7版本更新维护预告",
@@ -5749,6 +5940,27 @@
     "官方公告"
    ],
    "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "pgr-5467",
+   "title": "《远信回响》版本更新公告",
+   "summary": "《远信回响》版本更新公告",
+   "url": "https://pns.kurogames.com/news/5467",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-22T18:03:43+08:00",
+   "publishedTs": 1790071423000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790006400000/jwv5o8t8cae5cu3brt-1790068680095.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 70.0,
    "headline": false
   },
   {
@@ -5848,6 +6060,26 @@
    "category": "公告",
    "publishedAt": "2026-09-16T00:00:00+08:00",
    "publishedTs": 1789488000000,
+   "image": "",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "pgr-5441",
+   "title": "九游联运渠道停运公告",
+   "summary": "九游联运渠道停运公告",
+   "url": "https://pns.kurogames.com/news/5441",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-09-15T12:29:45+08:00",
+   "publishedTs": 1789446585000,
    "image": "",
    "tags": [
     "官方公告"
@@ -6021,6 +6253,27 @@
    "headline": false
   },
   {
+   "id": "starrail-1411",
+   "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
+   "summary": "跃迁记录统计上线官方小程序",
+   "url": "https://sr.mihoyo.com/news/1411",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-26T14:00:00+08:00",
+   "publishedTs": 1787724000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/08/20/088dcfabd029fa258bd4254b30a48dac_2248210473671325903_transformed.png",
+   "tags": [
+    "新角色",
+    "公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "planet-165894",
    "title": "定制星海旅行计划，三人组队得测试资格！",
    "summary": "星海旅行在即，快制定一个出行计划吧！",
@@ -6164,6 +6417,27 @@
     "新闻"
    ],
    "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "pgr-5306",
+   "title": "《歧海循光》版本更新公告",
+   "summary": "《歧海循光》版本更新公告",
+   "url": "https://pns.kurogames.com/news/5306",
+   "sourceId": "pgr",
+   "source": "战双帕弥什官网",
+   "company": "库洛游戏",
+   "game": "战双帕弥什",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-17T19:16:02+08:00",
+   "publishedTs": 1786965362000,
+   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1786896000000/v29f3sxshwusl1iptz-1786949746351.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 70.0,
    "headline": false
   },
   {
