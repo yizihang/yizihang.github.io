@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-23T14:42:14+08:00",
-  "generatedTs": 1798008134447,
+  "generatedAt": "2026-12-23T14:45:52+08:00",
+  "generatedTs": 1798008352270,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 201,
-  "todayCount": 23,
-  "officialCount": 165,
-  "mediaCount": 36,
+  "total": 228,
+  "todayCount": 22,
+  "officialCount": 193,
+  "mediaCount": 35,
   "headlineIds": [
    "starrail-1499",
    "starrail-1525",
@@ -37,11 +37,11 @@
    },
    {
     "name": "库洛游戏",
-    "count": 13
+    "count": 50
    },
    {
     "name": "鹰角网络",
-    "count": 39
+    "count": 30
    },
    {
     "name": "深蓝互动",
@@ -57,7 +57,7 @@
    },
    {
     "name": "行业媒体",
-    "count": 36
+    "count": 35
    }
   ],
   "sources": [
@@ -74,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4837,
+    "tookMs": 1710,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -91,7 +91,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1135,
+    "tookMs": 1142,
     "latestAt": "2026-12-23T13:00:00+08:00",
     "error": null
    },
@@ -142,7 +142,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1469,
+    "tookMs": 1068,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 355,
+    "tookMs": 676,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -188,14 +188,14 @@
     "kind": "official",
     "home": "https://mc.kurogames.com/main/news",
     "color": "#42d6c8",
-    "count": 5,
-    "fetchedCount": 0,
+    "count": 42,
+    "fetchedCount": 206,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 3378,
     "latestAt": "2026-12-22T16:59:09+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "pgr",
@@ -210,7 +210,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3014,
+    "tookMs": 1230,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -227,7 +227,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1806,
+    "tookMs": 3029,
     "latestAt": "2026-12-22T17:00:00+08:00",
     "error": null
    },
@@ -239,14 +239,14 @@
     "kind": "official",
     "home": "https://endfield.hypergryph.com/news",
     "color": "#ffd84d",
-    "count": 10,
-    "fetchedCount": 10,
+    "count": 1,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 14873,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-22T12:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "re1999",
@@ -261,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1092,
+    "tookMs": 849,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1252,
+    "tookMs": 304,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -312,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1843,
+    "tookMs": 1489,
     "latestAt": "2026-12-20T00:00:00+08:00",
     "error": null
    },
@@ -329,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1334,
+    "tookMs": 1020,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -346,7 +346,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4389,
+    "tookMs": 6335,
     "latestAt": "2026-12-23T09:40:29+08:00",
     "error": null
    },
@@ -363,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": true,
-    "tookMs": 195,
+    "tookMs": 227,
     "latestAt": "2026-12-18T13:50:43+08:00",
     "error": null
    },
@@ -380,7 +380,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 274,
+    "tookMs": 210,
     "latestAt": "2026-12-23T13:10:08+08:00",
     "error": null
    },
@@ -392,13 +392,13 @@
     "kind": "media",
     "home": "https://www.4gamer.net/",
     "color": "#b6e34b",
-    "count": 11,
-    "fetchedCount": 11,
+    "count": 10,
+    "fetchedCount": 10,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1125,
-    "latestAt": "2026-12-23T14:41:52+08:00",
+    "tookMs": 863,
+    "latestAt": "2026-12-23T14:45:30+08:00",
     "error": null
    }
   ],
@@ -416,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +476,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +496,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -516,8 +516,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -536,8 +536,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -556,8 +556,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -576,8 +576,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -596,28 +596,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
-   "image": "",
-   "tags": [
-    "媒体"
-   ],
-   "score": 34.0,
-   "headline": false
-  },
-  {
-   "id": "4gamer-er-net-games-238-G023885-20261221010",
-   "title": "「グランブルーファンタジー」，本日14：00にサービス再開予定。約2週間のメンテナンスに対するお詫びと補てんで宝晶石計1万4700個などを用意",
-   "summary": "Cygamesは本日，緊急メンテナンスが続いている「グランブルーファンタジー」のサービスを14：00に再開する予定だと改めて告知した。長期にわたるメンテナンスに対するお詫びと補てんの内容も明らかになり，計1万4700個の宝晶石やヒヒイロカネなどが用意される。",
-   "url": "https://www.4gamer.net/games/238/G023885/20261221010/",
-   "sourceId": "4gamer",
-   "source": "4Gamer",
-   "company": "行业媒体",
-   "game": "行业",
-   "kind": "media",
-   "category": "媒体",
-   "publishedAt": "2026-12-23T14:41:52+08:00",
-   "publishedTs": 1798008112000,
+   "publishedAt": "2026-12-23T14:45:30+08:00",
+   "publishedTs": 1798008330000,
    "image": "",
    "tags": [
     "媒体"
@@ -2149,46 +2129,6 @@
    "headline": false
   },
   {
-   "id": "endfield-9322",
-   "title": "2027终末回响-镌宇留声 第二轮售票现已开启",
-   "summary": "【2027终末回响-镌宇留声】 第二轮售票现已开启更多详情",
-   "url": "https://endfield.hypergryph.com/news/9322",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-15T19:00:00+08:00",
-   "publishedTs": 1797332400000,
-   "image": "https://web.hycdn.cn/upload/image/20261214/7c6356581901a6bd6c2711a21481e39b.png",
-   "tags": [
-    "活动"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-7200",
-   "title": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
-   "summary": "亲爱的管理员：「绯红瑰宝」重构寻访1开放期间，6星干员【洛茜】获取概率提升！「赤獠申领」重构申领1开放期间，6星武器【狼之绯（单手剑）】获取概率提升！▼//开放时间2026/12/16 12:00（服",
-   "url": "https://endfield.hypergryph.com/news/7200",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-15T18:30:00+08:00",
-   "publishedTs": 1797330600000,
-   "image": "https://web.hycdn.cn/upload/image/20261212/99c55f1a468e645d0a686dffe32b762e.jpg",
-   "tags": [
-    "新角色"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "pgr-5943",
    "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
    "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
@@ -2228,6 +2168,50 @@
     "官方公告"
    ],
    "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5867",
+   "title": "关于《鸣潮》iOS、Mac平台的最低支持系统版本的调整公告",
+   "summary": "亲爱的漂泊",
+   "url": "https://mc.kurogames.com/main/news/detail/5867",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-15T12:00:00+08:00",
+   "publishedTs": 1797307200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5929",
+   "title": "《鸣潮》4.0版本更新维护预告",
+   "summary": "《鸣潮》4.0版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5929",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-15T10:00:00+08:00",
+   "publishedTs": 1797300000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 72.0,
    "headline": false
   },
   {
@@ -2628,26 +2612,6 @@
     "活动福利",
     "版本PV",
     "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-3899",
-   "title": "感恩答谢 | 致管理员的谢礼",
-   "summary": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》近期在全球范围内获得了多项荣誉奖项：·【PlayStation® Partner Awards 2026 PARTNER AWAR",
-   "url": "https://endfield.hypergryph.com/news/3899",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-11T11:03:00+08:00",
-   "publishedTs": 1796958180000,
-   "image": "https://web.hycdn.cn/upload/image/20261211/4af26fbd8a3601d832a70f7c0573b72f.jpg",
-   "tags": [
-    "公告"
    ],
    "score": 50.0,
    "headline": false
@@ -3111,112 +3075,6 @@
    "headline": false
   },
   {
-   "id": "endfield-3890",
-   "title": "「穿越甚大蘑境与你相逢」版本创作征集活动进行中",
-   "summary": "管理员，《明日方舟：终末地》「穿越甚大蘑境与你相逢」版本创作征集活动正在哔哩哔哩、抖音、小红书、微博、微信游戏圈、TapTap等多个社区平台进行中。按对应要求进行内容创作与分享，即可参与奖金瓜分、创作",
-   "url": "https://endfield.hypergryph.com/news/3890",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-26T13:00:00+08:00",
-   "publishedTs": 1795669200000,
-   "image": "https://web.hycdn.cn/upload/image/20261125/7750658a37b704ad947546709eb427fc.jpg",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-5979",
-   "title": "「穿越甚大蘑境与你相逢」版本更新说明",
-   "summary": "终于……终于……一切的相逢在穿越“蘑境”之后。亲爱的管理员：欢迎来到全新版本「穿越甚大蘑境与你相逢」！▼//更新维护及补偿说明■ 更新维护时间2026/11/25 06:00 - 2026/11/25",
-   "url": "https://endfield.hypergryph.com/news/5979",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-25T09:00:00+08:00",
-   "publishedTs": 1795568400000,
-   "image": "https://web.hycdn.cn/upload/image/20261124/818bac8b584d3949f589963dba7b635b.jpg",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-7201",
-   "title": "「致每一个飘游之愿」重构寻访1与「飘行申领」重构申领1开放",
-   "summary": "亲爱的管理员：「致每一个飘游之愿」重构寻访1开放期间，6星干员【洁尔佩塔】获取概率提升！「飘行申领」重构申领1开放期间，6星武器【使命必达（施术单元）】获取概率提升！▼//开放时间「穿越甚大蘑境与你相",
-   "url": "https://endfield.hypergryph.com/news/7201",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-24T13:00:00+08:00",
-   "publishedTs": 1795496400000,
-   "image": "https://web.hycdn.cn/upload/image/20261123/b869cef4f3221001cb2d2f922a2c684b.jpg",
-   "tags": [
-    "新角色"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-6083",
-   "title": "「恣游申领」限时特卖说明",
-   "summary": "亲爱的管理员：「恣游申领」开放期间，6星武器【甜美交易（长柄武器）】获取概率提升！▼//「恣游申领」· 开放时间：「穿越甚大蘑境与你相逢」版本更新后开启，于3次「特许寻访」后结束（从「锻砧、行囊与蜜糖",
-   "url": "https://endfield.hypergryph.com/news/6083",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-24T12:30:00+08:00",
-   "publishedTs": 1795494600000,
-   "image": "https://web.hycdn.cn/upload/image/20261120/f0c44d447ed43eee3d065ee0db6e44f7.jpg",
-   "tags": [
-    "版本更新",
-    "新角色",
-    "官方公告"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-8535",
-   "title": "「锻砧、行囊与蜜糖」特许寻访说明",
-   "summary": "亲爱的管理员：「锻砧、行囊与蜜糖」特许寻访开放期间，6星干员【小刻】获取概率提升！「漫野探奇」限时签到活动同步开放，累计签到可获得【漫野探奇寻访凭证】×5等奖励，还可在【集成配额交易】中进行【漫野探奇",
-   "url": "https://endfield.hypergryph.com/news/8535",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-24T12:00:00+08:00",
-   "publishedTs": 1795492800000,
-   "image": "https://web.hycdn.cn/upload/image/20261120/9adde3baf95bc9e82356706673ae2091.jpg",
-   "tags": [
-    "新角色",
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
    "id": "bh2-20104767",
    "title": "辉红疗愈",
    "summary": "《崩坏学园2》官方活动介绍｜辉红疗愈",
@@ -3235,26 +3093,6 @@
     "活动介绍"
    ],
    "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "endfield-1157",
-   "title": "「穿越甚大蘑境与你相逢」版本研发通讯",
-   "summary": "亲爱的管理员：这里是《明日方舟：终末地》项目组。用晦而明，万物将新。《明日方舟：终末地》新版本「穿越甚大蘑境与你相逢」将于2026年11月25日开启。通过本期研发通讯，我们将为管理员介绍即将在此版本中",
-   "url": "https://endfield.hypergryph.com/news/1157",
-   "sourceId": "endfield",
-   "source": "终末地官网",
-   "company": "鹰角网络",
-   "game": "明日方舟：终末地",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-22T10:30:00+08:00",
-   "publishedTs": 1795314600000,
-   "image": "https://web.hycdn.cn/upload/image/20261118/74ed11de2eef2c66113bc72a8bcd7311.jpg",
-   "tags": [
-    "版本更新"
-   ],
-   "score": 36.0,
    "headline": false
   },
   {
@@ -3448,6 +3286,48 @@
    "headline": false
   },
   {
+   "id": "wuwa-5794",
+   "title": "《鸣潮》3.8版本「旧梦凋零的百合」全平台活动开启！",
+   "summary": "参与活",
+   "url": "https://mc.kurogames.com/main/news/detail/5794",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-12T15:37:05+08:00",
+   "publishedTs": 1794469025000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5779",
+   "title": "「旧梦凋零的百合」3.8版本内容说明",
+   "summary": "「旧梦凋零的百合」3.8版本内容说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5779",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-12T10:00:00+08:00",
+   "publishedTs": 1794448800000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "starrail-1480",
    "title": "Fate[UBW] 联动跃迁说明",
    "summary": "Fate[UBW] 联动跃迁说明",
@@ -3468,6 +3348,49 @@
     "公告"
    ],
    "score": 52.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5755",
+   "title": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
+   "summary": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
+   "url": "https://mc.kurogames.com/main/news/detail/5755",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-10T11:00:00+08:00",
+   "publishedTs": 1794279600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5748",
+   "title": "《鸣潮》版本资讯 | 3.8版本「旧梦凋零的百合」11月12日即将更新",
+   "summary": "《鸣潮》版本资讯 | 3.8版本「旧梦凋零的百合」11月12日即将更新",
+   "url": "https://mc.kurogames.com/main/news/detail/5748",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-09T18:30:00+08:00",
+   "publishedTs": 1794220200000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "新闻"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -3534,6 +3457,27 @@
    "headline": false
   },
   {
+   "id": "wuwa-5733",
+   "title": "《鸣潮》共鸣者战斗演示 | 莉莉",
+   "summary": "《鸣潮》共鸣者战斗演示 | 莉莉",
+   "url": "https://mc.kurogames.com/main/news/detail/5733",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-08T11:00:00+08:00",
+   "publishedTs": 1794106800000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "arknights-4915",
    "title": "[明日方舟]11月08日16:00服务器停机维护公告",
    "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》计划将于2026年11月08日16:00 ~ 17:00开启服务器停机维护。维护期间玩家将无法登录游戏，为了确保您的账号数据正常，请在维护前提前结束关卡，",
@@ -3552,6 +3496,72 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5723",
+   "title": "《鸣潮》3.8版本更新维护预告",
+   "summary": "《鸣潮》3.8版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5723",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-07T16:00:00+08:00",
+   "publishedTs": 1794038400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5699",
+   "title": "《鸣潮》服饰PV | 月沉霜",
+   "summary": "《鸣潮》服饰PV | 月沉霜",
+   "url": "https://mc.kurogames.com/main/news/detail/5699",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-07T11:00:00+08:00",
+   "publishedTs": 1794020400000,
+   "image": "",
+   "tags": [
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5715",
+   "title": "《鸣潮》3.8版本PV | 旧梦凋零的百合",
+   "summary": "《鸣潮》3.8版本PV | 旧梦凋零的百合",
+   "url": "https://mc.kurogames.com/main/news/detail/5715",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-06T19:45:00+08:00",
+   "publishedTs": 1793965500000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 62.0,
    "headline": false
   },
   {
@@ -3895,6 +3905,28 @@
    "headline": false
   },
   {
+   "id": "wuwa-5655",
+   "title": "《鸣潮》共鸣者「锁暝」PV | 契阔",
+   "summary": "《鸣潮》共鸣者「锁暝」PV | 契阔",
+   "url": "https://mc.kurogames.com/main/news/detail/5655",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-10-20T11:00:00+08:00",
+   "publishedTs": 1792465200000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104534",
    "title": "镇罪化蝶",
    "summary": "《崩坏学园2》官方祈愿信息｜镇罪化蝶",
@@ -3913,6 +3945,27 @@
     "祈愿信息"
    ],
    "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5650",
+   "title": "《鸣潮》共鸣者战斗演示 | 锁暝",
+   "summary": "《鸣潮》共鸣者战斗演示 | 锁暝",
+   "url": "https://mc.kurogames.com/main/news/detail/5650",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-10-18T11:00:00+08:00",
+   "publishedTs": 1792292400000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
    "headline": false
   },
   {
@@ -4130,6 +4183,154 @@
    "headline": false
   },
   {
+   "id": "wuwa-5563",
+   "title": "《鸣潮》鸿蒙版正式上线说明",
+   "summary": "《鸣潮》鸿蒙版正式上线说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5563",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-10-02T13:00:00+08:00",
+   "publishedTs": 1790917200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 44.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5594",
+   "title": "《鸣潮》3.7版本「镜锁妄世，心照红尘」全平台活动开启！",
+   "summary": "参与活",
+   "url": "https://mc.kurogames.com/main/news/detail/5594",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-30T17:00:00+08:00",
+   "publishedTs": 1790758800000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5569",
+   "title": "「镜锁妄世，心照红尘」3.7版本内容说明",
+   "summary": "「镜锁妄世，心照红尘」3.7版本内容说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5569",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-30T10:00:00+08:00",
+   "publishedTs": 1790733600000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5478",
+   "title": "关于客户端资源分级功能的相关说明",
+   "summary": "关于客户端资源分级功能的相关说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5478",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-09-30T10:00:00+08:00",
+   "publishedTs": 1790733600000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5531",
+   "title": "《鸣潮》版本资讯 | 3.7版本「镜锁妄世，心照红尘」9月30日即将更新",
+   "summary": "《鸣潮》版本资讯 | 3.7版本「镜锁妄世，心照红尘」9月30日即将更新",
+   "url": "https://mc.kurogames.com/main/news/detail/5531",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-28T18:00:00+08:00",
+   "publishedTs": 1790589600000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "新闻"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5522",
+   "title": "《鸣潮》共鸣者「心」PV | 梦阑珊",
+   "summary": "《鸣潮》共鸣者「心」PV | 梦阑珊",
+   "url": "https://mc.kurogames.com/main/news/detail/5522",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-28T11:00:00+08:00",
+   "publishedTs": 1790564400000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5517",
+   "title": "《鸣潮》共鸣者战斗演示 | 心",
+   "summary": "《鸣潮》共鸣者战斗演示 | 心",
+   "url": "https://mc.kurogames.com/main/news/detail/5517",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-26T11:00:00+08:00",
+   "publishedTs": 1790391600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "arknights-7366",
    "title": "《明日方舟》制作组通讯#69期",
    "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，「逐影集趣」限时活动已经开启，欢迎大家体验，同时也再次感谢大家对于此前SideStory「月行水上」的喜爱与",
@@ -4213,6 +4414,29 @@
    "headline": false
   },
   {
+   "id": "wuwa-5477",
+   "title": "《鸣潮》3.7版本更新维护预告",
+   "summary": "《鸣潮》3.7版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5477",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-23T11:00:00+08:00",
+   "publishedTs": 1790132400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_9f8624c65c05585e-html-type-0",
    "title": "3.8「世紀末尺度」版本更新維護公告",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -4272,6 +4496,49 @@
     "资讯"
    ],
    "score": 28.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5457",
+   "title": "《鸣潮》3.7版本PV | 镜锁妄世，心照红尘",
+   "summary": "《鸣潮》3.7版本PV | 镜锁妄世，心照红尘",
+   "url": "https://mc.kurogames.com/main/news/detail/5457",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-19T20:15:00+08:00",
+   "publishedTs": 1789820100000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5442",
+   "title": "《鸣潮》动画短片 | 寻心",
+   "summary": "《鸣潮》动画短片 | 寻心",
+   "url": "https://mc.kurogames.com/main/news/detail/5442",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-16T11:00:00+08:00",
+   "publishedTs": 1789527600000,
+   "image": "",
+   "tags": [
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
    "headline": false
   },
   {
@@ -4377,6 +4644,49 @@
    "headline": false
   },
   {
+   "id": "wuwa-5422",
+   "title": "《鸣潮》共鸣者「景燃」PV | “问神”",
+   "summary": "《鸣潮》共鸣者「景燃」PV | “问神”",
+   "url": "https://mc.kurogames.com/main/news/detail/5422",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-08T11:00:00+08:00",
+   "publishedTs": 1788836400000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5406",
+   "title": "《鸣潮》共鸣者战斗演示 | 景燃",
+   "summary": "《鸣潮》共鸣者战斗演示 | 景燃",
+   "url": "https://mc.kurogames.com/main/news/detail/5406",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-06T11:00:00+08:00",
+   "publishedTs": 1788663600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "starrail-1411",
    "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
    "summary": "跃迁记录统计上线官方小程序",
@@ -4418,6 +4728,91 @@
    "headline": false
   },
   {
+   "id": "wuwa-5363",
+   "title": "《鸣潮》3.6版本「蜃云灯影，凡尘剑心」全平台活动开启！",
+   "summary": "参与活",
+   "url": "https://mc.kurogames.com/main/news/detail/5363",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-20T15:31:12+08:00",
+   "publishedTs": 1787211072000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5354",
+   "title": "「蜃云灯影，凡尘剑心」3.6版本内容说明",
+   "summary": "「蜃云灯影，凡尘剑心」3.6版本内容说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5354",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-20T10:00:00+08:00",
+   "publishedTs": 1787191200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5324",
+   "title": "《鸣潮》版本资讯 | 3.6版本「蜃云灯影，凡尘剑心」",
+   "summary": "《鸣潮》版本资讯 | 3.6版本「蜃云灯影，凡尘剑心」",
+   "url": "https://mc.kurogames.com/main/news/detail/5324",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-18T16:00:00+08:00",
+   "publishedTs": 1787040000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5320",
+   "title": "《鸣潮》共鸣者「清宵」PV | 修行",
+   "summary": "《鸣潮》共鸣者「清宵」PV | 修行",
+   "url": "https://mc.kurogames.com/main/news/detail/5320",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-08-18T11:00:00+08:00",
+   "publishedTs": 1787022000000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "pgr-5306",
    "title": "《歧海循光》版本更新公告",
    "summary": "《歧海循光》版本更新公告",
@@ -4436,6 +4831,113 @@
     "官方公告"
    ],
    "score": 70.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5302",
+   "title": "《鸣潮》共鸣者战斗演示 | 清宵",
+   "summary": "《鸣潮》共鸣者战斗演示 | 清宵",
+   "url": "https://mc.kurogames.com/main/news/detail/5302",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-08-17T11:00:00+08:00",
+   "publishedTs": 1786935600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5284",
+   "title": "关于《鸣潮》卓易通平台调整的相关说明",
+   "summary": "关于《鸣潮》卓易通平台调整的相关说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5284",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-13T12:30:00+08:00",
+   "publishedTs": 1786595400000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5282",
+   "title": "《鸣潮》3.6版本更新维护预告",
+   "summary": "《鸣潮》3.6版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5282",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-13T11:00:00+08:00",
+   "publishedTs": 1786590000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5276",
+   "title": "关于开展“清朗·未成年人网络保护”专项行动的公告",
+   "summary": "为营造风清�",
+   "url": "https://mc.kurogames.com/main/news/detail/5276",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-12T20:07:53+08:00",
+   "publishedTs": 1786536473000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5275",
+   "title": "鸣潮 x 月薪喵「共鸣日常」表情包现已上架！^喵⩊喵^",
+   "summary": "鸣潮 x 月薪喵「共鸣日常」表情包现已上架！^喵⩊喵^",
+   "url": "https://mc.kurogames.com/main/news/detail/5275",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-08-12T19:06:02+08:00",
+   "publishedTs": 1786532762000,
+   "image": "",
+   "tags": [
+    "资讯",
+    "新闻"
+   ],
+   "score": 28.0,
    "headline": false
   },
   {
@@ -4589,6 +5091,28 @@
    "headline": false
   },
   {
+   "id": "wuwa-5270",
+   "title": "《鸣潮》3.6版本PV | 蜃云灯影，凡尘剑心",
+   "summary": "《鸣潮》3.6版本PV | 蜃云灯影，凡尘剑心",
+   "url": "https://mc.kurogames.com/main/news/detail/5270",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-07T16:38:42+08:00",
+   "publishedTs": 1786091922000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_fd94968b2cc0c14f-html-type-0",
    "title": "3週年特別版本·3.7「他者的悲哀」版本活動一覽",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -4606,6 +5130,70 @@
     "官方公告"
    ],
    "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5269",
+   "title": "《鸣潮》3.5版本近期活动汇总",
+   "summary": "《鸣潮》3.5",
+   "url": "https://mc.kurogames.com/main/news/detail/5269",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-07-28T16:02:11+08:00",
+   "publishedTs": 1785225731000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5268",
+   "title": "《鸣潮》共鸣者「穗穗」PV | 重明",
+   "summary": "《鸣潮》共鸣者「穗穗」PV | 重明",
+   "url": "https://mc.kurogames.com/main/news/detail/5268",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-07-28T15:53:16+08:00",
+   "publishedTs": 1785225196000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5267",
+   "title": "《鸣潮》共鸣者战斗演示 | 穗穗",
+   "summary": "《鸣潮》共鸣者战斗演示 | 穗穗",
+   "url": "https://mc.kurogames.com/main/news/detail/5267",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-07-26T15:51:27+08:00",
+   "publishedTs": 1785052287000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
    "headline": false
   }
  ]
