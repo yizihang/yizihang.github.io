@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-24T09:49:16+08:00",
-  "generatedTs": 1798076956526,
+  "generatedAt": "2026-12-24T09:52:57+08:00",
+  "generatedTs": 1798077177012,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 231,
-  "todayCount": 27,
-  "officialCount": 195,
-  "mediaCount": 36,
+  "total": 296,
+  "todayCount": 28,
+  "officialCount": 259,
+  "mediaCount": 37,
   "headlineIds": [
    "starrail-1499",
    "starrail-1525",
@@ -21,9 +21,9 @@
    "崩坏学园2",
    "崩坏：星穹铁道",
    "异环",
-   "战双帕弥什",
    "明日方舟",
    "明日方舟：终末地",
+   "星布谷地",
    "未定事件簿",
    "绝区零",
    "重返未来：1999",
@@ -33,11 +33,11 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 105
+    "count": 141
    },
    {
     "name": "库洛游戏",
-    "count": 13
+    "count": 41
    },
    {
     "name": "鹰角网络",
@@ -57,7 +57,7 @@
    },
    {
     "name": "行业媒体",
-    "count": 36
+    "count": 37
    }
   ],
   "sources": [
@@ -74,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1631,
+    "tookMs": 1256,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -86,14 +86,14 @@
     "kind": "official",
     "home": "https://sr.mihoyo.com/news",
     "color": "#8c7dff",
-    "count": 15,
-    "fetchedCount": 19,
+    "count": 10,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 1074,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-23T13:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "zzz",
@@ -103,14 +103,14 @@
     "kind": "official",
     "home": "https://zzz.mihoyo.com/main/news",
     "color": "#d7ff3f",
-    "count": 5,
-    "fetchedCount": 0,
+    "count": 26,
+    "fetchedCount": 40,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 3641,
     "latestAt": "2026-12-23T12:15:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "bh3",
@@ -125,7 +125,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1454,
+    "tookMs": 1398,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -142,7 +142,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1188,
+    "tookMs": 1069,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 637,
+    "tookMs": 510,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -171,14 +171,14 @@
     "kind": "official",
     "home": "https://planet.mihoyo.com/news",
     "color": "#9be37d",
-    "count": 0,
-    "fetchedCount": 0,
-    "ok": false,
+    "count": 20,
+    "fetchedCount": 21,
+    "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 22000,
-    "latestAt": "",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "tookMs": 2421,
+    "latestAt": "2026-12-16T19:00:00+08:00",
+    "error": null
    },
    {
     "id": "wuwa",
@@ -188,14 +188,14 @@
     "kind": "official",
     "home": "https://mc.kurogames.com/main/news",
     "color": "#42d6c8",
-    "count": 5,
-    "fetchedCount": 0,
+    "count": 41,
+    "fetchedCount": 206,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 2525,
     "latestAt": "2026-12-22T16:59:09+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "pgr",
@@ -205,14 +205,14 @@
     "kind": "official",
     "home": "https://pns.kurogames.com/news",
     "color": "#ff8a5b",
-    "count": 8,
-    "fetchedCount": 181,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2294,
-    "latestAt": "2026-12-15T18:09:40+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "arknights",
@@ -227,7 +227,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2569,
+    "tookMs": 1988,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -244,7 +244,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2833,
+    "tookMs": 7315,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -261,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 907,
+    "tookMs": 1050,
     "latestAt": "2026-12-16T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 136,
+    "tookMs": 426,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -295,7 +295,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4145,
+    "tookMs": 2846,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -312,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4243,
+    "tookMs": 1641,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -329,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1192,
+    "tookMs": 856,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -341,13 +341,13 @@
     "kind": "media",
     "home": "http://www.gamelook.com.cn/",
     "color": "#ff7a59",
-    "count": 11,
-    "fetchedCount": 11,
+    "count": 12,
+    "fetchedCount": 12,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 11125,
-    "latestAt": "2026-12-24T09:48:27+08:00",
+    "tookMs": 5222,
+    "latestAt": "2026-12-24T09:52:15+08:00",
     "error": null
    },
    {
@@ -363,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 255,
+    "tookMs": 249,
     "latestAt": "2026-12-24T08:14:33+08:00",
     "error": null
    },
@@ -380,7 +380,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 234,
+    "tookMs": 197,
     "latestAt": "2026-12-23T16:13:08+08:00",
     "error": null
    },
@@ -397,8 +397,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 952,
-    "latestAt": "2026-12-24T09:48:54+08:00",
+    "tookMs": 910,
+    "latestAt": "2026-12-24T09:52:34+08:00",
     "error": null
    }
   ],
@@ -416,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +476,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +496,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -516,8 +516,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -536,8 +536,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -556,8 +556,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -576,8 +576,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -596,8 +596,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
@@ -616,13 +616,33 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T09:48:54+08:00",
-   "publishedTs": 1798076934000,
+   "publishedAt": "2026-12-24T09:52:34+08:00",
+   "publishedTs": 1798077154000,
    "image": "",
    "tags": [
     "媒体"
    ],
    "score": 34.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-609412",
+   "title": "鹰角开拓芯投资总监：每年看上千项目，AI时代“厉害的人会更厉害”！",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/随着游戏出海以及游戏内容精品化成为趋势，游戏的文化价值开始成为国内游戏行业讨论得越来越的话题。在今年游戏产业年会的“科技驱动游戏文化创新表达”论坛上，多位负责游戏发行、投资的从业者，进行了名为“游戏文化创新的机遇、边界与价值判断”的圆桌论坛。…",
+   "url": "http://www.gamelook.com.cn/2026/12/609412/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-24T09:52:15+08:00",
+   "publishedTs": 1798077135000,
+   "image": "https://img.gamelook.com.cn/2026/12/YJ1-1.jpg",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 42.0,
    "headline": false
   },
   {
@@ -1961,6 +1981,26 @@
    "headline": false
   },
   {
+   "id": "planet-168409",
+   "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
+   "summary": "关于近期外挂违规行为的处理公示（12月16日更新）",
+   "url": "https://planet.mihoyo.com/news/detail/168409",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-16T19:00:00+08:00",
+   "publishedTs": 1797418800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168409/8775222ff1446f506c672af29e466bd1_1817954401181029932.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "genshin-22044",
    "title": "「详寻殊异之理」活动：差异校对挑战",
    "summary": "「详寻殊异之理」",
@@ -2321,48 +2361,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5943",
-   "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "url": "https://pns.kurogames.com/news/5943",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:09:40+08:00",
-   "publishedTs": 1797329380000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/izdcermuvou283vl96-1797329441504.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5939",
-   "title": "《愿你生于明日》版本更新公告",
-   "summary": "《愿你生于明日》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5939",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:07:54+08:00",
-   "publishedTs": 1797329274000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/o1tnn1keha1cti25ju-1797320632310.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
    "id": "bh3-168364",
    "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
    "summary": "「一槌定暴富！」活动开启，舰长需要根据情报判断藏品价值，以尽可能低的报价竞得藏品，赚取收益。完成活动任务可获取水晶、根源棱镜等奖励！",
@@ -2380,6 +2378,70 @@
     "活动福利"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-168357",
+   "title": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台",
+   "summary": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168357",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-15T12:30:00+08:00",
+   "publishedTs": 1797309000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168357/53fc01d91e4ba505783435313866fbaa_5881610358336285379.png",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5867",
+   "title": "关于《鸣潮》iOS、Mac平台的最低支持系统版本的调整公告",
+   "summary": "亲爱的漂泊",
+   "url": "https://mc.kurogames.com/main/news/detail/5867",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-15T12:00:00+08:00",
+   "publishedTs": 1797307200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5929",
+   "title": "《鸣潮》4.0版本更新维护预告",
+   "summary": "《鸣潮》4.0版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5929",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-15T10:00:00+08:00",
+   "publishedTs": 1797300000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 72.0,
    "headline": false
   },
   {
@@ -2743,6 +2805,27 @@
    "headline": false
   },
   {
+   "id": "zzz-168330",
+   "title": "「心意不可思议！」活动说明",
+   "summary": "查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168330",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-14T12:00:00+08:00",
+   "publishedTs": 1797220800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168330/ffc059654de1356e6e756c230c516d3b_8030477752001820361.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1323233-html",
    "title": "「寻龙逐英」斗技赛年S2赛季12月21日开启",
    "summary": "赛季新启，群英荟萃。「寻龙逐英」斗技赛年S2赛季即将开启，赛程信息及活动情报奉上！",
@@ -2763,43 +2846,21 @@
    "headline": false
   },
   {
-   "id": "starrail-1444",
-   "title": "4.8版本「来自胶卷的旅客」专题展示页现已上线",
-   "summary": "资讯｜4.8版本「来自胶卷的旅客」专题展示页现已上线",
-   "url": "https://sr.mihoyo.com/news/1444",
-   "sourceId": "starrail",
-   "source": "星穹铁道官网",
+   "id": "planet-168314",
+   "title": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
+   "summary": "《星布谷地》同人周边运行指引（大陆地区）V1.0",
+   "url": "https://planet.mihoyo.com/news/detail/168314",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
    "company": "米哈游",
-   "game": "崩坏：星穹铁道",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-11T20:20:00+08:00",
-   "publishedTs": 1796991600000,
-   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/07/3c188b2c8f30aefdf75b91ff3f3c3280_6104966484427027332.png",
-   "tags": [
-    "版本",
-    "资讯"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
-   "id": "starrail-1437",
-   "title": "4.8版本商店上新",
-   "summary": "资讯｜4.8版本商店上新",
-   "url": "https://sr.mihoyo.com/news/1437",
-   "sourceId": "starrail",
-   "source": "星穹铁道官网",
-   "company": "米哈游",
-   "game": "崩坏：星穹铁道",
+   "game": "星布谷地",
    "kind": "official",
    "category": "活动",
-   "publishedAt": "2026-12-11T19:50:00+08:00",
-   "publishedTs": 1796989800000,
-   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/3472221c60187d981e39ed71cc377ad6_5646818548735719464_transformed.png",
+   "publishedAt": "2026-12-11T18:00:00+08:00",
+   "publishedTs": 1796983200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168314/bef6011a7df2d4e508ecc25faf140903_1194690348379360884.jpg",
    "tags": [
-    "活动",
-    "资讯"
+    "活动"
    ],
    "score": 58.0,
    "headline": false
@@ -2824,6 +2885,27 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-168305",
+   "title": "「先遣赏金-区域巡防」活动说明",
+   "summary": "「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168305",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-11T12:00:00+08:00",
+   "publishedTs": 1796961600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168305/b537f721243efbffa15052a6953eed41_242174167607088626.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -2888,6 +2970,26 @@
    "headline": false
   },
   {
+   "id": "planet-168254",
+   "title": "「沐雪季」旅行季卡 上线说明",
+   "summary": "「沐雪季」旅行季卡 上线说明",
+   "url": "https://planet.mihoyo.com/news/detail/168254",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-10T10:30:00+08:00",
+   "publishedTs": 1796869800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/168254/e1dee3c82ca4505940416d6a9bebc23a_42650406684274063.jpg",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1323231-html",
    "title": "「赴灵征战」活动即将开启，限时获得大量契灵！",
    "summary": "契灵之境妖力涌动，全新试炼来袭，来与强力伙伴结契吧！",
@@ -2925,6 +3027,28 @@
     "资讯"
    ],
    "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "planet-168259",
+   "title": "关于近期外挂违规行为的处理公示",
+   "summary": "亲爱的种星人： 为维护公平、健康的游戏环境，保障各位种星人的账号安全与游戏体验，自开服以来，我们持续监测并处理发布违规信息、使用外挂或脚本等第三方辅助工具、恶意利用游戏漏洞获取不正当收益等行为。具体规则请参阅 《公平运营声明》 。 安全提醒：请各位种星人妥善保护账号与个人信息，不要共享或外借账号，警惕扫码代练、非官方充值和虚假福利信息。…",
+   "url": "https://planet.mihoyo.com/news/detail/168259",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-09T19:04:11+08:00",
+   "publishedTs": 1796814251000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 42.0,
    "headline": false
   },
   {
@@ -3116,6 +3240,27 @@
    "headline": false
   },
   {
+   "id": "zzz-167673",
+   "title": "「畅所欲言茶话会!」活动说明",
+   "summary": "完成活动委托，即可获得活动专属名片[茶话会主理人]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167673",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-07T12:00:00+08:00",
+   "publishedTs": 1796616000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167673/5b2efa847580ddf9cb6ed2ebf5a31ca8_2790975628610742855.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104740",
    "title": "阿撒托斯·混沌原核",
    "summary": "《崩坏学园2》官方祈愿信息｜阿撒托斯·混沌原核",
@@ -3158,6 +3303,26 @@
    "headline": false
   },
   {
+   "id": "zzz-167665",
+   "title": "Fairy独家情报丨「带来太阳的人」",
+   "summary": "「我无法为人们驱散所有的黑暗，但至少…我还可以告诉那些身陷黑暗之中的人们…该向何处前行。」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167665",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-06T12:00:00+08:00",
+   "publishedTs": 1796529600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167665/74a14900b942d8b8a267a5524aa1e7c9_7961551114492243327.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_139686273e625389-html-type-0",
    "title": "4.0「應門者」版本活動一覽",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -3196,6 +3361,227 @@
     "游戏公告"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167639",
+   "title": "《绝区零》3.4版本角色头像",
+   "summary": "挽昼&知更鸟&卡芙卡的头像现已公开，欢迎绳匠们使用~",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167639",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-04T12:30:00+08:00",
+   "publishedTs": 1796358600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167639/be5cd579e774f6b6af224d379da0f96a_7031431261245945786.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167637",
+   "title": "3.4版本「迷宫诡域」玩法更新介绍（下篇）",
+   "summary": "本篇将带来的是3.4版本「迷宫诡域」新系统「解算拓金」与限时玩法「迷宫诡域：拍卖大亨」相关的介绍，让我们一起了解一下吧！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167637",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-04T12:00:00+08:00",
+   "publishedTs": 1796356800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167637/5ba89a7211b282930a1b96ddec6ea223_6195079128070406826.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165796",
+   "title": "《星布谷地》星海唤舟概率公示",
+   "summary": "《星布谷地》官方公告｜《星布谷地》星海唤舟概率公示",
+   "url": "https://planet.mihoyo.com/news/detail/165796",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "publishedTs": 1796346000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165796/eeb5d42ececc2e4072d69c9404ac98ee_1178813710923287969.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167437",
+   "title": "《星布谷地》发型染色概率公示",
+   "summary": "如何进行发型染色？ 可分别使用鲜花，或者魔发泡泡进行发型染色，使用鲜花可以为发型进行全染，使用魔发泡泡可以进行挑染，两者可染的色系相同。每次染发会随机获得发色，每种发色的随机概率均为16.6667%，若抽到重复发色会分别转换为「魔发思绪花签」和「魔发呓语花签」 什么是魔发泡泡？…",
+   "url": "https://planet.mihoyo.com/news/detail/167437",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "publishedTs": 1796346000000,
+   "image": "",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167614",
+   "title": "《星布谷地》公测PV | 欢迎你，种星人！",
+   "summary": "欢迎来到星布谷地！",
+   "url": "https://planet.mihoyo.com/news/detail/167614",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-12-04T09:00:00+08:00",
+   "publishedTs": 1796346000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167614/8ea44852662c5196ec7bf9703fded7da_5427379877566106191.jpg",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 68.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167631",
+   "title": "「致种星人的一封信」活动说明",
+   "summary": "「致种星人的一封信」活动说明",
+   "url": "https://planet.mihoyo.com/news/detail/167631",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-04T08:30:30+08:00",
+   "publishedTs": 1796344230000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167631/2c04307c1429088ed5d6cb6a3598d2b2_5140797807398647694.jpg",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167630",
+   "title": "《星布谷地》社区友好公约",
+   "summary": "《星布谷地》社区友好公约",
+   "url": "https://planet.mihoyo.com/news/detail/167630",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T08:30:20+08:00",
+   "publishedTs": 1796344220000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167630/b845486a175e0fca179fb512d243b46d_8455356103832224638.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167629",
+   "title": "《星布谷地》防沉迷系统公告",
+   "summary": "《星布谷地》防沉迷系统公告",
+   "url": "https://planet.mihoyo.com/news/detail/167629",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-04T08:30:10+08:00",
+   "publishedTs": 1796344210000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167629/03941f97b09ed000ac62db4da994e424_8267169809448078084.jpg",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167632",
+   "title": "《星布谷地》违规泄密问题等处理声明",
+   "summary": "《星布谷地》违规泄密问题等处理声明",
+   "url": "https://planet.mihoyo.com/news/detail/167632",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-03T20:00:00+08:00",
+   "publishedTs": 1796299200000,
+   "image": "",
+   "tags": [
+    "公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167626",
+   "title": "3.4版本「迷宫诡域」玩法更新介绍（上篇）",
+   "summary": "本篇将带来的是3.4版本「迷宫诡域」赛季更新以及战斗玩法相关的更新介绍，让我们一起了解一下吧！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167626",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-03T18:30:00+08:00",
+   "publishedTs": 1796293800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167626/9b9843e5373b407c5bb64658f39704ca_3079813864695775263.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167622",
+   "title": "生日快乐仪玄丨师门同庆",
+   "summary": "「在这个良辰吉日，我们齐聚于此，是为了——」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167622",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-03T12:15:00+08:00",
+   "publishedTs": 1796271300000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167622/4e63941b5518cdd43867f5e3cd9814d1_7323206551300201470.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -3259,6 +3645,48 @@
    "headline": false
   },
   {
+   "id": "zzz-167568",
+   "title": "3.4版本「长日终尽」更新公告",
+   "summary": "亲爱的绳匠：以下是3.4版本——「长日终尽」的更新与补偿内容。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167568",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-02T07:00:00+08:00",
+   "publishedTs": 1796166000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167568/8847567fd80ec0f3b497fbb5fc72c958_7595000746661485116.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167539",
+   "title": "预下载开启，10000份杏鲍菇大放送！",
+   "summary": "✨10000份真实杏鲍菇大放送！种星人前往官网活动页参与「杏鲍菇转转乐」活动，有机会获得真实杏鲍菇礼包！",
+   "url": "https://planet.mihoyo.com/news/detail/167539",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-01T12:30:00+08:00",
+   "publishedTs": 1796099400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167539/be3dcefbbf155f512f7dcbf85c63d006_2814337039184364384.jpg",
+   "tags": [
+    "活动福利",
+    "更新维护"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
    "id": "genshin-22068",
    "title": "米游社原神区「每日签到」有奖活动开启",
    "summary": "「每日签到」有奖活动",
@@ -3280,6 +3708,68 @@
    "headline": false
   },
   {
+   "id": "zzz-167543",
+   "title": "「戏梦不知归处」活动说明",
+   "summary": "完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167543",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:30:00+08:00",
+   "publishedTs": 1796038200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167543/3f1c902a29bcd1faa70b27e079184c15_8084795523427164858.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167542",
+   "title": "新剧情：主线第三季第五章 「长日终尽」",
+   "summary": "绳匠完成相应的前置剧情后，即可解锁主线第三季第五章 「长日终尽」。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167542",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:10:00+08:00",
+   "publishedTs": 1796037000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167542/e468d088e01d2e746e6c64a350b5d6f1_7835979686548566197.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167541",
+   "title": "3.4版本「商城」上新说明",
+   "summary": "3.4版本更新后，「商城」好物上新！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167541",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:00:00+08:00",
+   "publishedTs": 1796036400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167541/0927a99b229c50ffefac855c898e4e77_1696153563489014180.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167540",
    "title": "11月30日外挂使用封禁名单",
    "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
@@ -3294,6 +3784,27 @@
    "publishedTs": 1796036400000,
    "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
    "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167525",
+   "title": "「点映返礼」活动说明",
+   "summary": "活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167525",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T14:00:00+08:00",
+   "publishedTs": 1796018400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167525/2f3de27b49ec4f1e49e6369ae621bc47_4651053506162411515.png",
+   "tags": [
+    "活动福利",
     "官方公告"
    ],
    "score": 50.0,
@@ -3319,6 +3830,50 @@
     "官方公告"
    ],
    "score": 72.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167524",
+   "title": "3.4版本限时频段",
+   "summary": "亲爱的绳匠：本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167524",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T12:10:00+08:00",
+   "publishedTs": 1796011800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167524/e1df1e107d8b71cc00d4f83d4f7b0ef0_5122991084645187670.png",
+   "tags": [
+    "版本更新",
+    "新角色",
+    "活动福利"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167523",
+   "title": "3.4版本「长日终尽」预下载开启&更新通知",
+   "summary": "3.4版本预下载现已开启，绳匠可按照如下指引提前下载部分资源，在版本更新维护结束后更快进入游戏。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167523",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T12:00:00+08:00",
+   "publishedTs": 1796011200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/165990/dddd48692c89b663ba9f3178655c0d70_7287725531874370638.png",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -3948,6 +4503,28 @@
    "headline": false
   },
   {
+   "id": "zzz-167335",
+   "title": "「修复吧！漂流画集」活动说明",
+   "summary": "• 完成活动拼图，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167335",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-13T12:00:00+08:00",
+   "publishedTs": 1794542400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167335/fdaa735d6c4e71f566c46424f3c424b3_4983685937397617521.png",
+   "tags": [
+    "活动福利",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104718",
    "title": "斯坦因秘境",
    "summary": "《崩坏学园2》官方活动介绍｜斯坦因秘境",
@@ -3992,26 +4569,45 @@
    "headline": false
   },
   {
-   "id": "starrail-1480",
-   "title": "Fate[UBW] 联动跃迁说明",
-   "summary": "Fate[UBW] 联动跃迁说明",
-   "url": "https://sr.mihoyo.com/news/1480",
-   "sourceId": "starrail",
-   "source": "星穹铁道官网",
-   "company": "米哈游",
-   "game": "崩坏：星穹铁道",
+   "id": "wuwa-5794",
+   "title": "《鸣潮》3.8版本「旧梦凋零的百合」全平台活动开启！",
+   "summary": "参与活",
+   "url": "https://mc.kurogames.com/main/news/detail/5794",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
    "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-11T07:00:00+08:00",
-   "publishedTs": 1794351600000,
+   "category": "版本",
+   "publishedAt": "2026-11-12T15:37:05+08:00",
+   "publishedTs": 1794469025000,
    "image": "",
    "tags": [
-    "新角色",
     "活动福利",
+    "活动"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5779",
+   "title": "「旧梦凋零的百合」3.8版本内容说明",
+   "summary": "「旧梦凋零的百合」3.8版本内容说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5779",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-12T10:00:00+08:00",
+   "publishedTs": 1794448800000,
+   "image": "",
+   "tags": [
     "官方公告",
     "公告"
    ],
-   "score": 52.0,
+   "score": 50.0,
    "headline": false
   },
   {
@@ -4032,6 +4628,111 @@
     "活动福利"
    ],
    "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167302",
+   "title": "3.3版本「商城」上新说明",
+   "summary": "3.3版本下期更新后，「商城」好物上新！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167302",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-10T12:00:00+08:00",
+   "publishedTs": 1794283200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167302/7a9cf9ed365543b95638ab51f9a94021_40331313022942919.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5755",
+   "title": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
+   "summary": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
+   "url": "https://mc.kurogames.com/main/news/detail/5755",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-10T11:00:00+08:00",
+   "publishedTs": 1794279600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5748",
+   "title": "《鸣潮》版本资讯 | 3.8版本「旧梦凋零的百合」11月12日即将更新",
+   "summary": "《鸣潮》版本资讯 | 3.8版本「旧梦凋零的百合」11月12日即将更新",
+   "url": "https://mc.kurogames.com/main/news/detail/5748",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-09T18:30:00+08:00",
+   "publishedTs": 1794220200000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "新闻"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167289",
+   "title": "「跛脚乌鸦奇踪记」活动说明",
+   "summary": "完成活动委托，即可获得[调律校音器]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167289",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T14:15:00+08:00",
+   "publishedTs": 1794204900000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167289/6010cecfa4b28c9403260fdf30bab60b_1742252227947351921.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167288",
+   "title": "3.3版本限时频段（下期）",
+   "summary": "本期代理人与音擎调频活动时间为：2026/11/11 12:00 ~ 2026/12/01 14:59",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167288",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T14:00:00+08:00",
+   "publishedTs": 1794204000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167288/195daa7d683becc7c2909d5ea1bfc07c_497511759272039382.png",
+   "tags": [
+    "新角色",
+    "活动福利"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4098,6 +4799,27 @@
    "headline": false
   },
   {
+   "id": "wuwa-5733",
+   "title": "《鸣潮》共鸣者战斗演示 | 莉莉",
+   "summary": "《鸣潮》共鸣者战斗演示 | 莉莉",
+   "url": "https://mc.kurogames.com/main/news/detail/5733",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-08T11:00:00+08:00",
+   "publishedTs": 1794106800000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "arknights-4915",
    "title": "[明日方舟]11月08日16:00服务器停机维护公告",
    "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》计划将于2026年11月08日16:00 ~ 17:00开启服务器停机维护。维护期间玩家将无法登录游戏，为了确保您的账号数据正常，请在维护前提前结束关卡，",
@@ -4116,6 +4838,72 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5723",
+   "title": "《鸣潮》3.8版本更新维护预告",
+   "summary": "《鸣潮》3.8版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5723",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-07T16:00:00+08:00",
+   "publishedTs": 1794038400000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5699",
+   "title": "《鸣潮》服饰PV | 月沉霜",
+   "summary": "《鸣潮》服饰PV | 月沉霜",
+   "url": "https://mc.kurogames.com/main/news/detail/5699",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-11-07T11:00:00+08:00",
+   "publishedTs": 1794020400000,
+   "image": "",
+   "tags": [
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5715",
+   "title": "《鸣潮》3.8版本PV | 旧梦凋零的百合",
+   "summary": "《鸣潮》3.8版本PV | 旧梦凋零的百合",
+   "url": "https://mc.kurogames.com/main/news/detail/5715",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-11-06T19:45:00+08:00",
+   "publishedTs": 1793965500000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 62.0,
    "headline": false
   },
   {
@@ -4139,6 +4927,26 @@
     "公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167256",
+   "title": "《绝区零》对iPhone Duo机型的适配说明",
+   "summary": "《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167256",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-05T14:00:00+08:00",
+   "publishedTs": 1793858400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167256/ff9c715499aaa9553c4b71b51a235214_1937368197607004807.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4306,48 +5114,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5687",
-   "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "url": "https://pns.kurogames.com/news/5687",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:27:52+08:00",
-   "publishedTs": 1793698072000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/eolsyxqhsws8l8vi1w-1793698130000.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5682",
-   "title": "《流光抛诸寰宇》版本更新公告",
-   "summary": "《流光抛诸寰宇》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5682",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:26:05+08:00",
-   "publishedTs": 1793697965000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/4xjjmc9ni473i18wpq-1793689414144.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
-   "headline": false
-  },
-  {
    "id": "genshin-21971",
    "title": "「晶石如林生长之地」时限内完成探索任务，可额外获得原石*400奖励",
    "summary": "「晶石如林生长之地」",
@@ -4391,26 +5157,6 @@
    "headline": false
   },
   {
-   "id": "starrail-1405",
-   "title": "「货币战争•入画奇航」全新赛季来袭！",
-   "summary": "资讯｜「货币战争•入画奇航」全新赛季来袭！",
-   "url": "https://sr.mihoyo.com/news/1405",
-   "sourceId": "starrail",
-   "source": "星穹铁道官网",
-   "company": "米哈游",
-   "game": "崩坏：星穹铁道",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-01T12:00:00+08:00",
-   "publishedTs": 1793505600000,
-   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/7aafdbd21209db4795f1cc2cad3a8bda_949543041806737323_transformed.png",
-   "tags": [
-    "资讯"
-   ],
-   "score": 36.0,
-   "headline": false
-  },
-  {
    "id": "genshin-21892",
    "title": "「砺行修远」：勤修馈赠",
    "summary": "活动公告｜「砺行修远」：勤修馈赠",
@@ -4428,6 +5174,26 @@
     "活动福利",
     "官方公告",
     "活动公告"
+   ],
+   "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167133",
+   "title": "好星友就这么搭，三人成团必得阿奇宝上衣",
+   "summary": "穿搭相配，快乐翻倍！美妙就是有朋友在身旁的每一秒~",
+   "url": "https://planet.mihoyo.com/news/detail/167133",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-10-30T12:00:00+08:00",
+   "publishedTs": 1793332800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/167133/b741fd1ed3baa8e000817ccdbc0f21f0_6842929360050126754.png",
+   "tags": [
+    "活动"
    ],
    "score": 48.0,
    "headline": false
@@ -4452,6 +5218,26 @@
     "官方公告"
    ],
    "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "planet-167134",
+   "title": "公测定档PV | 《星布谷地》12月4日全球上线！",
+   "summary": "有了约定相见的日子，期待将慢慢延绵成幸福； 等到相聚的时刻，欢笑会点亮所有等待的漫长。 从今天起，属于你的星球静待生长， 理想生活将从手心萌芽—— 在生活的无限可能里，仰望漫天繁星。 *当前游戏仍处于研发打磨阶段，不代表最终游戏品质。…",
+   "url": "https://planet.mihoyo.com/news/detail/167134",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-10-30T10:00:00+08:00",
+   "publishedTs": 1793325600000,
+   "image": "",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -4605,6 +5391,28 @@
    "headline": false
   },
   {
+   "id": "wuwa-5655",
+   "title": "《鸣潮》共鸣者「锁暝」PV | 契阔",
+   "summary": "《鸣潮》共鸣者「锁暝」PV | 契阔",
+   "url": "https://mc.kurogames.com/main/news/detail/5655",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-10-20T11:00:00+08:00",
+   "publishedTs": 1792465200000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104534",
    "title": "镇罪化蝶",
    "summary": "《崩坏学园2》官方祈愿信息｜镇罪化蝶",
@@ -4623,6 +5431,27 @@
     "祈愿信息"
    ],
    "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5650",
+   "title": "《鸣潮》共鸣者战斗演示 | 锁暝",
+   "summary": "《鸣潮》共鸣者战斗演示 | 锁暝",
+   "url": "https://mc.kurogames.com/main/news/detail/5650",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-10-18T11:00:00+08:00",
+   "publishedTs": 1792292400000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
    "headline": false
   },
   {
@@ -4796,6 +5625,154 @@
    "headline": false
   },
   {
+   "id": "wuwa-5563",
+   "title": "《鸣潮》鸿蒙版正式上线说明",
+   "summary": "《鸣潮》鸿蒙版正式上线说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5563",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-10-02T13:00:00+08:00",
+   "publishedTs": 1790917200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 44.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5594",
+   "title": "《鸣潮》3.7版本「镜锁妄世，心照红尘」全平台活动开启！",
+   "summary": "参与活",
+   "url": "https://mc.kurogames.com/main/news/detail/5594",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-30T17:00:00+08:00",
+   "publishedTs": 1790758800000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5569",
+   "title": "「镜锁妄世，心照红尘」3.7版本内容说明",
+   "summary": "「镜锁妄世，心照红尘」3.7版本内容说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5569",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-30T10:00:00+08:00",
+   "publishedTs": 1790733600000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5478",
+   "title": "关于客户端资源分级功能的相关说明",
+   "summary": "关于客户端资源分级功能的相关说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5478",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-09-30T10:00:00+08:00",
+   "publishedTs": 1790733600000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5531",
+   "title": "《鸣潮》版本资讯 | 3.7版本「镜锁妄世，心照红尘」9月30日即将更新",
+   "summary": "《鸣潮》版本资讯 | 3.7版本「镜锁妄世，心照红尘」9月30日即将更新",
+   "url": "https://mc.kurogames.com/main/news/detail/5531",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-28T18:00:00+08:00",
+   "publishedTs": 1790589600000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "新闻"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5522",
+   "title": "《鸣潮》共鸣者「心」PV | 梦阑珊",
+   "summary": "《鸣潮》共鸣者「心」PV | 梦阑珊",
+   "url": "https://mc.kurogames.com/main/news/detail/5522",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-28T11:00:00+08:00",
+   "publishedTs": 1790564400000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5517",
+   "title": "《鸣潮》共鸣者战斗演示 | 心",
+   "summary": "《鸣潮》共鸣者战斗演示 | 心",
+   "url": "https://mc.kurogames.com/main/news/detail/5517",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-26T11:00:00+08:00",
+   "publishedTs": 1790391600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "arknights-7366",
    "title": "《明日方舟》制作组通讯#69期",
    "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，「逐影集趣」限时活动已经开启，欢迎大家体验，同时也再次感谢大家对于此前SideStory「月行水上」的喜爱与",
@@ -4836,24 +5813,26 @@
    "headline": false
   },
   {
-   "id": "pgr-5479",
-   "title": "《战双帕弥什》新版本「远信回响」PV公开",
-   "summary": "《战双帕弥什》新版本「远信回响」PV公开",
-   "url": "https://pns.kurogames.com/news/5479",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
+   "id": "wuwa-5477",
+   "title": "《鸣潮》3.7版本更新维护预告",
+   "summary": "《鸣潮》3.7版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5477",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
    "company": "库洛游戏",
-   "game": "战双帕弥什",
+   "game": "鸣潮",
    "kind": "official",
    "category": "版本",
-   "publishedAt": "2026-09-24T09:41:40+08:00",
-   "publishedTs": 1790214100000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790179200000/qzj6jdw7jggryl37fw-1790214202411.png",
+   "publishedAt": "2026-09-23T11:00:00+08:00",
+   "publishedTs": 1790132400000,
+   "image": "",
    "tags": [
     "版本更新",
-    "版本PV"
+    "版本PV",
+    "更新维护",
+    "公告"
    ],
-   "score": 58.0,
+   "score": 62.0,
    "headline": false
   },
   {
@@ -4878,27 +5857,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5467",
-   "title": "《远信回响》版本更新公告",
-   "summary": "《远信回响》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5467",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-22T18:03:43+08:00",
-   "publishedTs": 1790071423000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790006400000/jwv5o8t8cae5cu3brt-1790068680095.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
-   "headline": false
-  },
-  {
    "id": "tot-166326",
    "title": "《未定事件簿第三方共享个人信息清单》",
    "summary": "《未定事件簿》官方资讯｜《未定事件簿第三方共享个人信息清单》",
@@ -4919,6 +5877,70 @@
    "headline": false
   },
   {
+   "id": "wuwa-5457",
+   "title": "《鸣潮》3.7版本PV | 镜锁妄世，心照红尘",
+   "summary": "《鸣潮》3.7版本PV | 镜锁妄世，心照红尘",
+   "url": "https://mc.kurogames.com/main/news/detail/5457",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-09-19T20:15:00+08:00",
+   "publishedTs": 1789820100000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "planet-166102",
+   "title": "「遇见好星友」测试资格传递活动开启（9月20日更新）",
+   "summary": "「遇见好星友」测试资格传递活动开启！",
+   "url": "https://planet.mihoyo.com/news/detail/166102",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-09-19T09:00:00+08:00",
+   "publishedTs": 1789779600000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5442",
+   "title": "《鸣潮》动画短片 | 寻心",
+   "summary": "《鸣潮》动画短片 | 寻心",
+   "url": "https://mc.kurogames.com/main/news/detail/5442",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-16T11:00:00+08:00",
+   "publishedTs": 1789527600000,
+   "image": "",
+   "tags": [
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_29d0a3a43168ccd1-html-type-0",
    "title": "9/16 Airwallex(國際信用卡)儲值異常說明(已修復)",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -4931,26 +5953,6 @@
    "category": "公告",
    "publishedAt": "2026-09-16T00:00:00+08:00",
    "publishedTs": 1789488000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5441",
-   "title": "九游联运渠道停运公告",
-   "summary": "九游联运渠道停运公告",
-   "url": "https://pns.kurogames.com/news/5441",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-09-15T12:29:45+08:00",
-   "publishedTs": 1789446585000,
    "image": "",
    "tags": [
     "官方公告"
@@ -4999,24 +6001,147 @@
    "headline": false
   },
   {
-   "id": "starrail-1411",
-   "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
-   "summary": "跃迁记录统计上线官方小程序",
-   "url": "https://sr.mihoyo.com/news/1411",
-   "sourceId": "starrail",
-   "source": "星穹铁道官网",
-   "company": "米哈游",
-   "game": "崩坏：星穹铁道",
+   "id": "wuwa-5422",
+   "title": "《鸣潮》共鸣者「景燃」PV | “问神”",
+   "summary": "《鸣潮》共鸣者「景燃」PV | “问神”",
+   "url": "https://mc.kurogames.com/main/news/detail/5422",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
    "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-08-26T14:00:00+08:00",
-   "publishedTs": 1787724000000,
-   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/08/20/088dcfabd029fa258bd4254b30a48dac_2248210473671325903_transformed.png",
+   "category": "角色",
+   "publishedAt": "2026-09-08T11:00:00+08:00",
+   "publishedTs": 1788836400000,
+   "image": "",
    "tags": [
     "新角色",
-    "公告"
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5406",
+   "title": "《鸣潮》共鸣者战斗演示 | 景燃",
+   "summary": "《鸣潮》共鸣者战斗演示 | 景燃",
+   "url": "https://mc.kurogames.com/main/news/detail/5406",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-09-06T11:00:00+08:00",
+   "publishedTs": 1788663600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165895",
+   "title": "《星布谷地》App Store预订开启",
+   "summary": "亲爱的种星人，《星布谷地》App Store预订现已正式开启🎉",
+   "url": "https://planet.mihoyo.com/news/detail/165895",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-08-27T18:00:00+08:00",
+   "publishedTs": 1787824800000,
+   "image": "",
+   "tags": [
+    "活动"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165907",
+   "title": "创作征集活动开启！来成为种星创想家吧~",
+   "summary": "《星布谷地》全平台创作者征集活动开始啦，带着奇思妙想的创作灵感，一起点亮星球吧~",
+   "url": "https://planet.mihoyo.com/news/detail/165907",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-08-27T11:30:00+08:00",
+   "publishedTs": 1787801400000,
+   "image": "",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165906",
+   "title": "《星布谷地》全球预约里程碑奖励公开",
+   "summary": "亲爱的种星人，《星布谷地》全球预约里程碑活动现已开启！",
+   "url": "https://planet.mihoyo.com/news/detail/165906",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-08-27T10:15:00+08:00",
+   "publishedTs": 1787796900000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165906/9b50d490aee1a2bd5b7930997acce518_4782982577093384112.jpg",
+   "tags": [
+    "活动福利"
+   ],
+   "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165894",
+   "title": "定制星海旅行计划，三人组队得测试资格！",
+   "summary": "星海旅行在即，快制定一个出行计划吧！",
+   "url": "https://planet.mihoyo.com/news/detail/165894",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-26T11:00:00+08:00",
+   "publishedTs": 1787713200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165894/274966f7f395289b36dcd88da0534b8b_1701191539401003626.jpg",
+   "tags": [
+    "官方公告"
    ],
    "score": 52.0,
+   "headline": false
+  },
+  {
+   "id": "planet-165893",
+   "title": "《星布谷地》连接PV：「连接测试」招募开启，公测定档2026冬季",
+   "summary": "你好呀，长行的旅客，这颗星球等你好久好久。",
+   "url": "https://planet.mihoyo.com/news/detail/165893",
+   "sourceId": "planet",
+   "source": "星布谷地官网",
+   "company": "米哈游",
+   "game": "星布谷地",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-08-26T10:00:00+08:00",
+   "publishedTs": 1787709600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/hyg/165893/c3c93935447c41981528f0341acc6886_6776309628685759224.jpg",
+   "tags": [
+    "版本PV",
+    "官方公告"
+   ],
+   "score": 60.0,
    "headline": false
   },
   {
@@ -5040,24 +6165,195 @@
    "headline": false
   },
   {
-   "id": "pgr-5306",
-   "title": "《歧海循光》版本更新公告",
-   "summary": "《歧海循光》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5306",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
+   "id": "wuwa-5363",
+   "title": "《鸣潮》3.6版本「蜃云灯影，凡尘剑心」全平台活动开启！",
+   "summary": "参与活",
+   "url": "https://mc.kurogames.com/main/news/detail/5363",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
    "company": "库洛游戏",
-   "game": "战双帕弥什",
+   "game": "鸣潮",
    "kind": "official",
    "category": "版本",
-   "publishedAt": "2026-08-17T19:16:02+08:00",
-   "publishedTs": 1786965362000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1786896000000/v29f3sxshwusl1iptz-1786949746351.png",
+   "publishedAt": "2026-08-20T15:31:12+08:00",
+   "publishedTs": 1787211072000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "活动"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5354",
+   "title": "「蜃云灯影，凡尘剑心」3.6版本内容说明",
+   "summary": "「蜃云灯影，凡尘剑心」3.6版本内容说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5354",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-20T10:00:00+08:00",
+   "publishedTs": 1787191200000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5324",
+   "title": "《鸣潮》版本资讯 | 3.6版本「蜃云灯影，凡尘剑心」",
+   "summary": "《鸣潮》版本资讯 | 3.6版本「蜃云灯影，凡尘剑心」",
+   "url": "https://mc.kurogames.com/main/news/detail/5324",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-18T16:00:00+08:00",
+   "publishedTs": 1787040000000,
+   "image": "",
    "tags": [
     "版本更新",
-    "官方公告"
+    "公告"
    ],
-   "score": 70.0,
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5320",
+   "title": "《鸣潮》共鸣者「清宵」PV | 修行",
+   "summary": "《鸣潮》共鸣者「清宵」PV | 修行",
+   "url": "https://mc.kurogames.com/main/news/detail/5320",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-08-18T11:00:00+08:00",
+   "publishedTs": 1787022000000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5302",
+   "title": "《鸣潮》共鸣者战斗演示 | 清宵",
+   "summary": "《鸣潮》共鸣者战斗演示 | 清宵",
+   "url": "https://mc.kurogames.com/main/news/detail/5302",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-08-17T11:00:00+08:00",
+   "publishedTs": 1786935600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "新闻"
+   ],
+   "score": 38.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5284",
+   "title": "关于《鸣潮》卓易通平台调整的相关说明",
+   "summary": "关于《鸣潮》卓易通平台调整的相关说明",
+   "url": "https://mc.kurogames.com/main/news/detail/5284",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-13T12:30:00+08:00",
+   "publishedTs": 1786595400000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5282",
+   "title": "《鸣潮》3.6版本更新维护预告",
+   "summary": "《鸣潮》3.6版本更新维护预告",
+   "url": "https://mc.kurogames.com/main/news/detail/5282",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-13T11:00:00+08:00",
+   "publishedTs": 1786590000000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "更新维护",
+    "公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5276",
+   "title": "关于开展“清朗·未成年人网络保护”专项行动的公告",
+   "summary": "为营造风清�",
+   "url": "https://mc.kurogames.com/main/news/detail/5276",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-12T20:07:53+08:00",
+   "publishedTs": 1786536473000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5275",
+   "title": "鸣潮 x 月薪喵「共鸣日常」表情包现已上架！^喵⩊喵^",
+   "summary": "鸣潮 x 月薪喵「共鸣日常」表情包现已上架！^喵⩊喵^",
+   "url": "https://mc.kurogames.com/main/news/detail/5275",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-08-12T19:06:02+08:00",
+   "publishedTs": 1786532762000,
+   "image": "",
+   "tags": [
+    "资讯",
+    "新闻"
+   ],
+   "score": 28.0,
    "headline": false
   },
   {
@@ -5211,6 +6507,28 @@
    "headline": false
   },
   {
+   "id": "wuwa-5270",
+   "title": "《鸣潮》3.6版本PV | 蜃云灯影，凡尘剑心",
+   "summary": "《鸣潮》3.6版本PV | 蜃云灯影，凡尘剑心",
+   "url": "https://mc.kurogames.com/main/news/detail/5270",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-08-07T16:38:42+08:00",
+   "publishedTs": 1786091922000,
+   "image": "",
+   "tags": [
+    "版本更新",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_fd94968b2cc0c14f-html-type-0",
    "title": "3週年特別版本·3.7「他者的悲哀」版本活動一覽",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -5228,6 +6546,49 @@
     "官方公告"
    ],
    "score": 32.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5269",
+   "title": "《鸣潮》3.5版本近期活动汇总",
+   "summary": "《鸣潮》3.5",
+   "url": "https://mc.kurogames.com/main/news/detail/5269",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-07-28T16:02:11+08:00",
+   "publishedTs": 1785225731000,
+   "image": "",
+   "tags": [
+    "活动福利",
+    "公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "wuwa-5268",
+   "title": "《鸣潮》共鸣者「穗穗」PV | 重明",
+   "summary": "《鸣潮》共鸣者「穗穗」PV | 重明",
+   "url": "https://mc.kurogames.com/main/news/detail/5268",
+   "sourceId": "wuwa",
+   "source": "鸣潮官网",
+   "company": "库洛游戏",
+   "game": "鸣潮",
+   "kind": "official",
+   "category": "角色",
+   "publishedAt": "2026-07-28T15:53:16+08:00",
+   "publishedTs": 1785225196000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "版本PV",
+    "新闻"
+   ],
+   "score": 38.0,
    "headline": false
   }
  ]
