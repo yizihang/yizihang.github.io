@@ -2,8 +2,8 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-24T15:17:31+08:00",
-  "generatedTs": 1798096651135,
+  "generatedAt": "2026-12-24T15:21:10+08:00",
+  "generatedTs": 1798096870015,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
   "total": 199,
@@ -74,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1890,
+    "tookMs": 2856,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -91,7 +91,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 846,
+    "tookMs": 1318,
     "latestAt": "2026-12-23T13:00:00+08:00",
     "error": null
    },
@@ -142,7 +142,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1441,
+    "tookMs": 1546,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 438,
+    "tookMs": 373,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -210,7 +210,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1934,
+    "tookMs": 2156,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -227,7 +227,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2479,
+    "tookMs": 3180,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -261,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1226,
+    "tookMs": 1223,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 579,
+    "tookMs": 427,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -295,7 +295,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4447,
+    "tookMs": 4615,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -312,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1855,
+    "tookMs": 2032,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -329,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1217,
+    "tookMs": 1448,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -342,13 +342,13 @@
     "home": "http://www.gamelook.com.cn/",
     "color": "#ff7a59",
     "count": 9,
-    "fetchedCount": 9,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 10461,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 6534,
     "latestAt": "2026-12-24T09:52:15+08:00",
-    "error": null
+    "error": "HTTPError: HTTP Error 502: Bad Gateway"
    },
    {
     "id": "gematsu",
@@ -363,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 237,
+    "tookMs": 208,
     "latestAt": "2026-12-24T12:32:27+08:00",
     "error": null
    },
@@ -380,7 +380,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 277,
+    "tookMs": 138,
     "latestAt": "2026-12-24T14:21:28+08:00",
     "error": null
    },
@@ -397,8 +397,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1047,
-    "latestAt": "2026-12-24T15:17:09+08:00",
+    "tookMs": 1251,
+    "latestAt": "2026-12-24T15:20:47+08:00",
     "error": null
    }
   ],
@@ -416,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +476,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +496,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -516,8 +516,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -536,8 +536,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -556,8 +556,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
@@ -576,8 +576,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:17:09+08:00",
-   "publishedTs": 1798096629000,
+   "publishedAt": "2026-12-24T15:20:47+08:00",
+   "publishedTs": 1798096847000,
    "image": "",
    "tags": [
     "媒体"
