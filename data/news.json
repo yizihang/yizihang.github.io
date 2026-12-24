@@ -2,8 +2,8 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-24T15:31:52+08:00",
-  "generatedTs": 1798097512311,
+  "generatedAt": "2026-12-24T15:35:34+08:00",
+  "generatedTs": 1798097734223,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
   "total": 297,
@@ -70,7 +70,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2493,
+    "tookMs": 2064,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -87,7 +87,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1038,
+    "tookMs": 1350,
     "latestAt": "2026-12-23T13:00:00+08:00",
     "error": null
    },
@@ -104,7 +104,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3440,
+    "tookMs": 3217,
     "latestAt": "2026-12-23T12:15:00+08:00",
     "error": null
    },
@@ -121,7 +121,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1693,
+    "tookMs": 1545,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -138,7 +138,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1168,
+    "tookMs": 1417,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -155,7 +155,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 591,
+    "tookMs": 243,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -172,7 +172,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3193,
+    "tookMs": 2853,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -189,7 +189,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3104,
+    "tookMs": 4636,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -206,7 +206,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1402,
+    "tookMs": 1690,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -223,7 +223,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1903,
+    "tookMs": 3704,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -240,7 +240,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 7545,
+    "tookMs": 8090,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -257,7 +257,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 870,
+    "tookMs": 1157,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -274,7 +274,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 518,
+    "tookMs": 1004,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -308,7 +308,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1505,
+    "tookMs": 3162,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -325,7 +325,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1142,
+    "tookMs": 1107,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -342,7 +342,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 11154,
+    "tookMs": 3855,
     "latestAt": "2026-12-24T09:52:15+08:00",
     "error": null
    },
@@ -359,7 +359,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 252,
+    "tookMs": 166,
     "latestAt": "2026-12-24T12:32:27+08:00",
     "error": null
    },
@@ -376,7 +376,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 249,
+    "tookMs": 260,
     "latestAt": "2026-12-24T14:21:28+08:00",
     "error": null
    },
@@ -393,8 +393,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 886,
-    "latestAt": "2026-12-24T15:31:30+08:00",
+    "tookMs": 1203,
+    "latestAt": "2026-12-24T15:35:12+08:00",
     "error": null
    }
   ],
@@ -412,8 +412,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -432,8 +432,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -452,8 +452,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -472,8 +472,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -492,8 +492,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -512,8 +512,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -532,8 +532,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -552,8 +552,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
@@ -572,8 +572,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T15:31:30+08:00",
-   "publishedTs": 1798097490000,
+   "publishedAt": "2026-12-24T15:35:12+08:00",
+   "publishedTs": 1798097712000,
    "image": "",
    "tags": [
     "媒体"
