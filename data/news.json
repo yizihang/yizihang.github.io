@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-24T11:32:19+08:00",
-  "generatedTs": 1798083139256,
+  "generatedAt": "2026-12-24T11:35:57+08:00",
+  "generatedTs": 1798083357871,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 300,
+  "total": 291,
   "todayCount": 27,
-  "officialCount": 265,
+  "officialCount": 256,
   "mediaCount": 35,
   "headlineIds": [
    "starrail-1499",
@@ -20,7 +20,6 @@
    "崩坏3",
    "崩坏学园2",
    "崩坏：星穹铁道",
-   "异环",
    "明日方舟",
    "明日方舟：终末地",
    "星布谷地",
@@ -52,10 +51,6 @@
     "count": 15
    },
    {
-    "name": "完美世界",
-    "count": 9
-   },
-   {
     "name": "行业媒体",
     "count": 35
    }
@@ -74,7 +69,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1368,
+    "tookMs": 2047,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -91,7 +86,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1033,
+    "tookMs": 934,
     "latestAt": "2026-12-23T13:00:00+08:00",
     "error": null
    },
@@ -108,7 +103,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3643,
+    "tookMs": 5378,
     "latestAt": "2026-12-23T12:15:00+08:00",
     "error": null
    },
@@ -125,7 +120,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1379,
+    "tookMs": 1889,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -142,7 +137,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1391,
+    "tookMs": 1399,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +154,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 636,
+    "tookMs": 253,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -176,7 +171,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3015,
+    "tookMs": 4108,
     "latestAt": "2026-12-16T19:00:00+08:00",
     "error": null
    },
@@ -193,7 +188,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2383,
+    "tookMs": 3929,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -227,7 +222,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1356,
+    "tookMs": 2449,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -244,7 +239,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 7322,
+    "tookMs": 8716,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -261,7 +256,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1259,
+    "tookMs": 1200,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +273,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 641,
+    "tookMs": 877,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -290,14 +285,14 @@
     "kind": "official",
     "home": "https://yh.wanmei.com/news/",
     "color": "#ff7ab8",
-    "count": 9,
-    "fetchedCount": 9,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3459,
-    "latestAt": "2026-12-17T00:00:00+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "yystv",
@@ -312,7 +307,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1452,
+    "tookMs": 2105,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -329,7 +324,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1032,
+    "tookMs": 1417,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -346,7 +341,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4427,
+    "tookMs": 3906,
     "latestAt": "2026-12-24T09:52:15+08:00",
     "error": null
    },
@@ -363,7 +358,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 270,
+    "tookMs": 161,
     "latestAt": "2026-12-24T08:14:33+08:00",
     "error": null
    },
@@ -380,7 +375,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 498,
+    "tookMs": 82,
     "latestAt": "2026-12-23T16:13:08+08:00",
     "error": null
    },
@@ -397,8 +392,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 773,
-    "latestAt": "2026-12-24T11:31:57+08:00",
+    "tookMs": 1225,
+    "latestAt": "2026-12-24T11:35:35+08:00",
     "error": null
    }
   ],
@@ -416,8 +411,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +431,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +451,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +471,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +491,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -516,8 +511,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -536,8 +531,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -556,8 +551,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -576,8 +571,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -596,8 +591,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-24T11:31:57+08:00",
-   "publishedTs": 1798083117000,
+   "publishedAt": "2026-12-24T11:35:35+08:00",
+   "publishedTs": 1798083335000,
    "image": "",
    "tags": [
     "媒体"
@@ -1940,27 +1935,6 @@
    "headline": false
   },
   {
-   "id": "yh-265659-html",
-   "title": "《异环》延迟开服公告",
-   "summary": "《异环》官方公告｜《异环》延迟开服公告",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261217/265659.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-17T00:00:00+08:00",
-   "publishedTs": 1797436800000,
-   "image": "",
-   "tags": [
-    "官方公告",
-    "公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
    "id": "planet-168409",
    "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
    "summary": "关于近期外挂违规行为的处理公示（12月16日更新）",
@@ -2278,29 +2252,6 @@
    "headline": false
   },
   {
-   "id": "yh-265608-html",
-   "title": "《异环》1.6版本「绯愿的终幕曲」更新公告",
-   "summary": "《异环》计划将于12月17日06:00 – 11:00进行版本更新维护。本次更新维护完成后，将开启全新1.6版本「绯愿的终幕曲」。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261216/265608.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-16T00:00:00+08:00",
-   "publishedTs": 1797350400000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 60.0,
-   "headline": false
-  },
-  {
    "id": "endfield-9322",
    "title": "2027终末回响-镌宇留声 第二轮售票现已开启",
    "summary": "【2027终末回响-镌宇留声】 第二轮售票现已开启更多详情",
@@ -2462,28 +2413,6 @@
    "image": "",
    "tags": [
     "新角色"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "yh-265583-html",
-   "title": "《异环》1.6版本PC端预下载现已开启",
-   "summary": "《异环》1.6版本「绯愿的终幕曲」PC端预下载现已开启，鉴定师可提前下载部分资源，在版本更新维护结束后更快进入游戏。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261215/265583.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-15T00:00:00+08:00",
-   "publishedTs": 1797264000000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "公告"
    ],
    "score": 50.0,
    "headline": false
@@ -3176,27 +3105,6 @@
     "版本PV"
    ],
    "score": 60.0,
-   "headline": false
-  },
-  {
-   "id": "yh-265463-html",
-   "title": "《异环》1.6版本前瞻特别节目 | 情报回顾",
-   "summary": "1.6版本前瞻特别节目现已结束，感谢各位鉴定师的收看。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261209/265463.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-09T00:00:00+08:00",
-   "publishedTs": 1796745600000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "公告"
-   ],
-   "score": 72.0,
    "headline": false
   },
   {
@@ -4066,28 +3974,6 @@
    "headline": false
   },
   {
-   "id": "yh-265226-html",
-   "title": "《异环》11月26日停服维护公告",
-   "summary": "为了给各位鉴定师带来更好的游戏体验，《异环》将于11月26日06:00 - 11:00进行停服维护。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261125/265226.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-25T00:00:00+08:00",
-   "publishedTs": 1795536000000,
-   "image": "",
-   "tags": [
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 60.0,
-   "headline": false
-  },
-  {
    "id": "bh3-167436",
    "title": "协同补给丨协同者「薇塔」开放获取",
    "summary": "参与至多60次补给必定获得S级协同者「薇塔」。前60次补给中，每参与10次补给均可获得装备补给卡×2，总共可得装备补给卡×12！",
@@ -4441,26 +4327,6 @@
    "headline": false
   },
   {
-   "id": "yh-265104-html",
-   "title": "《异环》TGA 2026提名答谢",
-   "summary": "《异环》有幸在【The Game Awards (TGA) 2026】中获得“年度最佳移动游戏”提名。我们深知，这份肯定离不开鉴定师长久以来的关注与支持。每一份陪伴都让我们倍感珍惜，在此由衷感谢大家一路同行。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261118/265104.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-18T00:00:00+08:00",
-   "publishedTs": 1794931200000,
-   "image": "",
-   "tags": [
-    "公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
    "id": "arknights-2808",
    "title": "[活动预告]SideStory「雪山降临1101」复刻即将开启",
    "summary": "一、SideStory「雪山降临1101」限时复刻开启活动时间：11月22日 04:00 - 12月06日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「雪山降临1101」活动关卡，玩",
@@ -4565,29 +4431,6 @@
     "活动介绍"
    ],
    "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "yh-265045-html",
-   "title": "《异环》11月13日不停服更新公告",
-   "summary": "服务器预计于11月13日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261113/265045.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-13T00:00:00+08:00",
-   "publishedTs": 1794499200000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -4952,29 +4795,6 @@
    "headline": false
   },
   {
-   "id": "yh-264931-html",
-   "title": "《异环》11月6日不停服更新公告",
-   "summary": "服务器预计于11月6日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。本次更新不会影响正常游戏进程，更新期间可能出现短暂闪断，届时重新登录游戏即可完成更新。由此给您带来的不便，项目组深感歉意！",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261106/264931.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-06T00:00:00+08:00",
-   "publishedTs": 1793894400000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
    "id": "zzz-167256",
    "title": "《绝区零》对iPhone Duo机型的适配说明",
    "summary": "《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。",
@@ -5073,29 +4893,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "yh-264869-html",
-   "title": "《异环》1.5版本「致电，空想迷数」更新公告",
-   "summary": "《异环》计划将于11月5日06:00 – 11:00进行版本更新维护。本次更新维护完成后，将开启全新1.5版本「致电，空想迷数」。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261104/264869.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-04T00:00:00+08:00",
-   "publishedTs": 1793721600000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
