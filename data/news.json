@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-25T11:07:17+08:00",
-  "generatedTs": 1798168037625,
+  "generatedAt": "2026-12-25T11:10:56+08:00",
+  "generatedTs": 1798168256772,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 258,
-  "todayCount": 11,
-  "officialCount": 232,
+  "total": 263,
+  "todayCount": 12,
+  "officialCount": 237,
   "mediaCount": 26,
   "headlineIds": [
    "starrail-1499",
@@ -34,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 142
+    "count": 147
    },
    {
     "name": "库洛游戏",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2222,
+    "tookMs": 2073,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -87,14 +87,14 @@
     "kind": "official",
     "home": "https://sr.mihoyo.com/news",
     "color": "#8c7dff",
-    "count": 11,
-    "fetchedCount": 0,
+    "count": 16,
+    "fetchedCount": 20,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 1473,
     "latestAt": "2026-12-24T12:00:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "zzz",
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3236,
+    "tookMs": 4536,
     "latestAt": "2026-12-24T18:00:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1566,
+    "tookMs": 1567,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1518,
+    "tookMs": 1252,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 605,
+    "tookMs": 412,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3300,
+    "tookMs": 3223,
     "latestAt": "2026-12-24T19:30:00+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1749,
+    "tookMs": 2426,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 823,
+    "tookMs": 2703,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -245,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 14057,
+    "tookMs": 14799,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1184,
+    "tookMs": 1253,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 565,
+    "tookMs": 953,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3119,
+    "tookMs": 3718,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1684,
+    "tookMs": 1792,
     "latestAt": "2026-12-25T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 989,
+    "tookMs": 1169,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -343,13 +343,13 @@
     "home": "http://www.gamelook.com.cn/",
     "color": "#ff7a59",
     "count": 8,
-    "fetchedCount": 0,
+    "fetchedCount": 8,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 5349,
-    "latestAt": "2026-12-24T09:52:15+08:00",
-    "error": "HTTPError: HTTP Error 502: Bad Gateway"
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 3338,
+    "latestAt": "2026-12-25T09:02:53+08:00",
+    "error": null
    },
    {
     "id": "gematsu",
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 320,
+    "tookMs": 147,
     "latestAt": "2026-12-24T12:32:27+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 137,
+    "tookMs": 79,
     "latestAt": "2026-12-24T18:15:31+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 769,
-    "latestAt": "2026-12-25T11:06:55+08:00",
+    "tookMs": 1292,
+    "latestAt": "2026-12-25T11:10:34+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T11:06:55+08:00",
-   "publishedTs": 1798168015000,
+   "publishedAt": "2026-12-25T11:10:34+08:00",
+   "publishedTs": 1798168234000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T11:06:55+08:00",
-   "publishedTs": 1798168015000,
+   "publishedAt": "2026-12-25T11:10:34+08:00",
+   "publishedTs": 1798168234000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,13 +457,33 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T11:06:55+08:00",
-   "publishedTs": 1798168015000,
+   "publishedAt": "2026-12-25T11:10:34+08:00",
+   "publishedTs": 1798168234000,
    "image": "",
    "tags": [
     "媒体"
    ],
    "score": 34.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-609617",
+   "title": "AI摧毁线上电竞？Cygame《影之诗》防AI作弊，强制选手“直播身体手部操作”",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/Cygames在经历了上半个月AI作弊与服务器入侵的灾难后，接下来半月的时间cy也开始缝缝补补。 上半月，Cygames因服务器遭未授权访问而停服的游戏陆续在迁移数据与恢复服务外。官方对《影之诗：超凡世界》的玩家AI刷榜事件也逐渐开始回应。…",
+   "url": "http://www.gamelook.com.cn/2026/12/609617/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "活动",
+   "publishedAt": "2026-12-25T09:02:53+08:00",
+   "publishedTs": 1798160573000,
+   "image": "https://img.gamelook.com.cn/2026/12/yzc001.jpg",
+   "tags": [
+    "更新维护"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -1521,26 +1541,6 @@
    "image": "https://img.gamelook.com.cn/2026/12/YR1.jpg",
    "tags": [
     "媒体"
-   ],
-   "score": 21.0,
-   "headline": false
-  },
-  {
-   "id": "gamelook-p-www-gamelook-com-cn-2026-12-609118",
-   "title": "米哈游殷春波：AI数智时代的变与不变，技术铸器，文化铸魂",
-   "summary": "【GameLook专稿，围巾允许禁止转载！】 GameLook报道/12月16日-20日，2026年度中国游戏产业年会在上海市徐汇区西岸国际会展中心举办。 在12月18日下午的游戏产业年会大会上，米哈游企业发展总裁殷春波做了主题为《技术铸器，文化铸魂：数智时代的变与不变》的分享。…",
-   "url": "http://www.gamelook.com.cn/2026/12/609118/",
-   "sourceId": "gamelook",
-   "source": "GameLook",
-   "company": "行业媒体",
-   "game": "行业",
-   "kind": "media",
-   "category": "媒体",
-   "publishedAt": "2026-12-21T09:00:31+08:00",
-   "publishedTs": 1797814831000,
-   "image": "https://img.gamelook.com.cn/2026/12/mhyc001.jpg",
-   "tags": [
-    "行业观察"
    ],
    "score": 21.0,
    "headline": false
@@ -2682,6 +2682,48 @@
     "活动福利"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1444",
+   "title": "4.8版本「来自胶卷的旅客」专题展示页现已上线",
+   "summary": "资讯｜4.8版本「来自胶卷的旅客」专题展示页现已上线",
+   "url": "https://sr.mihoyo.com/news/1444",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-11T20:20:00+08:00",
+   "publishedTs": 1796991600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/07/3c188b2c8f30aefdf75b91ff3f3c3280_6104966484427027332.png",
+   "tags": [
+    "版本",
+    "资讯"
+   ],
+   "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1437",
+   "title": "4.8版本商店上新",
+   "summary": "资讯｜4.8版本商店上新",
+   "url": "https://sr.mihoyo.com/news/1437",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-11T19:50:00+08:00",
+   "publishedTs": 1796989800000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/3472221c60187d981e39ed71cc377ad6_5646818548735719464_transformed.png",
+   "tags": [
+    "活动",
+    "资讯"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -4368,6 +4410,29 @@
    "headline": false
   },
   {
+   "id": "starrail-1480",
+   "title": "Fate[UBW] 联动跃迁说明",
+   "summary": "Fate[UBW] 联动跃迁说明",
+   "url": "https://sr.mihoyo.com/news/1480",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-11T07:00:00+08:00",
+   "publishedTs": 1794351600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "官方公告",
+    "公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167307",
    "title": "晚秋拾光丨参与活动获取3★圣痕等奖励",
    "summary": "参与翻牌连线玩法，可获取3★圣痕「定格时光·翩影（上）」等奖励！",
@@ -4823,6 +4888,26 @@
     "活动公告"
    ],
    "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1405",
+   "title": "「货币战争•入画奇航」全新赛季来袭！",
+   "summary": "资讯｜「货币战争•入画奇航」全新赛季来袭！",
+   "url": "https://sr.mihoyo.com/news/1405",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-01T12:00:00+08:00",
+   "publishedTs": 1793505600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/7aafdbd21209db4795f1cc2cad3a8bda_949543041806737323_transformed.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
    "headline": false
   },
   {
@@ -5532,6 +5617,27 @@
     "活动福利"
    ],
    "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1411",
+   "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
+   "summary": "跃迁记录统计上线官方小程序",
+   "url": "https://sr.mihoyo.com/news/1411",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-26T14:00:00+08:00",
+   "publishedTs": 1787724000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/08/20/088dcfabd029fa258bd4254b30a48dac_2248210473671325903_transformed.png",
+   "tags": [
+    "新角色",
+    "公告"
+   ],
+   "score": 52.0,
    "headline": false
   },
   {
