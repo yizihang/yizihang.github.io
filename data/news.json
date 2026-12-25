@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-25T11:14:18+08:00",
-  "generatedTs": 1798168458518,
+  "generatedAt": "2026-12-25T11:17:56+08:00",
+  "generatedTs": 1798168676469,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 300,
-  "todayCount": 12,
-  "officialCount": 274,
+  "total": 292,
+  "todayCount": 13,
+  "officialCount": 266,
   "mediaCount": 26,
   "headlineIds": [
    "starrail-1499",
@@ -21,7 +21,6 @@
    "崩坏学园2",
    "崩坏：星穹铁道",
    "异环",
-   "战双帕弥什",
    "明日方舟",
    "明日方舟：终末地",
    "星布谷地",
@@ -38,7 +37,7 @@
    },
    {
     "name": "库洛游戏",
-    "count": 49
+    "count": 41
    },
    {
     "name": "鹰角网络",
@@ -75,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1589,
+    "tookMs": 1754,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +91,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1111,
+    "tookMs": 1023,
     "latestAt": "2026-12-24T12:00:00+08:00",
     "error": null
    },
@@ -109,7 +108,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4603,
+    "tookMs": 4105,
     "latestAt": "2026-12-24T18:00:00+08:00",
     "error": null
    },
@@ -126,7 +125,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1795,
+    "tookMs": 1696,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -143,8 +142,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1438,
-    "latestAt": "2026-12-18T00:00:00+08:00",
+    "tookMs": 1289,
+    "latestAt": "2026-12-25T00:00:00+08:00",
     "error": null
    },
    {
@@ -160,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 284,
+    "tookMs": 345,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +176,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3486,
+    "tookMs": 3382,
     "latestAt": "2026-12-24T19:30:00+08:00",
     "error": null
    },
@@ -194,7 +193,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3429,
+    "tookMs": 2948,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -206,14 +205,14 @@
     "kind": "official",
     "home": "https://pns.kurogames.com/news",
     "color": "#ff8a5b",
-    "count": 8,
-    "fetchedCount": 181,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2867,
-    "latestAt": "2026-12-15T18:09:40+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "arknights",
@@ -228,7 +227,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2000,
+    "tookMs": 1762,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -245,7 +244,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2621,
+    "tookMs": 2566,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -262,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1178,
+    "tookMs": 1219,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 558,
+    "tookMs": 476,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +295,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4361,
+    "tookMs": 6422,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2279,
+    "tookMs": 2194,
     "latestAt": "2026-12-25T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1273,
+    "tookMs": 1222,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -347,7 +346,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3408,
+    "tookMs": 3972,
     "latestAt": "2026-12-25T09:02:53+08:00",
     "error": null
    },
@@ -364,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 178,
+    "tookMs": 186,
     "latestAt": "2026-12-24T12:32:27+08:00",
     "error": null
    },
@@ -381,7 +380,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 85,
+    "tookMs": 113,
     "latestAt": "2026-12-24T18:15:31+08:00",
     "error": null
    },
@@ -398,8 +397,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1145,
-    "latestAt": "2026-12-25T11:14:13+08:00",
+    "tookMs": 1110,
+    "latestAt": "2026-12-25T11:17:34+08:00",
     "error": null
    }
   ],
@@ -417,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T11:14:13+08:00",
-   "publishedTs": 1798168453000,
+   "publishedAt": "2026-12-25T11:17:34+08:00",
+   "publishedTs": 1798168654000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T11:14:13+08:00",
-   "publishedTs": 1798168453000,
+   "publishedAt": "2026-12-25T11:17:34+08:00",
+   "publishedTs": 1798168654000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T11:14:13+08:00",
-   "publishedTs": 1798168453000,
+   "publishedAt": "2026-12-25T11:17:34+08:00",
+   "publishedTs": 1798168654000,
    "image": "",
    "tags": [
     "媒体"
@@ -484,6 +483,27 @@
     "更新维护"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "bh2-20104989",
+   "title": "13.4 版本问卷",
+   "summary": "《崩坏学园2》官方最新公告｜13.4 版本问卷",
+   "url": "https://www.benghuai.com/news/?para=1_20104989",
+   "sourceId": "bh2",
+   "source": "崩坏学园2官网",
+   "company": "米哈游",
+   "game": "崩坏学园2",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-25T00:00:00+08:00",
+   "publishedTs": 1798128000000,
+   "image": "",
+   "tags": [
+    "官方公告",
+    "最新公告"
+   ],
+   "score": 62.0,
    "headline": false
   },
   {
@@ -2223,48 +2243,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5943",
-   "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "url": "https://pns.kurogames.com/news/5943",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:09:40+08:00",
-   "publishedTs": 1797329380000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/izdcermuvou283vl96-1797329441504.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5939",
-   "title": "《愿你生于明日》版本更新公告",
-   "summary": "《愿你生于明日》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5939",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:07:54+08:00",
-   "publishedTs": 1797329274000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/o1tnn1keha1cti25ju-1797320632310.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
    "id": "bh3-168364",
    "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
    "summary": "「一槌定暴富！」活动开启，舰长需要根据情报判断藏品价值，以尽可能低的报价竞得藏品，赚取收益。完成活动任务可获取水晶、根源棱镜等奖励！",
@@ -2877,22 +2855,22 @@
   {
    "id": "bh2-20103562",
    "title": "乌合之心",
-   "summary": "《崩坏学园2》官方最新公告｜乌合之心",
+   "summary": "《崩坏学园2》官方活动介绍｜乌合之心",
    "url": "https://www.benghuai.com/news/?para=1_20103562",
    "sourceId": "bh2",
    "source": "崩坏学园2官网",
    "company": "米哈游",
    "game": "崩坏学园2",
    "kind": "official",
-   "category": "资讯",
+   "category": "活动",
    "publishedAt": "2026-12-11T00:00:00+08:00",
    "publishedTs": 1796918400000,
    "image": "",
    "tags": [
-    "官方公告",
-    "最新公告"
+    "活动福利",
+    "活动介绍"
    ],
-   "score": 38.0,
+   "score": 50.0,
    "headline": false
   },
   {
@@ -4431,27 +4409,6 @@
    "headline": false
   },
   {
-   "id": "bh2-20104718",
-   "title": "斯坦因秘境",
-   "summary": "《崩坏学园2》官方活动介绍｜斯坦因秘境",
-   "url": "https://www.benghuai.com/news/?para=1_20104718",
-   "sourceId": "bh2",
-   "source": "崩坏学园2官网",
-   "company": "米哈游",
-   "game": "崩坏学园2",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-13T00:00:00+08:00",
-   "publishedTs": 1794499200000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "活动介绍"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "yh-265045-html",
    "title": "《异环》11月13日不停服更新公告",
    "summary": "服务器预计于11月13日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。",
@@ -5040,48 +4997,6 @@
     "活动福利"
    ],
    "score": 48.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5687",
-   "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "url": "https://pns.kurogames.com/news/5687",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:27:52+08:00",
-   "publishedTs": 1793698072000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/eolsyxqhsws8l8vi1w-1793698130000.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5682",
-   "title": "《流光抛诸寰宇》版本更新公告",
-   "summary": "《流光抛诸寰宇》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5682",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:26:05+08:00",
-   "publishedTs": 1793697965000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/4xjjmc9ni473i18wpq-1793689414144.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -5804,27 +5719,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5479",
-   "title": "《战双帕弥什》新版本「远信回响」PV公开",
-   "summary": "《战双帕弥什》新版本「远信回响」PV公开",
-   "url": "https://pns.kurogames.com/news/5479",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-24T09:41:40+08:00",
-   "publishedTs": 1790214100000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790179200000/qzj6jdw7jggryl37fw-1790214202411.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5477",
    "title": "《鸣潮》3.7版本更新维护预告",
    "summary": "《鸣潮》3.7版本更新维护预告",
@@ -5866,27 +5760,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5467",
-   "title": "《远信回响》版本更新公告",
-   "summary": "《远信回响》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5467",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-22T18:03:43+08:00",
-   "publishedTs": 1790071423000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790006400000/jwv5o8t8cae5cu3brt-1790068680095.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -5986,26 +5859,6 @@
    "category": "公告",
    "publishedAt": "2026-09-16T00:00:00+08:00",
    "publishedTs": 1789488000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5441",
-   "title": "九游联运渠道停运公告",
-   "summary": "九游联运渠道停运公告",
-   "url": "https://pns.kurogames.com/news/5441",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-09-15T12:29:45+08:00",
-   "publishedTs": 1789446585000,
    "image": "",
    "tags": [
     "官方公告"
@@ -6321,27 +6174,6 @@
     "新闻"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5306",
-   "title": "《歧海循光》版本更新公告",
-   "summary": "《歧海循光》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5306",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-08-17T19:16:02+08:00",
-   "publishedTs": 1786965362000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1786896000000/v29f3sxshwusl1iptz-1786949746351.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
