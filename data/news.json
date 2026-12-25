@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-25T10:59:51+08:00",
-  "generatedTs": 1798167591456,
+  "generatedAt": "2026-12-25T11:03:24+08:00",
+  "generatedTs": 1798167804065,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 301,
-  "todayCount": 12,
+  "total": 300,
+  "todayCount": 11,
   "officialCount": 274,
-  "mediaCount": 27,
+  "mediaCount": 26,
   "headlineIds": [
    "starrail-1499",
    "starrail-1531",
@@ -58,7 +58,7 @@
    },
    {
     "name": "行业媒体",
-    "count": 27
+    "count": 26
    }
   ],
   "sources": [
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2515,
+    "tookMs": 1625,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 858,
+    "tookMs": 1733,
     "latestAt": "2026-12-24T12:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3542,
+    "tookMs": 3191,
     "latestAt": "2026-12-24T18:00:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1562,
+    "tookMs": 1435,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2206,
+    "tookMs": 5489,
     "latestAt": "2026-12-18T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 609,
+    "tookMs": 672,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2964,
+    "tookMs": 2976,
     "latestAt": "2026-12-24T19:30:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2305,
+    "tookMs": 3011,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1591,
+    "tookMs": 1615,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1280,
+    "tookMs": 1372,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -245,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 7185,
+    "tookMs": 7594,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1104,
+    "tookMs": 1145,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 441,
+    "tookMs": 371,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2945,
+    "tookMs": 3146,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1504,
+    "tookMs": 1541,
     "latestAt": "2026-12-25T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1108,
+    "tookMs": 1112,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -347,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2973,
+    "tookMs": 2838,
     "latestAt": "2026-12-24T09:52:15+08:00",
     "error": null
    },
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 232,
+    "tookMs": 235,
     "latestAt": "2026-12-24T12:32:27+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 77,
+    "tookMs": 59,
     "latestAt": "2026-12-24T18:15:31+08:00",
     "error": null
    },
@@ -393,13 +393,13 @@
     "kind": "media",
     "home": "https://www.4gamer.net/",
     "color": "#b6e34b",
-    "count": 4,
-    "fetchedCount": 4,
+    "count": 3,
+    "fetchedCount": 3,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 837,
-    "latestAt": "2026-12-25T10:59:44+08:00",
+    "tookMs": 685,
+    "latestAt": "2026-12-25T11:03:16+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T10:59:44+08:00",
-   "publishedTs": 1798167584000,
+   "publishedAt": "2026-12-25T11:03:16+08:00",
+   "publishedTs": 1798167796000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T10:59:44+08:00",
-   "publishedTs": 1798167584000,
+   "publishedAt": "2026-12-25T11:03:16+08:00",
+   "publishedTs": 1798167796000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,28 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T10:59:44+08:00",
-   "publishedTs": 1798167584000,
-   "image": "",
-   "tags": [
-    "媒体"
-   ],
-   "score": 34.0,
-   "headline": false
-  },
-  {
-   "id": "4gamer-er-net-games-622-G062211-20261221001",
-   "title": "巨大艦「ロドス」の登場で物語が加速する。「アークナイツ：エンドフィールド」Ver.2.0先行プレイ――新機能で途中からの復帰も快適に",
-   "summary": "「アークナイツ：エンドフィールド」のVer.2.0では，製薬会社「ロドス・アイランド」の拠点がある新天地「白亜原」が登場する。先行プレイで分かった，新オペレーター「ワルファリン」「ナンチー」の魅力や，新モード「破砕協約」，新たな工業体験の内容をお届けしよう。",
-   "url": "https://www.4gamer.net/games/622/G062211/20261221001/",
-   "sourceId": "4gamer",
-   "source": "4Gamer",
-   "company": "行业媒体",
-   "game": "行业",
-   "kind": "media",
-   "category": "媒体",
-   "publishedAt": "2026-12-25T10:59:44+08:00",
-   "publishedTs": 1798167584000,
+   "publishedAt": "2026-12-25T11:03:16+08:00",
+   "publishedTs": 1798167796000,
    "image": "",
    "tags": [
     "媒体"
@@ -1689,7 +1669,7 @@
     "新角色",
     "新闻"
    ],
-   "score": 53.0,
+   "score": 48.0,
    "headline": false
   },
   {
