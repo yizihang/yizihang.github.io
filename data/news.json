@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-25T22:13:42+08:00",
-  "generatedTs": 1798208022529,
+  "generatedAt": "2026-12-25T22:17:20+08:00",
+  "generatedTs": 1798208240347,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 278,
+  "total": 289,
   "todayCount": 7,
-  "officialCount": 253,
+  "officialCount": 264,
   "mediaCount": 25,
   "headlineIds": [
    "starrail-1499",
@@ -21,7 +21,6 @@
    "崩坏学园2",
    "崩坏：星穹铁道",
    "异环",
-   "战双帕弥什",
    "明日方舟",
    "明日方舟：终末地",
    "星布谷地",
@@ -34,11 +33,11 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 128
+    "count": 147
    },
    {
     "name": "库洛游戏",
-    "count": 47
+    "count": 39
    },
    {
     "name": "鹰角网络",
@@ -75,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1667,
+    "tookMs": 2134,
     "latestAt": "2026-12-21T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +91,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1003,
+    "tookMs": 1469,
     "latestAt": "2026-12-24T12:00:00+08:00",
     "error": null
    },
@@ -104,14 +103,14 @@
     "kind": "official",
     "home": "https://zzz.mihoyo.com/main/news",
     "color": "#d7ff3f",
-    "count": 7,
-    "fetchedCount": 0,
+    "count": 26,
+    "fetchedCount": 40,
     "ok": true,
-    "stale": true,
-    "usedCache": true,
-    "tookMs": 22000,
+    "stale": false,
+    "usedCache": false,
+    "tookMs": 11046,
     "latestAt": "2026-12-25T12:00:00+08:00",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "error": null
    },
    {
     "id": "bh3",
@@ -126,7 +125,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2612,
+    "tookMs": 3008,
     "latestAt": "2026-12-23T18:00:00+08:00",
     "error": null
    },
@@ -143,7 +142,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1193,
+    "tookMs": 1373,
     "latestAt": "2026-12-25T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 618,
+    "tookMs": 432,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +176,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3859,
+    "tookMs": 5322,
     "latestAt": "2026-12-24T19:30:00+08:00",
     "error": null
    },
@@ -194,7 +193,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2814,
+    "tookMs": 4955,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -206,14 +205,14 @@
     "kind": "official",
     "home": "https://pns.kurogames.com/news",
     "color": "#ff8a5b",
-    "count": 8,
-    "fetchedCount": 181,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2086,
-    "latestAt": "2026-12-15T18:09:40+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "arknights",
@@ -228,7 +227,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1600,
+    "tookMs": 1765,
     "latestAt": "2026-12-24T02:20:00+08:00",
     "error": null
    },
@@ -245,7 +244,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 9334,
+    "tookMs": 7278,
     "latestAt": "2026-12-22T12:00:00+08:00",
     "error": null
    },
@@ -262,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 937,
+    "tookMs": 1275,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 327,
+    "tookMs": 439,
     "latestAt": "2026-12-22T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +295,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3540,
+    "tookMs": 4375,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1887,
+    "tookMs": 1808,
     "latestAt": "2026-12-25T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": true,
-    "tookMs": 1072,
+    "tookMs": 1416,
     "latestAt": "2026-12-23T11:27:24+08:00",
     "error": null
    },
@@ -347,7 +346,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3032,
+    "tookMs": 10351,
     "latestAt": "2026-12-25T09:02:53+08:00",
     "error": null
    },
@@ -364,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 245,
+    "tookMs": 154,
     "latestAt": "2026-12-24T12:32:27+08:00",
     "error": null
    },
@@ -381,7 +380,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 113,
+    "tookMs": 82,
     "latestAt": "2026-12-24T18:15:31+08:00",
     "error": null
    },
@@ -398,8 +397,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 925,
-    "latestAt": "2026-12-25T22:13:20+08:00",
+    "tookMs": 1260,
+    "latestAt": "2026-12-25T22:16:58+08:00",
     "error": null
    }
   ],
@@ -417,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T22:13:20+08:00",
-   "publishedTs": 1798208000000,
+   "publishedAt": "2026-12-25T22:16:58+08:00",
+   "publishedTs": 1798208218000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T22:13:20+08:00",
-   "publishedTs": 1798208000000,
+   "publishedAt": "2026-12-25T22:16:58+08:00",
+   "publishedTs": 1798208218000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-25T22:13:20+08:00",
-   "publishedTs": 1798208000000,
+   "publishedAt": "2026-12-25T22:16:58+08:00",
+   "publishedTs": 1798208218000,
    "image": "",
    "tags": [
     "媒体"
@@ -2244,48 +2243,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5943",
-   "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "url": "https://pns.kurogames.com/news/5943",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:09:40+08:00",
-   "publishedTs": 1797329380000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/izdcermuvou283vl96-1797329441504.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5939",
-   "title": "《愿你生于明日》版本更新公告",
-   "summary": "《愿你生于明日》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5939",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:07:54+08:00",
-   "publishedTs": 1797329274000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/o1tnn1keha1cti25ju-1797320632310.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
    "id": "bh3-168364",
    "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
    "summary": "「一槌定暴富！」活动开启，舰长需要根据情报判断藏品价值，以尽可能低的报价竞得藏品，赚取收益。完成活动任务可获取水晶、根源棱镜等奖励！",
@@ -2303,6 +2260,26 @@
     "活动福利"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-168357",
+   "title": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台",
+   "summary": "《绝区零》耀嘉音全新单曲《十万次心跳》现已上架音乐平台。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168357",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-15T12:30:00+08:00",
+   "publishedTs": 1797309000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168357/53fc01d91e4ba505783435313866fbaa_5881610358336285379.png",
+   "tags": [
+    "版本PV"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -2710,6 +2687,27 @@
    "headline": false
   },
   {
+   "id": "zzz-168330",
+   "title": "「心意不可思议！」活动说明",
+   "summary": "查看「心笺留言」，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168330",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-14T12:00:00+08:00",
+   "publishedTs": 1797220800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168330/ffc059654de1356e6e756c230c516d3b_8030477752001820361.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1323233-html",
    "title": "「寻龙逐英」斗技赛年S2赛季12月21日开启",
    "summary": "赛季新启，群英荟萃。「寻龙逐英」斗技赛年S2赛季即将开启，赛程信息及活动情报奉上！",
@@ -2811,6 +2809,27 @@
     "官方公告"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-168305",
+   "title": "「先遣赏金-区域巡防」活动说明",
+   "summary": "「先遣赏金-区域巡防」活动期间，绳匠进入「区域巡防」，挑战并通过任意关卡即可获得双倍奖励！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/168305",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-11T12:00:00+08:00",
+   "publishedTs": 1796961600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/168305/b537f721243efbffa15052a6953eed41_242174167607088626.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -3145,6 +3164,27 @@
    "headline": false
   },
   {
+   "id": "zzz-167673",
+   "title": "「畅所欲言茶话会!」活动说明",
+   "summary": "完成活动委托，即可获得活动专属名片[茶话会主理人]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167673",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-07T12:00:00+08:00",
+   "publishedTs": 1796616000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167673/5b2efa847580ddf9cb6ed2ebf5a31ca8_2790975628610742855.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "bh2-20104740",
    "title": "阿撒托斯·混沌原核",
    "summary": "《崩坏学园2》官方祈愿信息｜阿撒托斯·混沌原核",
@@ -3187,6 +3227,26 @@
    "headline": false
   },
   {
+   "id": "zzz-167665",
+   "title": "Fairy独家情报丨「带来太阳的人」",
+   "summary": "「我无法为人们驱散所有的黑暗，但至少…我还可以告诉那些身陷黑暗之中的人们…该向何处前行。」",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167665",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-06T12:00:00+08:00",
+   "publishedTs": 1796529600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167665/74a14900b942d8b8a267a5524aa1e7c9_7961551114492243327.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_139686273e625389-html-type-0",
    "title": "4.0「應門者」版本活動一覽",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -3225,6 +3285,46 @@
     "游戏公告"
    ],
    "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167639",
+   "title": "《绝区零》3.4版本角色头像",
+   "summary": "挽昼&知更鸟&卡芙卡的头像现已公开，欢迎绳匠们使用~",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167639",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-04T12:30:00+08:00",
+   "publishedTs": 1796358600000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167639/be5cd579e774f6b6af224d379da0f96a_7031431261245945786.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167637",
+   "title": "3.4版本「迷宫诡域」玩法更新介绍（下篇）",
+   "summary": "本篇将带来的是3.4版本「迷宫诡域」新系统「解算拓金」与限时玩法「迷宫诡域：拍卖大亨」相关的介绍，让我们一起了解一下吧！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167637",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-12-04T12:00:00+08:00",
+   "publishedTs": 1796356800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167637/5ba89a7211b282930a1b96ddec6ea223_6195079128070406826.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 46.0,
    "headline": false
   },
   {
@@ -3409,6 +3509,27 @@
    "headline": false
   },
   {
+   "id": "zzz-167568",
+   "title": "3.4版本「长日终尽」更新公告",
+   "summary": "亲爱的绳匠：以下是3.4版本——「长日终尽」的更新与补偿内容。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167568",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-02T07:00:00+08:00",
+   "publishedTs": 1796166000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167568/8847567fd80ec0f3b497fbb5fc72c958_7595000746661485116.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "planet-167539",
    "title": "预下载开启，10000份杏鲍菇大放送！",
    "summary": "✨10000份真实杏鲍菇大放送！种星人前往官网活动页参与「杏鲍菇转转乐」活动，有机会获得真实杏鲍菇礼包！",
@@ -3451,6 +3572,68 @@
    "headline": false
   },
   {
+   "id": "zzz-167543",
+   "title": "「戏梦不知归处」活动说明",
+   "summary": "完成活动期间的限时奖励任务，即可获得联动专属邦布[「帕姆」]、[「仓鼠笼」访问器]、活动专属称号[追猎将启之时]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167543",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:30:00+08:00",
+   "publishedTs": 1796038200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167543/3f1c902a29bcd1faa70b27e079184c15_8084795523427164858.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167542",
+   "title": "新剧情：主线第三季第五章 「长日终尽」",
+   "summary": "绳匠完成相应的前置剧情后，即可解锁主线第三季第五章 「长日终尽」。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167542",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:10:00+08:00",
+   "publishedTs": 1796037000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167542/e468d088e01d2e746e6c64a350b5d6f1_7835979686548566197.png",
+   "tags": [
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167541",
+   "title": "3.4版本「商城」上新说明",
+   "summary": "3.4版本更新后，「商城」好物上新！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167541",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T19:00:00+08:00",
+   "publishedTs": 1796036400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167541/0927a99b229c50ffefac855c898e4e77_1696153563489014180.png",
+   "tags": [
+    "版本更新",
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167540",
    "title": "11月30日外挂使用封禁名单",
    "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
@@ -3465,6 +3648,27 @@
    "publishedTs": 1796036400000,
    "image": "https://fastcdn.mihoyo.com/content-v2/bh3/166323/ca03d02e7379f69fae9d9dffa9dd1b8b_6077038646484999823.png",
    "tags": [
+    "官方公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167525",
+   "title": "「点映返礼」活动说明",
+   "summary": "活动期间，绳匠购买[菲林底片]、[丽都城募]、现金[礼包]、[绳网会员]等均可获取一定数量的纪念票根，累计获取纪念票根可解锁对应档位奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167525",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T14:00:00+08:00",
+   "publishedTs": 1796018400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167525/2f3de27b49ec4f1e49e6369ae621bc47_4651053506162411515.png",
+   "tags": [
+    "活动福利",
     "官方公告"
    ],
    "score": 50.0,
@@ -3490,6 +3694,50 @@
     "官方公告"
    ],
    "score": 72.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167524",
+   "title": "3.4版本限时频段",
+   "summary": "亲爱的绳匠：本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167524",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T12:10:00+08:00",
+   "publishedTs": 1796011800000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167524/e1df1e107d8b71cc00d4f83d4f7b0ef0_5122991084645187670.png",
+   "tags": [
+    "版本更新",
+    "新角色",
+    "活动福利"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167523",
+   "title": "3.4版本「长日终尽」预下载开启&更新通知",
+   "summary": "3.4版本预下载现已开启，绳匠可按照如下指引提前下载部分资源，在版本更新维护结束后更快进入游戏。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167523",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-30T12:00:00+08:00",
+   "publishedTs": 1796011200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/165990/dddd48692c89b663ba9f3178655c0d70_7287725531874370638.png",
+   "tags": [
+    "版本更新",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 50.0,
    "headline": false
   },
   {
@@ -4119,6 +4367,28 @@
    "headline": false
   },
   {
+   "id": "zzz-167335",
+   "title": "「修复吧！漂流画集」活动说明",
+   "summary": "• 完成活动拼图，即可获得[菲林]、[邦布券]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167335",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-13T12:00:00+08:00",
+   "publishedTs": 1794542400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167335/fdaa735d6c4e71f566c46424f3c424b3_4983685937397617521.png",
+   "tags": [
+    "活动福利",
+    "更新维护",
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "yh-265045-html",
    "title": "《异环》11月13日不停服更新公告",
    "summary": "服务器预计于11月13日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。",
@@ -4227,6 +4497,26 @@
    "headline": false
   },
   {
+   "id": "zzz-167302",
+   "title": "3.3版本「商城」上新说明",
+   "summary": "3.3版本下期更新后，「商城」好物上新！",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167302",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-10T12:00:00+08:00",
+   "publishedTs": 1794283200000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167302/7a9cf9ed365543b95638ab51f9a94021_40331313022942919.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "wuwa-5755",
    "title": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
    "summary": "《鸣潮》共鸣者「莉莉」PV | 忘记恐惧",
@@ -4267,6 +4557,48 @@
     "新闻"
    ],
    "score": 50.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167289",
+   "title": "「跛脚乌鸦奇踪记」活动说明",
+   "summary": "完成活动委托，即可获得[调律校音器]、[菲林]和各类养成材料奖励。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167289",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T14:15:00+08:00",
+   "publishedTs": 1794204900000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167289/6010cecfa4b28c9403260fdf30bab60b_1742252227947351921.png",
+   "tags": [
+    "活动福利",
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
+   "id": "zzz-167288",
+   "title": "3.3版本限时频段（下期）",
+   "summary": "本期代理人与音擎调频活动时间为：2026/11/11 12:00 ~ 2026/12/01 14:59",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167288",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-09T14:00:00+08:00",
+   "publishedTs": 1794204000000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167288/195daa7d683becc7c2909d5ea1bfc07c_497511759272039382.png",
+   "tags": [
+    "新角色",
+    "活动福利"
+   ],
+   "score": 40.0,
    "headline": false
   },
   {
@@ -4464,6 +4796,26 @@
    "headline": false
   },
   {
+   "id": "zzz-167256",
+   "title": "《绝区零》对iPhone Duo机型的适配说明",
+   "summary": "《绝区零》现已支持对iPhone Duo机型的适配，有需要的绳匠请前往App Store搜索《绝区零》，手动选择更新至3.3.1版本后即可体验相关适配功能。",
+   "url": "https://zzz.mihoyo.com/main/news/detail/167256",
+   "sourceId": "zzz",
+   "source": "绝区零官网",
+   "company": "米哈游",
+   "game": "绝区零",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-11-05T14:00:00+08:00",
+   "publishedTs": 1793858400000,
+   "image": "https://fastcdn.mihoyo.com/content-v2/nap/167256/ff9c715499aaa9553c4b71b51a235214_1937368197607004807.png",
+   "tags": [
+    "官方公告"
+   ],
+   "score": 40.0,
+   "headline": false
+  },
+  {
    "id": "re1999--page-new_98b2ee830881ef1a-html-type-0",
    "title": "2026/11/5 已知問題說明(已修復)",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -4625,48 +4977,6 @@
     "活动福利"
    ],
    "score": 48.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5687",
-   "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "url": "https://pns.kurogames.com/news/5687",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:27:52+08:00",
-   "publishedTs": 1793698072000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/eolsyxqhsws8l8vi1w-1793698130000.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5682",
-   "title": "《流光抛诸寰宇》版本更新公告",
-   "summary": "《流光抛诸寰宇》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5682",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:26:05+08:00",
-   "publishedTs": 1793697965000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/4xjjmc9ni473i18wpq-1793689414144.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -5389,27 +5699,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5479",
-   "title": "《战双帕弥什》新版本「远信回响」PV公开",
-   "summary": "《战双帕弥什》新版本「远信回响」PV公开",
-   "url": "https://pns.kurogames.com/news/5479",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-24T09:41:40+08:00",
-   "publishedTs": 1790214100000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790179200000/qzj6jdw7jggryl37fw-1790214202411.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5477",
    "title": "《鸣潮》3.7版本更新维护预告",
    "summary": "《鸣潮》3.7版本更新维护预告",
@@ -5451,27 +5740,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5467",
-   "title": "《远信回响》版本更新公告",
-   "summary": "《远信回响》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5467",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-22T18:03:43+08:00",
-   "publishedTs": 1790071423000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790006400000/jwv5o8t8cae5cu3brt-1790068680095.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -5571,26 +5839,6 @@
    "category": "公告",
    "publishedAt": "2026-09-16T00:00:00+08:00",
    "publishedTs": 1789488000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5441",
-   "title": "九游联运渠道停运公告",
-   "summary": "九游联运渠道停运公告",
-   "url": "https://pns.kurogames.com/news/5441",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-09-15T12:29:45+08:00",
-   "publishedTs": 1789446585000,
    "image": "",
    "tags": [
     "官方公告"
@@ -5906,27 +6154,6 @@
     "新闻"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5306",
-   "title": "《歧海循光》版本更新公告",
-   "summary": "《歧海循光》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5306",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-08-17T19:16:02+08:00",
-   "publishedTs": 1786965362000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1786896000000/v29f3sxshwusl1iptz-1786949746351.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
