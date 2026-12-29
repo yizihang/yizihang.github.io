@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-30T03:58:28+08:00",
-  "generatedTs": 1798574308036,
+  "generatedAt": "2026-12-30T04:01:54+08:00",
+  "generatedTs": 1798574514192,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 305,
+  "total": 304,
   "todayCount": 17,
-  "officialCount": 270,
+  "officialCount": 269,
   "mediaCount": 35,
   "headlineIds": [
    "endfield-8533",
@@ -34,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 146
+    "count": 145
    },
    {
     "name": "库洛游戏",
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1748,
+    "tookMs": 1895,
     "latestAt": "2026-12-29T12:00:00+08:00",
     "error": null
    },
@@ -87,12 +87,12 @@
     "kind": "official",
     "home": "https://sr.mihoyo.com/news",
     "color": "#8c7dff",
-    "count": 14,
-    "fetchedCount": 18,
+    "count": 13,
+    "fetchedCount": 17,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1122,
+    "tookMs": 1295,
     "latestAt": "2026-12-24T12:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4405,
+    "tookMs": 10267,
     "latestAt": "2026-12-29T12:15:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1918,
+    "tookMs": 5490,
     "latestAt": "2026-12-28T19:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1219,
+    "tookMs": 1299,
     "latestAt": "2026-12-28T10:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 547,
+    "tookMs": 343,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3694,
+    "tookMs": 7647,
     "latestAt": "2026-12-24T19:30:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3826,
+    "tookMs": 3412,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 10669,
+    "tookMs": 1765,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1666,
+    "tookMs": 1973,
     "latestAt": "2026-12-28T17:00:00+08:00",
     "error": null
    },
@@ -245,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3225,
+    "tookMs": 2009,
     "latestAt": "2026-12-29T20:30:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1155,
+    "tookMs": 1230,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 412,
+    "tookMs": 232,
     "latestAt": "2026-12-29T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4060,
+    "tookMs": 3894,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1861,
+    "tookMs": 7733,
     "latestAt": "2026-12-30T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1447,
+    "tookMs": 1291,
     "latestAt": "2026-12-29T11:04:25+08:00",
     "error": null
    },
@@ -347,7 +347,7 @@
     "ok": true,
     "stale": true,
     "usedCache": true,
-    "tookMs": 7209,
+    "tookMs": 8451,
     "latestAt": "2026-12-29T11:01:55+08:00",
     "error": "HTTPError: HTTP Error 502: Bad Gateway"
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 128,
+    "tookMs": 142,
     "latestAt": "2026-12-25T18:07:00+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1056,
-    "latestAt": "2026-12-30T03:58:17+08:00",
+    "tookMs": 1140,
+    "latestAt": "2026-12-30T04:01:43+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-30T03:58:17+08:00",
-   "publishedTs": 1798574297000,
+   "publishedAt": "2026-12-30T04:01:43+08:00",
+   "publishedTs": 1798574503000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-30T03:58:17+08:00",
-   "publishedTs": 1798574297000,
+   "publishedAt": "2026-12-30T04:01:43+08:00",
+   "publishedTs": 1798574503000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-30T03:58:17+08:00",
-   "publishedTs": 1798574297000,
+   "publishedAt": "2026-12-30T04:01:43+08:00",
+   "publishedTs": 1798574503000,
    "image": "",
    "tags": [
     "媒体"
@@ -524,7 +524,7 @@
    "tags": [
     "新角色"
    ],
-   "score": 34.0,
+   "score": 28.0,
    "headline": false
   },
   {
@@ -3308,27 +3308,6 @@
     "千星奇域"
    ],
    "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "starrail-1444",
-   "title": "4.8版本「来自胶卷的旅客」专题展示页现已上线",
-   "summary": "资讯｜4.8版本「来自胶卷的旅客」专题展示页现已上线",
-   "url": "https://sr.mihoyo.com/news/1444",
-   "sourceId": "starrail",
-   "source": "星穹铁道官网",
-   "company": "米哈游",
-   "game": "崩坏：星穹铁道",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-11T20:20:00+08:00",
-   "publishedTs": 1796991600000,
-   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/07/3c188b2c8f30aefdf75b91ff3f3c3280_6104966484427027332.png",
-   "tags": [
-    "版本",
-    "资讯"
-   ],
-   "score": 80.0,
    "headline": false
   },
   {
