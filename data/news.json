@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-30T09:38:54+08:00",
-  "generatedTs": 1798594734843,
+  "generatedAt": "2026-12-30T09:42:16+08:00",
+  "generatedTs": 1798594936012,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 301,
-  "todayCount": 16,
+  "total": 302,
+  "todayCount": 17,
   "officialCount": 269,
-  "mediaCount": 32,
+  "mediaCount": 33,
   "headlineIds": [
    "endfield-8533",
    "genshin-22045",
@@ -58,7 +58,7 @@
    },
    {
     "name": "行业媒体",
-    "count": 32
+    "count": 33
    }
   ],
   "sources": [
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1487,
+    "tookMs": 1924,
     "latestAt": "2026-12-29T12:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1036,
+    "tookMs": 1390,
     "latestAt": "2026-12-24T12:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4050,
+    "tookMs": 3440,
     "latestAt": "2026-12-29T12:15:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1823,
+    "tookMs": 1578,
     "latestAt": "2026-12-28T19:00:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1276,
+    "tookMs": 1408,
     "latestAt": "2026-12-28T10:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 352,
+    "tookMs": 346,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3499,
+    "tookMs": 3036,
     "latestAt": "2026-12-24T19:30:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2614,
+    "tookMs": 3594,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3070,
+    "tookMs": 1921,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2731,
+    "tookMs": 2694,
     "latestAt": "2026-12-28T17:00:00+08:00",
     "error": null
    },
@@ -245,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1962,
+    "tookMs": 2199,
     "latestAt": "2026-12-29T20:30:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1115,
+    "tookMs": 1195,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1092,
+    "tookMs": 1093,
     "latestAt": "2026-12-29T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3938,
+    "tookMs": 3613,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1674,
+    "tookMs": 1825,
     "latestAt": "2026-12-30T00:00:00+08:00",
     "error": null
    },
@@ -330,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1321,
+    "tookMs": 1115,
     "latestAt": "2026-12-29T11:04:25+08:00",
     "error": null
    },
@@ -342,13 +342,13 @@
     "kind": "media",
     "home": "http://www.gamelook.com.cn/",
     "color": "#ff7a59",
-    "count": 13,
-    "fetchedCount": 13,
+    "count": 14,
+    "fetchedCount": 14,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 7066,
-    "latestAt": "2026-12-29T11:01:55+08:00",
+    "tookMs": 4070,
+    "latestAt": "2026-12-30T09:40:42+08:00",
     "error": null
    },
    {
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 213,
+    "tookMs": 167,
     "latestAt": "2026-12-29T22:00:33+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 127,
+    "tookMs": 80,
     "latestAt": "2026-12-25T18:07:00+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1126,
-    "latestAt": "2026-12-30T09:38:47+08:00",
+    "tookMs": 1223,
+    "latestAt": "2026-12-30T09:42:11+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-30T09:38:47+08:00",
-   "publishedTs": 1798594727000,
+   "publishedAt": "2026-12-30T09:42:11+08:00",
+   "publishedTs": 1798594931000,
    "image": "",
    "tags": [
     "媒体"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-30T09:38:47+08:00",
-   "publishedTs": 1798594727000,
+   "publishedAt": "2026-12-30T09:42:11+08:00",
+   "publishedTs": 1798594931000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,13 +457,35 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-30T09:38:47+08:00",
-   "publishedTs": 1798594727000,
+   "publishedAt": "2026-12-30T09:42:11+08:00",
+   "publishedTs": 1798594931000,
    "image": "",
    "tags": [
     "媒体"
    ],
    "score": 34.0,
+   "headline": false
+  },
+  {
+   "id": "gamelook-p-www-gamelook-com-cn-2026-12-609923",
+   "title": "鹰角第二增长曲线！《终末地》一周年团队破千人、新总部9万平，2.0继续开大",
+   "summary": "【GameLook专稿，禁止转载！】 GameLook报道/年关将至，又到了一年一度的复盘环节。对于国内二游市场而言，今年毫无疑问是一个超级大年，除了老旗舰产品依旧维持着稳定表现以外，大量新旗舰级二游都在今年上线，此外还有多款游戏在今年启动了测试，预计明年上线，甚至还有更多二游新项目也在今年首曝。…",
+   "url": "http://www.gamelook.com.cn/2026/12/609923/",
+   "sourceId": "gamelook",
+   "source": "GameLook",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "活动",
+   "publishedAt": "2026-12-30T09:40:42+08:00",
+   "publishedTs": 1798594842000,
+   "image": "https://img.gamelook.com.cn/2026/12/YJ1-2.jpg",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "行业观察"
+   ],
+   "score": 70.0,
    "headline": false
   },
   {
