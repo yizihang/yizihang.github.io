@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2027-01-01T06:23:41+08:00",
-  "generatedTs": 1798755821388,
+  "generatedAt": "2027-01-01T06:27:01+08:00",
+  "generatedTs": 1798756021841,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 299,
+  "total": 310,
   "todayCount": 22,
-  "officialCount": 262,
+  "officialCount": 273,
   "mediaCount": 37,
   "headlineIds": [
    "endfield-8533",
@@ -19,6 +19,7 @@
    "原神",
    "崩坏3",
    "崩坏学园2",
+   "崩坏：星穹铁道",
    "异环",
    "战双帕弥什",
    "明日方舟",
@@ -33,7 +34,7 @@
   "companies": [
    {
     "name": "米哈游",
-    "count": 138
+    "count": 149
    },
    {
     "name": "库洛游戏",
@@ -74,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1683,
+    "tookMs": 1949,
     "latestAt": "2026-12-31T16:00:00+08:00",
     "error": null
    },
@@ -86,14 +87,14 @@
     "kind": "official",
     "home": "https://sr.mihoyo.com/news",
     "color": "#8c7dff",
-    "count": 0,
-    "fetchedCount": 0,
-    "ok": false,
+    "count": 11,
+    "fetchedCount": 15,
+    "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 22000,
-    "latestAt": "",
-    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
+    "tookMs": 1009,
+    "latestAt": "2026-12-23T07:00:00+08:00",
+    "error": null
    },
    {
     "id": "zzz",
@@ -108,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4953,
+    "tookMs": 3925,
     "latestAt": "2026-12-31T13:00:00+08:00",
     "error": null
    },
@@ -125,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1667,
+    "tookMs": 2130,
     "latestAt": "2026-12-30T18:30:00+08:00",
     "error": null
    },
@@ -142,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1166,
+    "tookMs": 1185,
     "latestAt": "2027-01-01T00:00:00+08:00",
     "error": null
    },
@@ -159,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 562,
+    "tookMs": 475,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -176,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 5776,
+    "tookMs": 3964,
     "latestAt": "2026-12-30T19:00:00+08:00",
     "error": null
    },
@@ -193,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3934,
+    "tookMs": 4659,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -210,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1495,
+    "tookMs": 1657,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -227,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1404,
+    "tookMs": 3450,
     "latestAt": "2026-12-31T11:00:00+08:00",
     "error": null
    },
@@ -244,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2129,
+    "tookMs": 1702,
     "latestAt": "2026-12-30T10:30:00+08:00",
     "error": null
    },
@@ -261,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 912,
+    "tookMs": 1125,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 790,
+    "tookMs": 676,
     "latestAt": "2026-12-29T00:00:00+08:00",
     "error": null
    },
@@ -295,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3756,
+    "tookMs": 4115,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -312,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1732,
+    "tookMs": 2222,
     "latestAt": "2026-12-31T22:15:00+08:00",
     "error": null
    },
@@ -329,7 +330,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1192,
+    "tookMs": 1211,
     "latestAt": "2026-12-30T19:20:21+08:00",
     "error": null
    },
@@ -346,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 7683,
+    "tookMs": 6273,
     "latestAt": "2026-12-31T11:11:52+08:00",
     "error": null
    },
@@ -363,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 242,
+    "tookMs": 264,
     "latestAt": "2026-12-30T22:41:55+08:00",
     "error": null
    },
@@ -380,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 127,
+    "tookMs": 139,
     "latestAt": "2026-12-31T22:00:00+08:00",
     "error": null
    },
@@ -397,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 924,
-    "latestAt": "2027-01-01T06:23:19+08:00",
+    "tookMs": 996,
+    "latestAt": "2027-01-01T06:26:55+08:00",
     "error": null
    }
   ],
@@ -416,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "活动",
-   "publishedAt": "2027-01-01T06:23:19+08:00",
-   "publishedTs": 1798755799000,
+   "publishedAt": "2027-01-01T06:26:55+08:00",
+   "publishedTs": 1798756015000,
    "image": "",
    "tags": [
     "活动福利"
@@ -436,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T06:23:19+08:00",
-   "publishedTs": 1798755799000,
+   "publishedAt": "2027-01-01T06:26:55+08:00",
+   "publishedTs": 1798756015000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T06:23:19+08:00",
-   "publishedTs": 1798755799000,
+   "publishedAt": "2027-01-01T06:26:55+08:00",
+   "publishedTs": 1798756015000,
    "image": "",
    "tags": [
     "媒体"
@@ -476,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T06:23:19+08:00",
-   "publishedTs": 1798755799000,
+   "publishedAt": "2027-01-01T06:26:55+08:00",
+   "publishedTs": 1798756015000,
    "image": "",
    "tags": [
     "媒体"
@@ -496,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T06:23:19+08:00",
-   "publishedTs": 1798755799000,
+   "publishedAt": "2027-01-01T06:26:55+08:00",
+   "publishedTs": 1798756015000,
    "image": "",
    "tags": [
     "媒体"
@@ -2305,6 +2306,50 @@
    "headline": false
   },
   {
+   "id": "starrail-1499",
+   "title": "4.8版本「来自胶卷的旅客」版本更新说明",
+   "summary": "4.8版本更新说明",
+   "url": "https://sr.mihoyo.com/news/1499",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-23T07:00:00+08:00",
+   "publishedTs": 1797980400000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/1dd6f9e8f8f79ff90befd605f9d4d952_8864935725206990258_transformed.png",
+   "tags": [
+    "版本更新",
+    "官方公告",
+    "公告"
+   ],
+   "score": 80.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1529",
+   "title": "4.8版本游戏优化及已知问题说明",
+   "summary": "4.8版本游戏优化及已知问题说明",
+   "url": "https://sr.mihoyo.com/news/1529",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-23T07:00:00+08:00",
+   "publishedTs": 1797980400000,
+   "image": "",
+   "tags": [
+    "更新维护",
+    "官方公告",
+    "公告"
+   ],
+   "score": 42.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1324087-html",
    "title": "阴阳师×魔卡少女樱「绮卡幻梦」系列联动皮肤限时返场！",
    "summary": "魔杖展翼，载着少女越过绚烂云彩。宝剑引符，少年唤来雷霆划破长夜，阴阳师×魔卡少女樱「绮卡幻梦」系列联动皮肤限时返场！",
@@ -2384,6 +2429,50 @@
     "活动"
    ],
    "score": 60.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1433",
+   "title": "4.8版本活动跃迁（其一）",
+   "summary": "资讯｜4.8版本活动跃迁（其一）",
+   "url": "https://sr.mihoyo.com/news/1433",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-22T14:00:00+08:00",
+   "publishedTs": 1797919200000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/1e5a90f375554d3fd81bb7b3e6c0ebb5_5915548451485871654_transformed.png",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "资讯"
+   ],
+   "score": 68.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1441",
+   "title": "「二相乐园游梦记」活动说明",
+   "summary": "资讯｜「二相乐园游梦记」活动说明",
+   "url": "https://sr.mihoyo.com/news/1441",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-22T12:00:00+08:00",
+   "publishedTs": 1797912000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/24/e8479ddb5500ce4454aea19aa4015bc6_1606403294588075939_transformed.png",
+   "tags": [
+    "活动福利",
+    "官方公告",
+    "资讯"
+   ],
+   "score": 58.0,
    "headline": false
   },
   {
@@ -2539,6 +2628,48 @@
    "headline": false
   },
   {
+   "id": "starrail-1514",
+   "title": "「列车贪吃派对（测试版）」：边打牌边自由聊天！",
+   "summary": "「列车贪吃派对（测试版）」试验玩法说明",
+   "url": "https://sr.mihoyo.com/news/1514",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-21T12:00:00+08:00",
+   "publishedTs": 1797825600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/12/09/03aa5e94fa1595f7abc70d2ea5ffc328_6954539762833436453_transformed.jpg",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 62.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1495",
+   "title": "「来自胶卷的旅客」任务说明",
+   "summary": "「来自胶卷的旅客」任务说明",
+   "url": "https://sr.mihoyo.com/news/1495",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-12-21T11:00:00+08:00",
+   "publishedTs": 1797822000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/24/af949d404c75ec6cec46aa267df8b8f7_3742613687927300241_transformed.png",
+   "tags": [
+    "官方公告",
+    "公告"
+   ],
+   "score": 50.0,
+   "headline": false
+  },
+  {
    "id": "onmyoji-22592-1324077-html",
    "title": "金鱼姬新皮肤「画笔丹青」12月30日上线，参与联动版本活动免费获取！",
    "summary": "山黛入卷，墨化游鱼。青绿落裙裳，灵鹊捎来一袖遥山春景。",
@@ -2679,6 +2810,28 @@
     "新闻"
    ],
    "score": 60.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1520",
+   "title": "4.8版本「无名勋礼」更新",
+   "summary": "「无名勋礼」更新说明",
+   "url": "https://sr.mihoyo.com/news/1520",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "版本",
+   "publishedAt": "2026-12-19T13:00:00+08:00",
+   "publishedTs": 1797656400000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/8f2df9d059600ccfac5bcbe8eb4b0488_7622266670577015279_transformed.png",
+   "tags": [
+    "版本更新",
+    "官方公告",
+    "公告"
+   ],
+   "score": 68.0,
    "headline": false
   },
   {
@@ -3588,6 +3741,27 @@
    "tags": [
     "活动",
     "千星奇域"
+   ],
+   "score": 58.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1437",
+   "title": "4.8版本商店上新",
+   "summary": "资讯｜4.8版本商店上新",
+   "url": "https://sr.mihoyo.com/news/1437",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-12-11T19:50:00+08:00",
+   "publishedTs": 1796989800000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/11/20/3472221c60187d981e39ed71cc377ad6_5646818548735719464_transformed.png",
+   "tags": [
+    "活动",
+    "资讯"
    ],
    "score": 58.0,
    "headline": false
@@ -4823,6 +4997,29 @@
    "headline": false
   },
   {
+   "id": "starrail-1480",
+   "title": "Fate[UBW] 联动跃迁说明",
+   "summary": "Fate[UBW] 联动跃迁说明",
+   "url": "https://sr.mihoyo.com/news/1480",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "活动",
+   "publishedAt": "2026-11-11T07:00:00+08:00",
+   "publishedTs": 1794351600000,
+   "image": "",
+   "tags": [
+    "新角色",
+    "活动福利",
+    "官方公告",
+    "公告"
+   ],
+   "score": 52.0,
+   "headline": false
+  },
+  {
    "id": "bh3-167307",
    "title": "晚秋拾光丨参与活动获取3★圣痕等奖励",
    "summary": "参与翻牌连线玩法，可获取3★圣痕「定格时光·翩影（上）」等奖励！",
@@ -5286,6 +5483,26 @@
     "活动公告"
    ],
    "score": 48.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1405",
+   "title": "「货币战争•入画奇航」全新赛季来袭！",
+   "summary": "资讯｜「货币战争•入画奇航」全新赛季来袭！",
+   "url": "https://sr.mihoyo.com/news/1405",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "资讯",
+   "publishedAt": "2026-11-01T12:00:00+08:00",
+   "publishedTs": 1793505600000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/10/18/7aafdbd21209db4795f1cc2cad3a8bda_949543041806737323_transformed.png",
+   "tags": [
+    "资讯"
+   ],
+   "score": 36.0,
    "headline": false
   },
   {
@@ -6209,6 +6426,27 @@
     "活动福利"
    ],
    "score": 36.0,
+   "headline": false
+  },
+  {
+   "id": "starrail-1411",
+   "title": "跃迁记录统计上线！前往小程序，查看专属跃迁档案",
+   "summary": "跃迁记录统计上线官方小程序",
+   "url": "https://sr.mihoyo.com/news/1411",
+   "sourceId": "starrail",
+   "source": "星穹铁道官网",
+   "company": "米哈游",
+   "game": "崩坏：星穹铁道",
+   "kind": "official",
+   "category": "公告",
+   "publishedAt": "2026-08-26T14:00:00+08:00",
+   "publishedTs": 1787724000000,
+   "image": "https://sdk-webstatic.mihoyo.com/upload/ann/2026/08/20/088dcfabd029fa258bd4254b30a48dac_2248210473671325903_transformed.png",
+   "tags": [
+    "新角色",
+    "公告"
+   ],
+   "score": 52.0,
    "headline": false
   },
   {
