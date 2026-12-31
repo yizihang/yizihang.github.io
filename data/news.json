@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2026-12-31T22:15:13+08:00",
-  "generatedTs": 1798726513939,
+  "generatedAt": "2026-12-31T22:18:53+08:00",
+  "generatedTs": 1798726733069,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 295,
-  "todayCount": 23,
-  "officialCount": 262,
-  "mediaCount": 33,
+  "total": 280,
+  "todayCount": 25,
+  "officialCount": 245,
+  "mediaCount": 35,
   "headlineIds": [
    "endfield-8533",
    "genshin-22132",
@@ -19,8 +19,6 @@
    "原神",
    "崩坏3",
    "崩坏学园2",
-   "异环",
-   "战双帕弥什",
    "明日方舟",
    "明日方舟：终末地",
    "星布谷地",
@@ -37,7 +35,7 @@
    },
    {
     "name": "库洛游戏",
-    "count": 47
+    "count": 39
    },
    {
     "name": "鹰角网络",
@@ -52,12 +50,8 @@
     "count": 15
    },
    {
-    "name": "完美世界",
-    "count": 9
-   },
-   {
     "name": "行业媒体",
-    "count": 33
+    "count": 35
    }
   ],
   "sources": [
@@ -74,7 +68,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2534,
+    "tookMs": 6453,
     "latestAt": "2026-12-31T16:00:00+08:00",
     "error": null
    },
@@ -108,7 +102,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4010,
+    "tookMs": 5050,
     "latestAt": "2026-12-31T13:00:00+08:00",
     "error": null
    },
@@ -125,7 +119,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2333,
+    "tookMs": 2094,
     "latestAt": "2026-12-30T18:30:00+08:00",
     "error": null
    },
@@ -159,7 +153,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 673,
+    "tookMs": 350,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -176,7 +170,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 7019,
+    "tookMs": 4301,
     "latestAt": "2026-12-30T19:00:00+08:00",
     "error": null
    },
@@ -193,7 +187,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2780,
+    "tookMs": 3985,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -205,14 +199,14 @@
     "kind": "official",
     "home": "https://pns.kurogames.com/news",
     "color": "#ff8a5b",
-    "count": 8,
-    "fetchedCount": 181,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3673,
-    "latestAt": "2026-12-15T18:09:40+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "arknights",
@@ -227,7 +221,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1217,
+    "tookMs": 1902,
     "latestAt": "2026-12-31T11:00:00+08:00",
     "error": null
    },
@@ -244,7 +238,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1011,
+    "tookMs": 2164,
     "latestAt": "2026-12-30T10:30:00+08:00",
     "error": null
    },
@@ -261,7 +255,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1023,
+    "tookMs": 1408,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -278,7 +272,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 613,
+    "tookMs": 391,
     "latestAt": "2026-12-29T00:00:00+08:00",
     "error": null
    },
@@ -290,14 +284,14 @@
     "kind": "official",
     "home": "https://yh.wanmei.com/news/",
     "color": "#ff7ab8",
-    "count": 9,
-    "fetchedCount": 9,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3474,
-    "latestAt": "2026-12-17T00:00:00+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "yystv",
@@ -307,13 +301,13 @@
     "kind": "media",
     "home": "https://www.yystv.cn/",
     "color": "#ff5c7a",
-    "count": 3,
-    "fetchedCount": 3,
+    "count": 4,
+    "fetchedCount": 4,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1392,
-    "latestAt": "2026-12-31T00:00:00+08:00",
+    "tookMs": 2060,
+    "latestAt": "2026-12-31T22:15:00+08:00",
     "error": null
    },
    {
@@ -329,7 +323,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1154,
+    "tookMs": 1518,
     "latestAt": "2026-12-30T19:20:21+08:00",
     "error": null
    },
@@ -346,7 +340,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 6174,
+    "tookMs": 6027,
     "latestAt": "2026-12-31T11:11:52+08:00",
     "error": null
    },
@@ -363,7 +357,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 221,
+    "tookMs": 127,
     "latestAt": "2026-12-30T22:41:55+08:00",
     "error": null
    },
@@ -380,7 +374,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 116,
+    "tookMs": 120,
     "latestAt": "2026-12-30T22:00:00+08:00",
     "error": null
    },
@@ -392,19 +386,39 @@
     "kind": "media",
     "home": "https://www.4gamer.net/",
     "color": "#b6e34b",
-    "count": 3,
-    "fetchedCount": 3,
+    "count": 4,
+    "fetchedCount": 4,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 714,
-    "latestAt": "2026-12-31T22:14:51+08:00",
+    "tookMs": 1233,
+    "latestAt": "2026-12-31T22:18:31+08:00",
     "error": null
    }
   ],
   "notice": "本站为纯资讯聚合器：自动抓取各游戏官网、官方公告接口与行业媒体公开内容，仅做归类、去重与链接回原文，不调用生成式 AI，不改写原文，不代表官方立场。"
  },
  "items": [
+  {
+   "id": "4gamer-er-net-games-414-G041434-20261231001",
+   "title": "「ウマ娘 プリティーダービー」，新ウマ娘「モーリス」（CV：水野 朔）を発表。年明けと同時に育成ウマ娘として実装予定",
+   "summary": "Cygamesは本日（2026年12月31日），スマートフォン向けアプリ「ウマ娘プリティーダービー」の新ウマ娘「モーリス」（CV：水野朔）を発表した。2027年1月1日0：00にスタートするガチャで，早くも育成ウマ娘「★3",
+   "url": "https://www.4gamer.net/games/414/G041434/20261231001/",
+   "sourceId": "4gamer",
+   "source": "4Gamer",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-31T22:18:31+08:00",
+   "publishedTs": 1798726711000,
+   "image": "",
+   "tags": [
+    "媒体"
+   ],
+   "score": 34.0,
+   "headline": false
+  },
   {
    "id": "4gamer-er-net-games-991-G999110-20261221027",
    "title": "アナタが2026年にときめいた作品は？ 4Gamerプレゼンツ「乙女ゲームセレクション2026」",
@@ -416,8 +430,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-31T22:14:51+08:00",
-   "publishedTs": 1798726491000,
+   "publishedAt": "2026-12-31T22:18:31+08:00",
+   "publishedTs": 1798726711000,
    "image": "",
    "tags": [
     "媒体"
@@ -436,8 +450,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-31T22:14:51+08:00",
-   "publishedTs": 1798726491000,
+   "publishedAt": "2026-12-31T22:18:31+08:00",
+   "publishedTs": 1798726711000,
    "image": "",
    "tags": [
     "媒体"
@@ -456,13 +470,33 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2026-12-31T22:14:51+08:00",
-   "publishedTs": 1798726491000,
+   "publishedAt": "2026-12-31T22:18:31+08:00",
+   "publishedTs": 1798726711000,
    "image": "",
    "tags": [
     "媒体"
    ],
    "score": 34.0,
+   "headline": false
+  },
+  {
+   "id": "yystv-https-www-yystv-cn-p-14833",
+   "title": "2026年，我们的年度游戏是它们",
+   "summary": "各位读者朋友好，又到了一年的末尾。 熟悉我们的朋友应该还记得，每年年底，游研社编辑部都会做一次年度游戏分享，从2019年至今，这已经是第八年了。和往常一样，我们无意像主流游戏评奖那样给作品分出胜负，更多是借着几款大家念念不忘的游戏，分享这一年来关于游戏与行业的感悟。 回看2026年，游戏行业的风向变化得格外剧烈。这是既漫长又短暂的一年。…",
+   "url": "https://www.yystv.cn/p/14833",
+   "sourceId": "yystv",
+   "source": "游研社",
+   "company": "行业媒体",
+   "game": "行业",
+   "kind": "media",
+   "category": "媒体",
+   "publishedAt": "2026-12-31T22:15:00+08:00",
+   "publishedTs": 1798726500000,
+   "image": "https://alioss.yystv.cn/doc/14833/9c13fbecc7390bbb08b44cb8cf6ffbf6.jpg_mw680water",
+   "tags": [
+    "行业观察"
+   ],
+   "score": 42.0,
    "headline": false
   },
   {
@@ -2751,27 +2785,6 @@
    "headline": false
   },
   {
-   "id": "yh-265659-html",
-   "title": "《异环》延迟开服公告",
-   "summary": "《异环》官方公告｜《异环》延迟开服公告",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261217/265659.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-12-17T00:00:00+08:00",
-   "publishedTs": 1797436800000,
-   "image": "",
-   "tags": [
-    "官方公告",
-    "公告"
-   ],
-   "score": 42.0,
-   "headline": false
-  },
-  {
    "id": "planet-168409",
    "title": "关于近期外挂违规行为的处理公示（12月16日更新）",
    "summary": "关于近期外挂违规行为的处理公示（12月16日更新）",
@@ -3046,29 +3059,6 @@
    "headline": false
   },
   {
-   "id": "yh-265608-html",
-   "title": "《异环》1.6版本「绯愿的终幕曲」更新公告",
-   "summary": "《异环》计划将于12月17日06:00 – 11:00进行版本更新维护。本次更新维护完成后，将开启全新1.6版本「绯愿的终幕曲」。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261216/265608.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-16T00:00:00+08:00",
-   "publishedTs": 1797350400000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 60.0,
-   "headline": false
-  },
-  {
    "id": "endfield-7200",
    "title": "「绯红瑰宝」重构寻访1与「赤獠申领」重构申领1开放",
    "summary": "亲爱的管理员：「绯红瑰宝」重构寻访1开放期间，6星干员【洛茜】获取概率提升！「赤獠申领」重构申领1开放期间，6星武器【狼之绯（单手剑）】获取概率提升！▼//开放时间2026/12/16 12:00（服",
@@ -3086,48 +3076,6 @@
     "新角色"
    ],
    "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5943",
-   "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "url": "https://pns.kurogames.com/news/5943",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:09:40+08:00",
-   "publishedTs": 1797329380000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/izdcermuvou283vl96-1797329441504.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5939",
-   "title": "《愿你生于明日》版本更新公告",
-   "summary": "《愿你生于明日》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5939",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:07:54+08:00",
-   "publishedTs": 1797329274000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/o1tnn1keha1cti25ju-1797320632310.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 80.0,
    "headline": false
   },
   {
@@ -3192,28 +3140,6 @@
     "公告"
    ],
    "score": 72.0,
-   "headline": false
-  },
-  {
-   "id": "yh-265583-html",
-   "title": "《异环》1.6版本PC端预下载现已开启",
-   "summary": "《异环》1.6版本「绯愿的终幕曲」PC端预下载现已开启，鉴定师可提前下载部分资源，在版本更新维护结束后更快进入游戏。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261215/265583.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-15T00:00:00+08:00",
-   "publishedTs": 1797264000000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -3657,27 +3583,6 @@
     "版本信息"
    ],
    "score": 42.0,
-   "headline": false
-  },
-  {
-   "id": "yh-265463-html",
-   "title": "《异环》1.6版本前瞻特别节目 | 情报回顾",
-   "summary": "1.6版本前瞻特别节目现已结束，感谢各位鉴定师的收看。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261209/265463.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-09T00:00:00+08:00",
-   "publishedTs": 1796745600000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "公告"
-   ],
-   "score": 72.0,
    "headline": false
   },
   {
@@ -4282,28 +4187,6 @@
    "headline": false
   },
   {
-   "id": "yh-265226-html",
-   "title": "《异环》11月26日停服维护公告",
-   "summary": "为了给各位鉴定师带来更好的游戏体验，《异环》将于11月26日06:00 - 11:00进行停服维护。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261125/265226.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-25T00:00:00+08:00",
-   "publishedTs": 1795536000000,
-   "image": "",
-   "tags": [
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
    "id": "bh3-167436",
    "title": "协同补给丨协同者「薇塔」开放获取",
    "summary": "参与至多60次补给必定获得S级协同者「薇塔」。前60次补给中，每参与10次补给均可获得装备补给卡×2，总共可得装备补给卡×12！",
@@ -4551,26 +4434,6 @@
    "headline": false
   },
   {
-   "id": "yh-265104-html",
-   "title": "《异环》TGA 2026提名答谢",
-   "summary": "《异环》有幸在【The Game Awards (TGA) 2026】中获得“年度最佳移动游戏”提名。我们深知，这份肯定离不开鉴定师长久以来的关注与支持。每一份陪伴都让我们倍感珍惜，在此由衷感谢大家一路同行。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261118/265104.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-11-18T00:00:00+08:00",
-   "publishedTs": 1794931200000,
-   "image": "",
-   "tags": [
-    "公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
    "id": "arknights-2808",
    "title": "[活动预告]SideStory「雪山降临1101」复刻即将开启",
    "summary": "一、SideStory「雪山降临1101」限时复刻开启活动时间：11月22日 04:00 - 12月06日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「雪山降临1101」活动关卡，玩",
@@ -4654,29 +4517,6 @@
     "官方公告"
    ],
    "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "yh-265045-html",
-   "title": "《异环》11月13日不停服更新公告",
-   "summary": "服务器预计于11月13日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261113/265045.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-13T00:00:00+08:00",
-   "publishedTs": 1794499200000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -4976,29 +4816,6 @@
    "headline": false
   },
   {
-   "id": "yh-264931-html",
-   "title": "《异环》11月6日不停服更新公告",
-   "summary": "服务器预计于11月6日02:00-06:00进行不停服更新，具体结束时间可能会根据更新情况有所提前或延后。本次更新不会影响正常游戏进程，更新期间可能出现短暂闪断，届时重新登录游戏即可完成更新。由此给您带来的不便，项目组深感歉意！",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261106/264931.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-06T00:00:00+08:00",
-   "publishedTs": 1793894400000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
    "id": "re1999--page-new_98b2ee830881ef1a-html-type-0",
    "title": "2026/11/5 已知問題說明(已修復)",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -5077,71 +4894,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "yh-264869-html",
-   "title": "《异环》1.5版本「致电，空想迷数」更新公告",
-   "summary": "《异环》计划将于11月5日06:00 – 11:00进行版本更新维护。本次更新维护完成后，将开启全新1.5版本「致电，空想迷数」。",
-   "url": "https://yh.wanmei.com/news/gamebroad/20261104/264869.html",
-   "sourceId": "yh",
-   "source": "异环官网",
-   "company": "完美世界",
-   "game": "异环",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-04T00:00:00+08:00",
-   "publishedTs": 1793721600000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告",
-    "公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5687",
-   "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "url": "https://pns.kurogames.com/news/5687",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:27:52+08:00",
-   "publishedTs": 1793698072000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/eolsyxqhsws8l8vi1w-1793698130000.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5682",
-   "title": "《流光抛诸寰宇》版本更新公告",
-   "summary": "《流光抛诸寰宇》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5682",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:26:05+08:00",
-   "publishedTs": 1793697965000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/4xjjmc9ni473i18wpq-1793689414144.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -5779,27 +5531,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5479",
-   "title": "《战双帕弥什》新版本「远信回响」PV公开",
-   "summary": "《战双帕弥什》新版本「远信回响」PV公开",
-   "url": "https://pns.kurogames.com/news/5479",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-24T09:41:40+08:00",
-   "publishedTs": 1790214100000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790179200000/qzj6jdw7jggryl37fw-1790214202411.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5477",
    "title": "《鸣潮》3.7版本更新维护预告",
    "summary": "《鸣潮》3.7版本更新维护预告",
@@ -5841,27 +5572,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5467",
-   "title": "《远信回响》版本更新公告",
-   "summary": "《远信回响》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5467",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-22T18:03:43+08:00",
-   "publishedTs": 1790071423000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790006400000/jwv5o8t8cae5cu3brt-1790068680095.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -5961,26 +5671,6 @@
    "category": "公告",
    "publishedAt": "2026-09-16T00:00:00+08:00",
    "publishedTs": 1789488000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5441",
-   "title": "九游联运渠道停运公告",
-   "summary": "九游联运渠道停运公告",
-   "url": "https://pns.kurogames.com/news/5441",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-09-15T12:29:45+08:00",
-   "publishedTs": 1789446585000,
    "image": "",
    "tags": [
     "官方公告"
@@ -6275,27 +5965,6 @@
     "新闻"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5306",
-   "title": "《歧海循光》版本更新公告",
-   "summary": "《歧海循光》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5306",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-08-17T19:16:02+08:00",
-   "publishedTs": 1786965362000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1786896000000/v29f3sxshwusl1iptz-1786949746351.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
