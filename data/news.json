@@ -2,13 +2,13 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2027-01-01T22:16:44+08:00",
-  "generatedTs": 1798813004929,
+  "generatedAt": "2027-01-01T22:20:22+08:00",
+  "generatedTs": 1798813222781,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 308,
+  "total": 273,
   "todayCount": 11,
-  "officialCount": 273,
+  "officialCount": 238,
   "mediaCount": 35,
   "headlineIds": [
    "endfield-8533",
@@ -21,7 +21,6 @@
    "崩坏学园2",
    "崩坏：星穹铁道",
    "异环",
-   "战双帕弥什",
    "明日方舟",
    "明日方舟：终末地",
    "星布谷地",
@@ -38,11 +37,11 @@
    },
    {
     "name": "库洛游戏",
-    "count": 47
+    "count": 39
    },
    {
     "name": "鹰角网络",
-    "count": 39
+    "count": 12
    },
    {
     "name": "深蓝互动",
@@ -75,7 +74,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3518,
+    "tookMs": 1564,
     "latestAt": "2027-01-01T12:00:01+08:00",
     "error": null
    },
@@ -92,7 +91,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1430,
+    "tookMs": 939,
     "latestAt": "2026-12-23T07:00:00+08:00",
     "error": null
    },
@@ -109,7 +108,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4196,
+    "tookMs": 3483,
     "latestAt": "2027-01-01T12:15:00+08:00",
     "error": null
    },
@@ -126,7 +125,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2013,
+    "tookMs": 1615,
     "latestAt": "2026-12-30T18:30:00+08:00",
     "error": null
    },
@@ -143,7 +142,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1393,
+    "tookMs": 1134,
     "latestAt": "2027-01-01T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +159,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 216,
+    "tookMs": 601,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +176,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4165,
+    "tookMs": 3307,
     "latestAt": "2026-12-30T19:00:00+08:00",
     "error": null
    },
@@ -194,7 +193,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3080,
+    "tookMs": 2895,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -206,14 +205,14 @@
     "kind": "official",
     "home": "https://pns.kurogames.com/news",
     "color": "#ff8a5b",
-    "count": 8,
-    "fetchedCount": 181,
-    "ok": true,
+    "count": 0,
+    "fetchedCount": 0,
+    "ok": false,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1669,
-    "latestAt": "2026-12-15T18:09:40+08:00",
-    "error": null
+    "tookMs": 22000,
+    "latestAt": "",
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "arknights",
@@ -223,14 +222,14 @@
     "kind": "official",
     "home": "https://ak.hypergryph.com/news",
     "color": "#f4f1e8",
-    "count": 29,
-    "fetchedCount": 36,
+    "count": 2,
+    "fetchedCount": 0,
     "ok": true,
-    "stale": false,
-    "usedCache": false,
-    "tookMs": 2346,
+    "stale": true,
+    "usedCache": true,
+    "tookMs": 22000,
     "latestAt": "2026-12-31T11:00:00+08:00",
-    "error": null
+    "error": "TimeoutError: 单次抓取超过 22 秒，本轮跳过"
    },
    {
     "id": "endfield",
@@ -245,7 +244,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2077,
+    "tookMs": 2225,
     "latestAt": "2026-12-30T10:30:00+08:00",
     "error": null
    },
@@ -262,7 +261,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1252,
+    "tookMs": 920,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +278,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1067,
+    "tookMs": 435,
     "latestAt": "2026-12-29T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +295,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4745,
+    "tookMs": 3160,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +312,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2019,
+    "tookMs": 1372,
     "latestAt": "2026-12-31T22:15:00+08:00",
     "error": null
    },
@@ -330,7 +329,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1502,
+    "tookMs": 879,
     "latestAt": "2026-12-30T19:20:21+08:00",
     "error": null
    },
@@ -347,7 +346,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4968,
+    "tookMs": 2498,
     "latestAt": "2026-12-31T11:11:52+08:00",
     "error": null
    },
@@ -364,7 +363,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 163,
+    "tookMs": 260,
     "latestAt": "2026-12-30T22:41:55+08:00",
     "error": null
    },
@@ -381,7 +380,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 97,
+    "tookMs": 137,
     "latestAt": "2026-12-31T22:00:00+08:00",
     "error": null
    },
@@ -398,8 +397,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1270,
-    "latestAt": "2027-01-01T22:16:39+08:00",
+    "tookMs": 939,
+    "latestAt": "2027-01-01T22:20:00+08:00",
     "error": null
    }
   ],
@@ -417,8 +416,8 @@
    "game": "行业",
    "kind": "media",
    "category": "活动",
-   "publishedAt": "2027-01-01T22:16:39+08:00",
-   "publishedTs": 1798812999000,
+   "publishedAt": "2027-01-01T22:20:00+08:00",
+   "publishedTs": 1798813200000,
    "image": "",
    "tags": [
     "活动福利"
@@ -437,8 +436,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T22:16:39+08:00",
-   "publishedTs": 1798812999000,
+   "publishedAt": "2027-01-01T22:20:00+08:00",
+   "publishedTs": 1798813200000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +456,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T22:16:39+08:00",
-   "publishedTs": 1798812999000,
+   "publishedAt": "2027-01-01T22:20:00+08:00",
+   "publishedTs": 1798813200000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +476,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T22:16:39+08:00",
-   "publishedTs": 1798812999000,
+   "publishedAt": "2027-01-01T22:20:00+08:00",
+   "publishedTs": 1798813200000,
    "image": "",
    "tags": [
     "媒体"
@@ -497,8 +496,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T22:16:39+08:00",
-   "publishedTs": 1798812999000,
+   "publishedAt": "2027-01-01T22:20:00+08:00",
+   "publishedTs": 1798813200000,
    "image": "",
    "tags": [
     "媒体"
@@ -2120,28 +2119,6 @@
    "headline": false
   },
   {
-   "id": "arknights-4911",
-   "title": "[明日方舟]12月24日04:20闪断更新公告",
-   "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年12月24日04:20 ~ 04:30期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
-   "url": "https://ak.hypergryph.com/news/4911",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-24T02:20:00+08:00",
-   "publishedTs": 1798050000000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 60.0,
-   "headline": false
-  },
-  {
    "id": "re1999--page-new_73406f0804ceec9a-html-type-0",
    "title": "開箱！1999幕後大揭秘 Vol.1 - 4.0版本設計雜談",
    "summary": "《重返未来：1999》官方活动（繁体中文站）",
@@ -2199,70 +2176,6 @@
     "活动福利"
    ],
    "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-3025",
-   "title": "《星愿入笺》网页活动开启",
-   "summary": "《星愿入笺》网页活动现已开启，参与活动有机会获取精美实物奖励。活动链接：https://ak.hypergryph.com/activity/happy-birthday-amiya-2026?sou",
-   "url": "https://ak.hypergryph.com/news/3025",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-23T21:00:00+08:00",
-   "publishedTs": 1798030800000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-0782",
-   "title": "[活动预告]「玲珑心愿」纪念活动即将开启",
-   "summary": "一、「玲珑心愿」纪念活动开启活动时间：12月23日 20:30 - 2027年01月02日 03:59活动说明：活动期间内，全平台PV播放量达到特定值可解锁特辑/吉时溶月、可交互家具、兔兔礼品盒（使用",
-   "url": "https://ak.hypergryph.com/news/0782",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-23T20:27:00+08:00",
-   "publishedTs": 1798028820000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-6237",
-   "title": "[明日方舟]12月23日20:30闪断更新公告",
-   "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年12月23日20:30 ~ 20:40期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
-   "url": "https://ak.hypergryph.com/news/6237",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-23T18:30:00+08:00",
-   "publishedTs": 1798021800000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 60.0,
    "headline": false
   },
   {
@@ -2388,26 +2301,6 @@
     "版本PV"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-2804",
-   "title": "《明日方舟》制作组通讯#72期",
-   "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，SideStory「未许之地」复刻已经开启，欢迎大家体验，同时也再次感谢大家对于SideStory「星星不愿",
-   "url": "https://ak.hypergryph.com/news/2804",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-12-22T17:00:00+08:00",
-   "publishedTs": 1797930000000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 38.0,
    "headline": false
   },
   {
@@ -2559,50 +2452,6 @@
     "官方公告"
    ],
    "score": 60.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-9670",
-   "title": "[跨年欢庆寻访]【跨年欢庆·同心】限时寻访即将开启",
-   "summary": "活动时间：2027年01月01日 00:00 - 01月15日 03:59活动说明：活动期间【跨年欢庆·同心】限时寻访开启，该寻访中首次招募到的六星干员必定为开服起至【现实之上六百米】期间标准寻访中未",
-   "url": "https://ak.hypergryph.com/news/9670",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-21T17:00:00+08:00",
-   "publishedTs": 1797843600000,
-   "image": "",
-   "tags": [
-    "新角色",
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-7359",
-   "title": "[活动预告]跨年纪念限时活动即将开启",
-   "summary": "一、跨年纪念，限时签到活动开启活动时间：12月30日 04:00 - 2027年01月09日 03:59活动说明：活动期间内，玩家累计签到7日可获得纪念家具、应急理智浓缩液、合成玉等活动奖励 累计签到",
-   "url": "https://ak.hypergryph.com/news/7359",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-21T17:00:00+08:00",
-   "publishedTs": 1797843600000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -2874,28 +2723,6 @@
     "最新公告"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-6238",
-   "title": "[明日方舟]12月17日18:00闪断更新公告",
-   "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年12月17日18:00 ~ 18:10期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
-   "url": "https://ak.hypergryph.com/news/6238",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-17T16:00:00+08:00",
-   "publishedTs": 1797494400000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 60.0,
    "headline": false
   },
   {
@@ -3343,48 +3170,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5943",
-   "title": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "summary": "《战双帕弥什》新版本「愿你生于明日」PV公开",
-   "url": "https://pns.kurogames.com/news/5943",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:09:40+08:00",
-   "publishedTs": 1797329380000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/izdcermuvou283vl96-1797329441504.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 68.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5939",
-   "title": "《愿你生于明日》版本更新公告",
-   "summary": "《愿你生于明日》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5939",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-15T18:07:54+08:00",
-   "publishedTs": 1797329274000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1797264000000/o1tnn1keha1cti25ju-1797320632310.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 80.0,
-   "headline": false
-  },
-  {
    "id": "bh3-168364",
    "title": "一槌定暴富！丨参与活动获取水晶、根源棱镜等奖励！",
    "summary": "「一槌定暴富！」活动开启，舰长需要根据情报判断藏品价值，以尽可能低的报价竞得藏品，赚取收益。完成活动任务可获取水晶、根源棱镜等奖励！",
@@ -3787,28 +3572,6 @@
    "headline": false
   },
   {
-   "id": "arknights-4912",
-   "title": "[活动预告]SideStory「未许之地」复刻即将开启",
-   "summary": "一、SideStory「未许之地」限时复刻开启活动时间：12月16日 04:00 - 12月30日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「未许之地」活动关卡，玩家可通过活动关卡",
-   "url": "https://ak.hypergryph.com/news/4912",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-11T17:00:00+08:00",
-   "publishedTs": 1796979600000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
    "id": "endfield-3899",
    "title": "感恩答谢 | 致管理员的谢礼",
    "summary": "亲爱的管理员：衷心感谢管理员一直以来的陪伴与支持！《明日方舟：终末地》近期在全球范围内获得了多项荣誉奖项：·【PlayStation® Partner Awards 2026 PARTNER AWAR",
@@ -3888,28 +3651,6 @@
     "资讯"
    ],
    "score": 46.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-5194",
-   "title": "[明日方舟]12月09日16:00闪断更新公告",
-   "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年12月09日16:00 ~ 16:10期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
-   "url": "https://ak.hypergryph.com/news/5194",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-12-09T11:00:00+08:00",
-   "publishedTs": 1796785200000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 60.0,
    "headline": false
   },
   {
@@ -4159,26 +3900,6 @@
    "headline": false
   },
   {
-   "id": "arknights-8560",
-   "title": "「星星不愿入睡」创作征集活动开启",
-   "summary": "「星星不愿入睡」创作征集进行中《明日方舟》「星星不愿入睡」创作征集活动现已在多平台进行中。各位博士可在哔哩哔哩、抖音、微博、小红书、快手、微信游戏圈、QQ频道等平台按活动要求进行内容创作，即可参与创作",
-   "url": "https://ak.hypergryph.com/news/8560",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-12-02T12:00:00+08:00",
-   "publishedTs": 1796184000000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "zzz-167568",
    "title": "3.4版本「长日终尽」更新公告",
    "summary": "亲爱的绳匠：以下是3.4版本——「长日终尽」的更新与补偿内容。",
@@ -4324,28 +4045,6 @@
    "headline": false
   },
   {
-   "id": "arknights-6239",
-   "title": "[明日方舟]12月02日06:00版本更新停机维护公告",
-   "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》新版本预下载现已开启，玩家可提前下载PC端的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，《明日方舟》计划将于2026年12月02日06:00",
-   "url": "https://ak.hypergryph.com/news/6239",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-30T13:20:00+08:00",
-   "publishedTs": 1796016000000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 62.0,
-   "headline": false
-  },
-  {
    "id": "zzz-167524",
    "title": "3.4版本限时频段",
    "summary": "亲爱的绳匠：本期代理人与音擎调频活动时间为：3.4版本更新后 ~ 2027/01/12 14:59。",
@@ -4426,28 +4125,6 @@
    "image": "",
    "tags": [
     "活动福利"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-4913",
-   "title": "[活动预告]SideStory「星星不愿入睡」限时活动即将开启",
-   "summary": "一、全新SideStory「星星不愿入睡」，活动关卡开启活动时间：12月02日 12:00 - 12月23日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「星星不愿入睡」活动关卡，玩家",
-   "url": "https://ak.hypergryph.com/news/4913",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-27T11:00:00+08:00",
-   "publishedTs": 1795748400000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "版本PV",
-    "官方公告"
    ],
    "score": 40.0,
    "headline": false
@@ -4785,26 +4462,6 @@
    "headline": false
   },
   {
-   "id": "arknights-3029",
-   "title": "《明日方舟》制作组通讯#71期",
-   "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，SideStory「雪山降临1101」复刻即将开启，欢迎大家体验，同时也再次感谢大家对于SideStory「",
-   "url": "https://ak.hypergryph.com/news/3029",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-11-18T17:00:00+08:00",
-   "publishedTs": 1794992400000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 28.0,
-   "headline": false
-  },
-  {
    "id": "yh-265104-html",
    "title": "《异环》TGA 2026提名答谢",
    "summary": "《异环》有幸在【The Game Awards (TGA) 2026】中获得“年度最佳移动游戏”提名。我们深知，这份肯定离不开鉴定师长久以来的关注与支持。每一份陪伴都让我们倍感珍惜，在此由衷感谢大家一路同行。",
@@ -4825,28 +4482,6 @@
    "headline": false
   },
   {
-   "id": "arknights-2808",
-   "title": "[活动预告]SideStory「雪山降临1101」复刻即将开启",
-   "summary": "一、SideStory「雪山降临1101」限时复刻开启活动时间：11月22日 04:00 - 12月06日 03:59解锁条件：通关主线1-10活动说明：活动期间将开放「雪山降临1101」活动关卡，玩",
-   "url": "https://ak.hypergryph.com/news/2808",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-17T17:00:00+08:00",
-   "publishedTs": 1794906000000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "bh3-167366",
    "title": "11月16日外挂使用封禁名单",
    "summary": "《崩坏3》严禁任何不正当方式进行游戏、危害游戏公平的行为。",
@@ -4864,28 +4499,6 @@
     "官方公告"
    ],
    "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-6230",
-   "title": "[明日方舟]11月16日16:00闪断更新公告",
-   "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》计划将于2026年11月16日16:00 ~ 16:10期间进行服务器闪断更新。届时将造成玩家强制掉线，无法登录等问题。为确保您的游戏内账号数据正常，请在",
-   "url": "https://ak.hypergryph.com/news/6230",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-16T11:00:00+08:00",
-   "publishedTs": 1794798000000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -5083,48 +4696,6 @@
    "headline": false
   },
   {
-   "id": "arknights-5197",
-   "title": "[明日方舟]11月08日停机维护结束公告",
-   "summary": "感谢您对《明日方舟》的关注与支持，11月08日16:00开启的停机维护现已完成，玩家可正常进行登录。本次停机维护给各位玩家带来的不便，我们深表歉意！还请各位玩家相互转告。维护补偿：合成玉*400、理智",
-   "url": "https://ak.hypergryph.com/news/5197",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-08T17:45:00+08:00",
-   "publishedTs": 1794131100000,
-   "image": "",
-   "tags": [
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 50.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-0786",
-   "title": "[明日方舟]11月08日服务器延迟开启公告",
-   "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》原计划于2026年11月08日16:00至17:00开启的服务器停机维护，因需要更多时间进行调整与测试，服务器将延迟开启，维护结束时间等详细信息请关注后续",
-   "url": "https://ak.hypergryph.com/news/0786",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-11-08T16:45:00+08:00",
-   "publishedTs": 1794127500000,
-   "image": "",
-   "tags": [
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5733",
    "title": "《鸣潮》共鸣者战斗演示 | 莉莉",
    "summary": "《鸣潮》共鸣者战斗演示 | 莉莉",
@@ -5143,27 +4714,6 @@
     "新闻"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-4915",
-   "title": "[明日方舟]11月08日16:00服务器停机维护公告",
-   "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》计划将于2026年11月08日16:00 ~ 17:00开启服务器停机维护。维护期间玩家将无法登录游戏，为了确保您的账号数据正常，请在维护前提前结束关卡，",
-   "url": "https://ak.hypergryph.com/news/4915",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-08T11:00:00+08:00",
-   "publishedTs": 1794106800000,
-   "image": "",
-   "tags": [
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 50.0,
    "headline": false
   },
   {
@@ -5360,48 +4910,6 @@
    "headline": false
   },
   {
-   "id": "pgr-5687",
-   "title": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "summary": "《战双帕弥什》新版本「流光抛诸寰宇」PV公开",
-   "url": "https://pns.kurogames.com/news/5687",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:27:52+08:00",
-   "publishedTs": 1793698072000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/eolsyxqhsws8l8vi1w-1793698130000.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5682",
-   "title": "《流光抛诸寰宇》版本更新公告",
-   "summary": "《流光抛诸寰宇》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5682",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-11-03T17:26:05+08:00",
-   "publishedTs": 1793697965000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1793635200000/4xjjmc9ni473i18wpq-1793689414144.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
-   "headline": false
-  },
-  {
    "id": "genshin-21971",
    "title": "「晶石如林生长之地」时限内完成探索任务，可额外获得原石*400奖励",
    "summary": "「晶石如林生长之地」",
@@ -5507,28 +5015,6 @@
    "headline": false
   },
   {
-   "id": "arknights-1440",
-   "title": "[明日方舟]11月01日06:00版本更新停机维护公告",
-   "summary": "感谢您对《明日方舟》的关注与支持，《明日方舟》新版本预下载现已开启，玩家可提前下载PC端的部分游戏资源，在版本更新维护结束后，更快地进入游戏。此外，《明日方舟》计划将于2026年11月01日06:00",
-   "url": "https://ak.hypergryph.com/news/1440",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-10-30T12:00:00+08:00",
-   "publishedTs": 1793332800000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 62.0,
-   "headline": false
-  },
-  {
    "id": "planet-167134",
    "title": "公测定档PV | 《星布谷地》12月4日全球上线！",
    "summary": "有了约定相见的日子，期待将慢慢延绵成幸福； 等到相聚的时刻，欢笑会点亮所有等待的漫长。 从今天起，属于你的星球静待生长， 理想生活将从手心萌芽—— 在生活的无限可能里，仰望漫天繁星。 *当前游戏仍处于研发打磨阶段，不代表最终游戏品质。…",
@@ -5565,73 +5051,6 @@
    "tags": [
     "新角色",
     "祈愿信息"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-9675",
-   "title": "[明日方舟]【公开招募】标签强制刷新通知",
-   "summary": "感谢您对《明日方舟》的关注与支持。《明日方舟》将于11月01日的版本更新维护中对游戏内【公开招募】进行新增干员。具体新增干员及标签强制刷新注意事项如下：公开招募新增干员：★★★★★★ 琴柳★★★★★",
-   "url": "https://ak.hypergryph.com/news/9675",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-10-24T20:30:00+08:00",
-   "publishedTs": 1792845000000,
-   "image": "",
-   "tags": [
-    "版本更新",
-    "新角色",
-    "更新维护",
-    "官方公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-0787",
-   "title": "[活动预告]2026感谢庆典即将开启",
-   "summary": "2026「感谢庆典」限时活动 Part.1一、2026「感谢庆典」，SideStory「时间啊，向前！」活动限时开启活动说明：活动期间将开放「时间啊，向前！」活动关卡，玩家可通过活动关卡作战、战时新闻",
-   "url": "https://ak.hypergryph.com/news/0787",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-10-24T20:30:00+08:00",
-   "publishedTs": 1792845000000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "版本PV",
-    "官方公告"
-   ],
-   "score": 40.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-4916",
-   "title": "[限定寻访·庆典]【将雪投火】限时寻访即将开启",
-   "summary": "活动时间：11月01日 12:00 - 11月15日 03:59活动说明：活动期间【限定寻访·庆典】-【将雪投火】寻访开启，该寻访中以下干员出现率上升★★★★★★：塔露拉 [限定] \\ 冻河（占6★出",
-   "url": "https://ak.hypergryph.com/news/4916",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-10-24T20:30:00+08:00",
-   "publishedTs": 1792845000000,
-   "image": "",
-   "tags": [
-    "新角色",
-    "活动福利",
-    "官方公告"
    ],
    "score": 40.0,
    "headline": false
@@ -5741,26 +5160,6 @@
    "headline": false
   },
   {
-   "id": "arknights-0799",
-   "title": "《明日方舟》制作组通讯#70期",
-   "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，集成战略主题【沉沦者的黑流树海】内容拓展一已经开启，欢迎大家体验，同时也再次感谢大家对于SideStory「",
-   "url": "https://ak.hypergryph.com/news/0799",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-10-17T17:00:00+08:00",
-   "publishedTs": 1792227600000,
-   "image": "",
-   "tags": [
-    "资讯"
-   ],
-   "score": 28.0,
-   "headline": false
-  },
-  {
    "id": "bh2-20104524",
    "title": "V13.4版本崩坏屋更新内容一览",
    "summary": "《崩坏学园2》官方版本信息｜V13.4版本崩坏屋更新内容一览",
@@ -5823,27 +5222,6 @@
     "版本信息"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "arknights-1454",
-   "title": "【明日方舟×国家图书馆】「恒远津梁」限时活动即将开启",
-   "summary": "一、【明日方舟×国家图书馆】，「恒远津梁」限时活动开启活动时间：10月16日 16:00 - 10月30日 03:59活动说明：活动期间内，玩家累计活动签到3日可获得【绒毛读书伴侣】等活动家具奖励二、",
-   "url": "https://ak.hypergryph.com/news/1454",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "活动",
-   "publishedAt": "2026-10-11T11:00:00+08:00",
-   "publishedTs": 1791687600000,
-   "image": "",
-   "tags": [
-    "活动福利",
-    "官方公告"
-   ],
-   "score": 40.0,
    "headline": false
   },
   {
@@ -5995,26 +5373,6 @@
    "headline": false
   },
   {
-   "id": "arknights-7366",
-   "title": "《明日方舟》制作组通讯#69期",
-   "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，「逐影集趣」限时活动已经开启，欢迎大家体验，同时也再次感谢大家对于此前SideStory「月行水上」的喜爱与",
-   "url": "https://ak.hypergryph.com/news/7366",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-09-25T17:00:00+08:00",
-   "publishedTs": 1790326800000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 28.0,
-   "headline": false
-  },
-  {
    "id": "re1999--page-new_7737427482b2c3bb-html-type-0",
    "title": "網路連線異常公告(已修復)",
    "summary": "《重返未来：1999》官方公告（繁体中文站）",
@@ -6032,27 +5390,6 @@
     "官方公告"
    ],
    "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5479",
-   "title": "《战双帕弥什》新版本「远信回响」PV公开",
-   "summary": "《战双帕弥什》新版本「远信回响」PV公开",
-   "url": "https://pns.kurogames.com/news/5479",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-24T09:41:40+08:00",
-   "publishedTs": 1790214100000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790179200000/qzj6jdw7jggryl37fw-1790214202411.png",
-   "tags": [
-    "版本更新",
-    "版本PV"
-   ],
-   "score": 58.0,
    "headline": false
   },
   {
@@ -6097,27 +5434,6 @@
     "官方公告"
    ],
    "score": 62.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5467",
-   "title": "《远信回响》版本更新公告",
-   "summary": "《远信回响》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5467",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-09-22T18:03:43+08:00",
-   "publishedTs": 1790071423000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1790006400000/jwv5o8t8cae5cu3brt-1790068680095.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
@@ -6217,26 +5533,6 @@
    "category": "公告",
    "publishedAt": "2026-09-16T00:00:00+08:00",
    "publishedTs": 1789488000000,
-   "image": "",
-   "tags": [
-    "官方公告"
-   ],
-   "score": 32.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5441",
-   "title": "九游联运渠道停运公告",
-   "summary": "九游联运渠道停运公告",
-   "url": "https://pns.kurogames.com/news/5441",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "公告",
-   "publishedAt": "2026-09-15T12:29:45+08:00",
-   "publishedTs": 1789446585000,
    "image": "",
    "tags": [
     "官方公告"
@@ -6450,26 +5746,6 @@
    "headline": false
   },
   {
-   "id": "arknights-4924",
-   "title": "《明日方舟》制作组通讯#68期",
-   "summary": "感谢大家一直以来对《明日方舟》的关注与支持，很高兴和大家再次见面。在本期制作组通讯发布之际，SideStory「墟」复刻活动即将开启，欢迎大家体验，同时也再次感谢大家对于SideStory「直到大地变",
-   "url": "https://ak.hypergryph.com/news/4924",
-   "sourceId": "arknights",
-   "source": "明日方舟官网",
-   "company": "鹰角网络",
-   "game": "明日方舟",
-   "kind": "official",
-   "category": "资讯",
-   "publishedAt": "2026-08-21T17:00:00+08:00",
-   "publishedTs": 1787302800000,
-   "image": "",
-   "tags": [
-    "活动福利"
-   ],
-   "score": 28.0,
-   "headline": false
-  },
-  {
    "id": "wuwa-5363",
    "title": "《鸣潮》3.6版本「蜃云灯影，凡尘剑心」全平台活动开启！",
    "summary": "参与活",
@@ -6552,27 +5828,6 @@
     "新闻"
    ],
    "score": 38.0,
-   "headline": false
-  },
-  {
-   "id": "pgr-5306",
-   "title": "《歧海循光》版本更新公告",
-   "summary": "《歧海循光》版本更新公告",
-   "url": "https://pns.kurogames.com/news/5306",
-   "sourceId": "pgr",
-   "source": "战双帕弥什官网",
-   "company": "库洛游戏",
-   "game": "战双帕弥什",
-   "kind": "official",
-   "category": "版本",
-   "publishedAt": "2026-08-17T19:16:02+08:00",
-   "publishedTs": 1786965362000,
-   "image": "https://media-cdn-zspms.kurogame.com/pnswebsite/website2.0/images/1786896000000/v29f3sxshwusl1iptz-1786949746351.png",
-   "tags": [
-    "版本更新",
-    "官方公告"
-   ],
-   "score": 70.0,
    "headline": false
   },
   {
