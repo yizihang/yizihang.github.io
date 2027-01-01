@@ -2,14 +2,14 @@
  "meta": {
   "name": "次元雷达",
   "tagline": "ACG NEWS RADAR",
-  "generatedAt": "2027-01-01T10:07:06+08:00",
-  "generatedTs": 1798769226504,
+  "generatedAt": "2027-01-01T10:10:35+08:00",
+  "generatedTs": 1798769435708,
   "updateIntervalMinutes": 5,
   "fetchTimeoutNote": "GitHub Actions 每 5 分钟调度一次；页面每 60 秒检查新数据",
-  "total": 310,
+  "total": 309,
   "todayCount": 20,
   "officialCount": 273,
-  "mediaCount": 37,
+  "mediaCount": 36,
   "headlineIds": [
    "endfield-8533",
    "genshin-22132",
@@ -58,7 +58,7 @@
    },
    {
     "name": "行业媒体",
-    "count": 37
+    "count": 36
    }
   ],
   "sources": [
@@ -75,7 +75,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1817,
+    "tookMs": 1635,
     "latestAt": "2026-12-31T16:00:00+08:00",
     "error": null
    },
@@ -92,7 +92,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1106,
+    "tookMs": 953,
     "latestAt": "2026-12-23T07:00:00+08:00",
     "error": null
    },
@@ -109,7 +109,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4548,
+    "tookMs": 4736,
     "latestAt": "2026-12-31T13:00:00+08:00",
     "error": null
    },
@@ -126,7 +126,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1799,
+    "tookMs": 2008,
     "latestAt": "2026-12-30T18:30:00+08:00",
     "error": null
    },
@@ -143,7 +143,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1329,
+    "tookMs": 1340,
     "latestAt": "2027-01-01T00:00:00+08:00",
     "error": null
    },
@@ -160,7 +160,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 433,
+    "tookMs": 688,
     "latestAt": "2026-09-22T11:43:42+08:00",
     "error": null
    },
@@ -177,7 +177,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3464,
+    "tookMs": 3817,
     "latestAt": "2026-12-30T19:00:00+08:00",
     "error": null
    },
@@ -194,7 +194,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 3327,
+    "tookMs": 2524,
     "latestAt": "2026-12-22T16:59:09+08:00",
     "error": null
    },
@@ -211,7 +211,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1821,
+    "tookMs": 1731,
     "latestAt": "2026-12-15T18:09:40+08:00",
     "error": null
    },
@@ -228,7 +228,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2957,
+    "tookMs": 1683,
     "latestAt": "2026-12-31T11:00:00+08:00",
     "error": null
    },
@@ -245,7 +245,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2258,
+    "tookMs": 1080,
     "latestAt": "2026-12-30T10:30:00+08:00",
     "error": null
    },
@@ -262,7 +262,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1230,
+    "tookMs": 1077,
     "latestAt": "2026-12-24T00:00:00+08:00",
     "error": null
    },
@@ -279,7 +279,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1114,
+    "tookMs": 656,
     "latestAt": "2026-12-29T00:00:00+08:00",
     "error": null
    },
@@ -296,7 +296,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4143,
+    "tookMs": 3012,
     "latestAt": "2026-12-17T00:00:00+08:00",
     "error": null
    },
@@ -313,7 +313,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 2080,
+    "tookMs": 1827,
     "latestAt": "2026-12-31T22:15:00+08:00",
     "error": null
    },
@@ -325,12 +325,12 @@
     "kind": "media",
     "home": "https://www.gcores.com/",
     "color": "#ffb547",
-    "count": 2,
-    "fetchedCount": 2,
+    "count": 1,
+    "fetchedCount": 1,
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1275,
+    "tookMs": 1102,
     "latestAt": "2026-12-30T19:20:21+08:00",
     "error": null
    },
@@ -347,7 +347,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 4893,
+    "tookMs": 2969,
     "latestAt": "2026-12-31T11:11:52+08:00",
     "error": null
    },
@@ -364,7 +364,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 259,
+    "tookMs": 285,
     "latestAt": "2026-12-30T22:41:55+08:00",
     "error": null
    },
@@ -381,7 +381,7 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 128,
+    "tookMs": 158,
     "latestAt": "2026-12-31T22:00:00+08:00",
     "error": null
    },
@@ -398,8 +398,8 @@
     "ok": true,
     "stale": false,
     "usedCache": false,
-    "tookMs": 1079,
-    "latestAt": "2027-01-01T10:07:01+08:00",
+    "tookMs": 919,
+    "latestAt": "2027-01-01T10:10:30+08:00",
     "error": null
    }
   ],
@@ -417,8 +417,8 @@
    "game": "行业",
    "kind": "media",
    "category": "活动",
-   "publishedAt": "2027-01-01T10:07:01+08:00",
-   "publishedTs": 1798769221000,
+   "publishedAt": "2027-01-01T10:10:30+08:00",
+   "publishedTs": 1798769430000,
    "image": "",
    "tags": [
     "活动福利"
@@ -437,8 +437,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T10:07:01+08:00",
-   "publishedTs": 1798769221000,
+   "publishedAt": "2027-01-01T10:10:30+08:00",
+   "publishedTs": 1798769430000,
    "image": "",
    "tags": [
     "媒体"
@@ -457,8 +457,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T10:07:01+08:00",
-   "publishedTs": 1798769221000,
+   "publishedAt": "2027-01-01T10:10:30+08:00",
+   "publishedTs": 1798769430000,
    "image": "",
    "tags": [
     "媒体"
@@ -477,8 +477,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T10:07:01+08:00",
-   "publishedTs": 1798769221000,
+   "publishedAt": "2027-01-01T10:10:30+08:00",
+   "publishedTs": 1798769430000,
    "image": "",
    "tags": [
     "媒体"
@@ -497,8 +497,8 @@
    "game": "行业",
    "kind": "media",
    "category": "媒体",
-   "publishedAt": "2027-01-01T10:07:01+08:00",
-   "publishedTs": 1798769221000,
+   "publishedAt": "2027-01-01T10:10:30+08:00",
+   "publishedTs": 1798769430000,
    "image": "",
    "tags": [
     "媒体"
@@ -1158,26 +1158,6 @@
     "活动福利"
    ],
    "score": 58.0,
-   "headline": false
-  },
-  {
-   "id": "gcores-https-www-gcores-com-articles-224204",
-   "title": "《明日方舟：终末地》2.0 试玩会小记：破碎协议是好玩的",
-   "summary": "作者：萝卜 感谢鹰角网络的邀请，我于12月10日参加了《明日方舟：终末地》2.0版本线下试玩会，虽然已经连续一整年都在参加鹰角网络的线下试玩，但接下来毕竟是一次重大版本更新，试玩会办的相当隆重，正式，体贴，同时参加试玩的人数也很多。大家对于能互相见上一面，找个机会聊聊天，也都表现得热情满满。…",
-   "url": "https://www.gcores.com/articles/224204",
-   "sourceId": "gcores",
-   "source": "机核",
-   "company": "行业媒体",
-   "game": "行业",
-   "kind": "media",
-   "category": "公告",
-   "publishedAt": "2026-12-30T16:08:23+08:00",
-   "publishedTs": 1798618103000,
-   "image": "https://image.gcores.com/2a71c38161f8d6e08aae5660fe58e8f1-2559-1080.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-   "tags": [
-    "版本更新"
-   ],
-   "score": 36.0,
    "headline": false
   },
   {
